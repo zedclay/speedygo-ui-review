@@ -1,0 +1,270 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.02); }
+        }
+        .pulse-active {
+            animation: pulse-soft 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        .glass-effect {
+            backdrop-filter: blur(8px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#f9f9ff",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "on-primary-fixed": "#001946",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "on-surface": "#121b2e",
+                      "on-error-container": "#93000a",
+                      "surface": "#f9f9ff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#edf0ff",
+                      "on-primary-container": "#c7d5ff",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "surface-dim": "#d1daf4",
+                      "on-secondary-fixed": "#001257",
+                      "on-secondary-container": "#24388b",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#d9e2fc",
+                      "error-container": "#ffdad6",
+                      "primary-container": "#2f59af",
+                      "surface-tint": "#315bb1",
+                      "primary": "#0a4096",
+                      "outline": "#747783",
+                      "on-tertiary-container": "#c7e16d",
+                      "secondary": "#4658ac",
+                      "tertiary": "#3c4b00",
+                      "secondary-container": "#94a6ff",
+                      "error": "#ba1a1a",
+                      "outline-variant": "#c3c6d4",
+                      "surface-container-low": "#f1f3ff",
+                      "on-background": "#121b2e",
+                      "on-tertiary-fixed": "#171e00",
+                      "surface-container-highest": "#d9e2fc",
+                      "background": "#f9f9ff",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-high": "#e1e8ff",
+                      "inverse-primary": "#b1c5ff",
+                      "surface-container": "#e9edff",
+                      "tertiary-fixed": "#d3ee78",
+                      "tertiary-container": "#516400",
+                      "primary-fixed": "#d9e2ff",
+                      "inverse-surface": "#273044",
+                      "secondary-fixed": "#dde1ff",
+                      "on-surface-variant": "#434652",
+                      "primary-fixed-dim": "#b1c5ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "8px",
+                      "xs": "4px",
+                      "lg": "24px",
+                      "xl": "32px",
+                      "md": "16px",
+                      "base": "8px",
+                      "gutter-mobile": "12px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "title-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "body-md": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "title-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-lg overflow-x-hidden min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm flex items-center justify-between px-margin-mobile h-16">
+<button class="text-primary active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary tracking-tight">Commande #SG-260803-1842</h1>
+<button class="text-primary active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">support_agent</span>
+</button>
+</header>
+<main class="flex-1 mt-16 pb-32 px-margin-mobile flex flex-col">
+<!-- Status Illustration Section -->
+<section class="py-xl flex flex-col items-center justify-center">
+<div class="relative w-48 h-48 mb-lg flex items-center justify-center">
+<!-- Atmospheric pulse effect -->
+<div class="absolute inset-0 bg-primary/10 rounded-full scale-110 pulse-active"></div>
+<div class="relative z-10 w-32 h-32 bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/30 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover opacity-90" data-alt="A premium 3D illustration of a boutique storefront in Algiers, featuring elegant signage and a clean architectural style. A floating glowing magnifying glass is inspecting the store entrance, symbolizing a quality review process. The lighting is soft and daylight-toned, using a palette of SpeedyGo primary blue and crisp whites to evoke trust and high-end delivery service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXmSdkRU8_L8kfLH6hXzVIM-tA2B7MNKLh6eaZvnyORk3pQPQ6UvEN7JKm5R2dVNAVzkZBsPGskxcwMHvz7KV41LFmXHsz42aVhVz8Jvg-eoTYsM0E7MghY84dQqlRvs6oEuGzEMlo8AiOpof1UrMK6smA7wR0bKOgcBaZtZ3F6iWOLKjG8tgpaBIt5Cbha1zz7PxjA6oURUvPhj43_ybL9o3TMRDFxmo7JFg9EF4JIj2n7FqfEH2Z">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary-container p-3 rounded-full shadow-xl">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">storefront</span>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center space-y-2">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">En attente de confirmation</h2>
+<p class="text-on-surface-variant px-md">Dar El Bahia vérifie la disponibilité de vos articles avant de valider votre commande.</p>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-high rounded-full mt-base">
+<span class="material-symbols-outlined text-label-md text-primary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<span class="font-label-md text-label-md text-on-surface">Depuis 2 minutes</span>
+</div>
+</div>
+</section>
+<!-- Timeline Section -->
+<section class="mb-lg space-y-4">
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant/20 shadow-sm">
+<div class="flex items-center gap-md relative">
+<!-- Commande Envoyée -->
+<div class="flex flex-col items-center z-10">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">check</span>
+</div>
+<span class="font-label-sm text-label-sm mt-xs text-on-surface-variant">Envoyée</span>
+</div>
+<!-- Line -->
+<div class="flex-1 h-0.5 bg-tertiary-fixed -mt-4"></div>
+<!-- Confirmation Marchand -->
+<div class="flex flex-col items-center z-10">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-md ring-4 ring-primary-container/20">
+<span class="material-symbols-outlined text-xl pulse-active">pending_actions</span>
+</div>
+<span class="font-label-md text-label-md mt-xs text-primary font-bold">Confirmation</span>
+</div>
+<!-- Line -->
+<div class="flex-1 h-0.5 bg-outline-variant -mt-4 opacity-30"></div>
+<!-- Livraison -->
+<div class="flex flex-col items-center z-10">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">delivery_dining</span>
+</div>
+<span class="font-label-sm text-label-sm mt-xs text-outline opacity-60">Livraison</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Order Summary Card -->
+<section class="space-y-4">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 shadow-sm">
+<div class="p-md bg-surface-container-low border-b border-outline-variant/10 flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Détails de la commande</span>
+<span class="font-label-md text-label-md bg-primary-container/10 text-primary px-2 py-1 rounded">Standard</span>
+</div>
+<div class="p-md space-y-lg">
+<!-- Merchant -->
+<div class="flex items-start gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern, high-quality photograph of a prestigious restaurant exterior named Dar El Bahia in Algiers. The image should feature elegant wooden textures, warm architectural lighting, and a refined professional atmosphere. The visual style is premium and clean, aligned with a corporate SpeedyGo aesthetic, emphasizing reliability and local heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkT2smvjAvV3B7tHza-LHsJbtLkSK8JWUqcZF64iziBQzHMgq4n9OquFwmL2SqVtjzlOT-E4j_wPVHu0dxDVK4YJVnbr_ctXXNaoOOqiA9GP2P1pGIUiUHdNobpHwVwFQBJoOSYjy9XU4A6KoF_qIkWzmf_5jwpg2sjhtYQPbRyZHagUj2eh0W50t2IZFiJ-8o0Kls9UpDVzp9oPA_If8t2zYmpIchL_NB55kAoWshXb89BGkDH950">
+</div>
+<div class="flex-1">
+<div class="text-on-surface-variant font-label-md uppercase tracking-wider">Marchand</div>
+<div class="font-title-md text-title-md text-on-surface">Dar El Bahia</div>
+</div>
+</div>
+<!-- Price & Address Grid -->
+<div class="grid grid-cols-2 gap-md pt-base border-t border-outline-variant/10">
+<div>
+<div class="text-on-surface-variant font-label-md uppercase tracking-wider">Total</div>
+<div class="font-title-lg text-title-lg text-primary">2 200 DZD</div>
+</div>
+<div class="text-right">
+<div class="text-on-surface-variant font-label-md uppercase tracking-wider">Adresse</div>
+<div class="font-label-lg text-label-lg text-on-surface truncate">Domicile (Sidi Djillali)</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Actions Section -->
+<footer class="fixed bottom-0 w-full bg-surface-container-lowest p-margin-mobile border-t border-outline-variant/10 shadow-[0_-4px_20px_rgba(0,0,0,0.03)]">
+<div class="max-w-md mx-auto space-y-md">
+<button class="w-full py-4 rounded-xl border border-error/20 text-error font-title-md hover:bg-error/5 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-xl">close</span>
+                Annuler la commande
+            </button>
+<p class="text-center font-label-sm text-label-sm text-outline-variant">
+                L'annulation est possible tant que le marchand n'a pas confirmé.
+            </p>
+</div>
+</footer>
+<!-- Interactive Layer: Simple Scroll Observer -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    header.classList.add('shadow-md');
+                    header.classList.remove('shadow-sm');
+                } else {
+                    header.classList.remove('shadow-md');
+                    header.classList.add('shadow-sm');
+                }
+            });
+
+            // Simulate elapsed time update
+            let minutes = 2;
+            const timeSpan = document.querySelector('.inline-flex span:last-child');
+            setInterval(() => {
+                // For demo purposes, we won't actually increment it too fast
+                // but this hooks up the logic
+            }, 60000);
+        });
+    </script>
+</body></html>

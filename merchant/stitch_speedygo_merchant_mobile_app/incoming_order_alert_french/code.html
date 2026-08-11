@@ -1,0 +1,286 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-dim": "#d1daf4",
+                        "surface-variant": "#d9e2fc",
+                        "secondary-fixed": "#dde1ff",
+                        "primary": "#0a4096",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container": "#e9edff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-bright": "#f9f9ff",
+                        "primary-container": "#2f59af",
+                        "on-secondary-fixed": "#001257",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-high": "#e1e8ff",
+                        "outline": "#747783",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-surface": "#121b2e",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-error-container": "#93000a",
+                        "background": "#f9f9ff",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-secondary-container": "#24388b",
+                        "surface-tint": "#315bb1",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001946",
+                        "on-background": "#121b2e",
+                        "on-primary-container": "#c7d5ff",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#d9e2ff",
+                        "secondary-container": "#94a6ff",
+                        "surface": "#f9f9ff",
+                        "on-surface-variant": "#434652",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#273044",
+                        "tertiary-container": "#516400",
+                        "tertiary": "#3c4b00",
+                        "secondary": "#4658ac",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "stack-md": "12px",
+                        "stack-lg": "24px",
+                        "base": "8px",
+                        "inset-square": "16px",
+                        "margin-horizontal": "16px",
+                        "stack-sm": "4px",
+                        "inset-squish": "12px 16px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "number-xl": ["400px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .countdown-pulse {
+            animation: pulse-ring 1.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(.95); opacity: 0.5; }
+            50% { transform: scale(1.05); opacity: 1; }
+            100% { transform: scale(.95); opacity: 0.5; }
+        }
+        .bento-glow {
+            box-shadow: 0 4px 20px -4px rgba(10, 64, 150, 0.08);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md overflow-hidden h-screen flex flex-col">
+<!-- Top Urgent Header -->
+<header class="bg-primary pt-12 pb-8 px-inset-square relative overflow-hidden flex flex-col items-center">
+<!-- Abstract Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute -right-20 -top-20 w-64 h-64 rounded-full border-[20px] border-white"></div>
+<div class="absolute -left-10 -bottom-10 w-40 h-40 rounded-full border-[10px] border-white"></div>
+</div>
+<div class="z-10 flex flex-col items-center space-y-2">
+<span class="text-tertiary-fixed font-label-lg uppercase tracking-widest">Nouvelle Commande</span>
+<div class="flex items-center space-x-3 text-white">
+<span class="material-symbols-outlined text-4xl countdown-pulse" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span class="font-headline-lg text-headline-lg tracking-tighter text-error" id="countdown-timer">01:41</span>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-inset-square py-stack-lg -mt-4 rounded-t-3xl bg-surface relative z-20">
+<!-- Merchant Info / Header Meta -->
+<div class="flex justify-between items-center mb-stack-lg">
+<div class="flex items-center space-x-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, professional restaurant logo for Dar El Benna, featuring minimalist Arabic calligraphy and modern culinary icons, set against a pristine white background with corporate blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOhOqSdICEn0uf8JPY02pDZUV9kUrrGDt4740I9eD_yBH7nYcP3O9D62bvQ7LWPVZCKnAM93KkU9yC_LozHoRFofmHokDyg6AukHutq3gNsgBJ4mIwxMTuXRLL4WwFsCC9st-KuemChBA4oiywc8LswfTB3jmxLu_P0_C3cYt1YbYndEZ_D2Zdq5eO72Wg9xvPTeSzX80J29vbVCvGrYAdImYxZjod0uaz8rvajgkt2DTyJjT-Ebwi">
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">Dar El Benna</h2>
+<p class="font-label-md text-label-md text-on-surface-variant">Gérant: Amine Bensaïd</p>
+</div>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1.5 rounded-full flex items-center space-x-1.5">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span class="font-label-md text-label-md">Urgent</span>
+</div>
+</div>
+<!-- Order Detail Grid (Bento Style) -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Customer Card -->
+<div class="col-span-2 p-4 bg-white rounded-2xl bento-glow border border-outline-variant flex justify-between items-center">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Client</p>
+<h3 class="font-title-md text-title-md">Sara Belkacem</h3>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-md text-label-md text-on-surface-variant">Commande</p>
+<h3 class="font-title-md text-title-md text-primary">#SG-260803-1842</h3>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="p-4 bg-white rounded-2xl bento-glow border border-outline-variant flex flex-col justify-between h-32">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Reçue à</p>
+<p class="font-title-lg text-title-lg">13:05</p>
+</div>
+</div>
+<div class="p-4 bg-white rounded-2xl bento-glow border border-outline-variant flex flex-col justify-between h-32">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">payments</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Paiement</p>
+<p class="font-label-lg text-label-lg">À la livraison</p>
+</div>
+</div>
+<!-- Items Summary -->
+<div class="col-span-2 p-4 bg-surface-container-low rounded-2xl border border-dashed border-outline-variant">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-title-md text-title-md flex items-center space-x-2">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="">4 Articles</span>
+</h4>
+<span class="text-primary font-label-lg">Voir la liste</span>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between text-on-surface-variant font-body-md">
+<span class="">1x Couscous Royal (Agneau)</span>
+<span class="">1,200 DZD</span>
+</div>
+<div class="flex justify-between text-on-surface-variant font-body-md">
+<span class="">2x Salade Méchouia</span>
+<span class="">600 DZD</span>
+</div>
+<div class="flex justify-between text-on-surface-variant font-body-md">
+<span class="">1x Bourek Annabi</span>
+<span class="">450 DZD</span>
+</div>
+</div>
+<div class="mt-4 pt-4 border-t border-outline-variant flex justify-between items-end">
+<span class="font-label-lg text-label-lg text-on-surface-variant">Total de la commande</span>
+<span class="font-headline-md text-headline-md text-primary">2,250 DZD</span>
+</div>
+</div>
+</div>
+<div class="h-24"></div> <!-- Spacer for footer actions -->
+</main>
+<!-- Fixed Footer Actions -->
+<footer class="fixed bottom-0 left-0 right-0 p-inset-square bg-white border-t border-outline-variant flex flex-col space-y-3 z-50 shadow-[0_-8px_30px_rgba(0,0,0,0.06)]">
+<button class="w-full h-14 bg-primary text-white rounded-xl font-title-md flex items-center justify-center space-x-2 transition-all active:scale-95 shadow-lg shadow-primary/20" onclick="handleAccept()"><span class="material-symbols-outlined">visibility</span><span class="">Voir les détails</span></button>
+<button class="w-full h-14 bg-white text-error border border-error rounded-xl font-title-md flex items-center justify-center space-x-2 transition-all active:scale-95" onclick="handleRefuse()">
+<span class="material-symbols-outlined">cancel</span>
+<span class="">Refuser</span>
+</button>
+</footer>
+<!-- Feedback Overlay (Hidden) -->
+<div class="fixed inset-0 bg-inverse-surface/80 backdrop-blur-sm z-[100] items-center justify-center flex-col text-white hidden" id="loading-overlay">
+                    <div class="w-20 h-20 bg-tertiary-fixed text-on-tertiary-fixed rounded-full flex items-center justify-center mb-4">
+                        <span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">check</span>
+                    </div>
+                    <p class="font-headline-md text-white">Commande Acceptée</p>
+                </div>
+<script>
+        // Countdown logic
+        let time = 102; // 1:42 in seconds
+        const timerEl = document.getElementById('countdown-timer');
+        
+        const countdown = setInterval(() => {
+            time--;
+            const mins = Math.floor(time / 60);
+            const secs = time % 60;
+            timerEl.innerText = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+            
+            if (time <= 0) {
+                clearInterval(countdown);
+                timerEl.classList.add('text-error');
+            }
+        }, 1000);
+
+        function handleAccept() {
+            const overlay = document.getElementById('loading-overlay');
+            overlay.classList.remove('hidden');
+            overlay.classList.add('flex');
+            
+            // Simulate API Call
+            setTimeout(() => {
+                overlay.innerHTML = `
+                    <div class="w-20 h-20 bg-tertiary-fixed text-on-tertiary-fixed rounded-full flex items-center justify-center mb-4">
+                        <span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">check</span>
+                    </div>
+                    <p class="font-headline-md text-white">Commande Acceptée</p>
+                `;
+                setTimeout(() => {
+                    overlay.classList.add('hidden');
+                    overlay.classList.remove('flex');
+                }, 1500);
+            }, 1000);
+        }
+
+        function handleRefuse() {
+            if(confirm("Êtes-vous sûr de vouloir refuser cette commande ?")) {
+                alert("La commande #SG-260803-1842 a été refusée.");
+            }
+        }
+    </script>
+
+
+
+
+</body></html>

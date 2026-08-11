@@ -1,0 +1,315 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Détails de la commande</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "outline": "#747783",
+                "on-error-container": "#93000a",
+                "primary-fixed-dim": "#b1c5ff",
+                "on-tertiary-fixed": "#171e00",
+                "on-secondary-fixed": "#001257",
+                "on-surface": "#121b2e",
+                "surface-container-highest": "#d9e2fc",
+                "surface": "#f9f9ff",
+                "primary": "#0a4096",
+                "primary-fixed": "#d9e2ff",
+                "secondary-fixed-dim": "#b9c3ff",
+                "surface-container": "#e9edff",
+                "secondary-container": "#94a6ff",
+                "on-secondary": "#ffffff",
+                "on-primary-container": "#c7d5ff",
+                "on-secondary-container": "#24388b",
+                "outline-variant": "#c3c6d4",
+                "tertiary-fixed-dim": "#b7d15f",
+                "tertiary": "#3c4b00",
+                "inverse-primary": "#b1c5ff",
+                "inverse-surface": "#273044",
+                "surface-container-lowest": "#ffffff",
+                "on-error": "#ffffff",
+                "on-background": "#121b2e",
+                "on-primary": "#ffffff",
+                "tertiary-container": "#516400",
+                "error": "#ba1a1a",
+                "background": "#f9f9ff",
+                "surface-container-low": "#f1f3ff",
+                "error-container": "#ffdad6",
+                "surface-container-high": "#e1e8ff",
+                "surface-dim": "#d1daf4",
+                "on-tertiary": "#ffffff",
+                "on-secondary-fixed-variant": "#2d3f93",
+                "surface-tint": "#315bb1",
+                "on-primary-fixed-variant": "#0e4298",
+                "secondary": "#4658ac",
+                "tertiary-fixed": "#d3ee78",
+                "primary-container": "#2f59af",
+                "on-surface-variant": "#434652",
+                "surface-variant": "#d9e2fc",
+                "secondary-fixed": "#dde1ff",
+                "surface-bright": "#f9f9ff",
+                "on-tertiary-fixed-variant": "#3d4c00",
+                "on-primary-fixed": "#001946",
+                "on-tertiary-container": "#c7e16d",
+                "inverse-on-surface": "#edf0ff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "xl": "32px",
+                "md": "16px",
+                "gutter-mobile": "12px",
+                "base": "8px",
+                "xs": "4px",
+                "sm": "8px",
+                "lg": "24px",
+                "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                "body-md": ["Inter"],
+                "title-md": ["Inter"],
+                "label-md": ["Inter"],
+                "headline-lg-mobile": ["Inter"],
+                "body-lg": ["Inter"],
+                "title-lg": ["Inter"],
+                "label-lg": ["Inter"],
+                "display-lg": ["Inter"],
+                "headline-lg": ["Inter"],
+                "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #f9f9ff;
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .status-blob {
+            background: radial-gradient(circle at 20% 20%, #d3ee78 0%, #b7d15f 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .order-card {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface">
+<!-- Top App Bar (As per JSON Authority) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-margin-mobile h-16 w-full bg-surface dark:bg-on-surface transition-colors duration-200">
+<div class="flex items-center gap-4">
+<button class="active:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed truncate max-w-[200px]">Détails de la commande</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high dark:hover:bg-surface-variant transition-colors duration-200 active:opacity-80">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">support_agent</span>
+</button>
+</header>
+<main class="pt-20 pb-32 px-margin-mobile max-w-2xl mx-auto space-y-6">
+<!-- 1. Status Header -->
+<section class="flex flex-col items-center text-center py-6 bg-surface-container-lowest rounded-xl order-card">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-tertiary text-4xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-1">Commande livrée</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">#SG-260803-1842</p>
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container rounded-full">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="font-label-md text-label-md">3 août 2026, 20:14</span>
+</div>
+</section>
+<!-- 2. Items List -->
+<section class="space-y-4">
+<h3 class="font-title-md text-title-md text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">restaurant_menu</span>
+                Articles commandés
+            </h3>
+<div class="bg-surface-container-lowest rounded-xl order-card divide-y divide-outline-variant/20">
+<!-- Item 1 -->
+<div class="p-4 flex gap-4">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex-shrink-0 relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A delicious close-up of a premium grilled chicken burger with golden buns, melted cheese, crisp lettuce, and fresh tomatoes on a minimalist clean wooden surface. Professional studio food photography with warm natural lighting and soft shadows, part of a high-end delivery service visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx16mo51lGTqLoVQUgCkyKCFKixxmcYB4YUcbnrbyFGOUZ4jPtv1HVeTp6O23BkSFFNnXMYbkOFBZYU7_0xJLH4NBqXykfzGcsUy5nbIVNIEVGaVnDxgxRGhXxvYqskbufS9O3PiLZhYV0ZwFUCPhMumvVOFGqjl_SVQ3tGLj35BJyFBHDcMjKzoYftrQYYJM2uAYlhPH93dpBVjUJTB_147IQwfuhx7ozsYyH7NtZSck9U1Qz37JE">
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-title-md text-title-md">2x Burger au poulet grillé</p>
+<p class="font-title-md text-title-md text-primary">1,700 DZD</p>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Configuration : Sans oignons, Sauce supplémentaire</p>
+<p class="font-label-sm text-label-sm text-outline mt-1">850 DZD par unité</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Delivery Information (Asymmetric Layout / Bento Feel) -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Merchant & Address -->
+<div class="bg-surface-container-lowest rounded-xl p-4 order-card space-y-4">
+<div>
+<h3 class="font-label-md text-label-md text-outline uppercase tracking-wider mb-2">Établissement</h3>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">storefront</span>
+</div>
+<div>
+<p class="font-title-md text-title-md">Dar El Bahia</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Restauration Traditionnelle &amp; Moderne</p>
+</div>
+</div>
+</div>
+<div class="pt-4 border-t border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-outline uppercase tracking-wider mb-2">Lieu de livraison</h3>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<p class="font-body-md text-body-md leading-relaxed">
+                            Cité 1500 Logements AADL, Bloc 12, Sidi Djillali, Sidi Bel Abbès
+                        </p>
+</div>
+</div>
+</div>
+<!-- Driver Card -->
+<div class="bg-primary text-on-primary rounded-xl p-4 flex flex-col justify-between order-card">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-label-md text-label-md opacity-80 uppercase tracking-wider">Coursier</h3>
+<div class="flex items-center gap-1 bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full border-2 border-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly, professional young Algerian delivery driver wearing a blue branded polo shirt. He has a warm smile and is standing in a clean, modern urban setting with soft morning light. The visual style is premium and high-trust for a logistics application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsYn0nrGztPaPMT6xpet_GMXiTeoEK29Hfdne_eLCrJKVmNmmmtg2H6QE-Ax3LAkN7IR3g3jF1G7LUZ-gS_ttbGD83Ll1IAmtKymHf1BJuKsrueykqY1VOwygSVcC_rT152N0V1hFGOsw0VR7_xckrwD0BPQr-_fAdxveiVYfjiKdTF5wk6_sH5_RYdzin8BjDtB1Js9WCFixJsJf4FUhpRfWFVwncIaTLwzbtXSxKypm4BB9Two2t">
+</div>
+<div>
+<p class="font-title-md text-title-md">Riad Mansouri</p>
+<p class="font-label-md text-label-md opacity-80">Scooter blanc • 16-123-22</p>
+</div>
+</div>
+</div>
+<div class="mt-6 flex gap-2">
+<button class="flex-1 bg-white/10 hover:bg-white/20 h-10 rounded-lg flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white">chat_bubble</span>
+</button>
+<button class="flex-1 bg-white/10 hover:bg-white/20 h-10 rounded-lg flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white">call</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 4. Payment Details -->
+<section class="bg-surface-container-lowest rounded-xl p-5 order-card space-y-4">
+<div class="flex justify-between items-center pb-2 border-b border-outline-variant/20">
+<h3 class="font-title-md text-title-md">Détails du paiement</h3>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span class="font-label-md text-label-md">Espèces à la livraison</span>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-body-md text-on-surface-variant">
+<span>Sous-total</span>
+<span>1,700 DZD</span>
+</div>
+<div class="flex justify-between text-body-md text-on-surface-variant">
+<span>Frais de livraison</span>
+<span>200 DZD</span>
+</div>
+<div class="flex justify-between text-body-md text-on-surface-variant">
+<span>Frais de service</span>
+<span>300 DZD</span>
+</div>
+<div class="flex justify-between items-center pt-4 mt-2 border-t border-outline-variant/40">
+<span class="font-title-lg text-title-lg text-on-surface">Total</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">2,200 DZD</span>
+</div>
+</div>
+</section>
+</main>
+<!-- 5. Actions Footer -->
+<footer class="fixed bottom-0 left-0 right-0 p-4 bg-white/80 backdrop-blur-xl border-t border-outline-variant/10 z-50 max-w-2xl mx-auto rounded-t-3xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary text-on-primary h-14 rounded-xl font-title-md text-title-md flex items-center justify-center gap-2 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined">reorder</span>
+                Recommander
+            </button>
+<div class="flex gap-3">
+<button class="flex-1 bg-surface-container text-primary h-12 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 active:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-sm">star</span>
+                    Noter la commande
+                </button>
+<button class="flex-1 bg-surface-container text-primary h-12 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 active:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-sm">receipt</span>
+                    Voir le reçu
+                </button>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for the status icon
+        window.addEventListener('load', () => {
+            const checkIcon = document.querySelector('.material-symbols-outlined.text-tertiary');
+            if (checkIcon) {
+                checkIcon.style.transition = 'transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+                checkIcon.style.transform = 'scale(0)';
+                setTimeout(() => {
+                    checkIcon.style.transform = 'scale(1)';
+                }, 300);
+            }
+        });
+
+        // Add subtle shadow on scroll for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-md');
+                header.classList.remove('bg-surface');
+                header.classList.add('bg-white');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('bg-surface');
+                header.classList.remove('bg-white');
+            }
+        });
+    </script>
+</body></html>

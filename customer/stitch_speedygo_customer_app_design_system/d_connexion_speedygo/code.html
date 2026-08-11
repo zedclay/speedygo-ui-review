@@ -1,0 +1,213 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Déconnexion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#516400",
+                    "outline": "#747783",
+                    "surface-bright": "#f9f9ff",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-background": "#121b2e",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9ff",
+                    "primary": "#0a4096",
+                    "on-primary-fixed": "#001946",
+                    "on-secondary-container": "#24388b",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "surface-variant": "#d9e2fc",
+                    "on-primary-container": "#c7d5ff",
+                    "secondary-fixed": "#dde1ff",
+                    "surface-tint": "#315bb1",
+                    "primary-fixed": "#d9e2ff",
+                    "primary-container": "#2f59af",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-secondary-fixed": "#001257",
+                    "surface-container-low": "#f1f3ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface-container-highest": "#d9e2fc",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#edf0ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#121b2e",
+                    "surface-dim": "#d1daf4",
+                    "surface-container": "#e9edff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#434652",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "secondary-container": "#94a6ff",
+                    "outline-variant": "#c3c6d4",
+                    "background": "#f9f9ff",
+                    "tertiary": "#3c4b00",
+                    "inverse-primary": "#b1c5ff",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#273044",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e1e8ff",
+                    "secondary": "#4658ac",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "gutter-mobile": "12px",
+                    "lg": "24px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "title-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .account-card-shadow {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar Section (Based on Shared Components JSON) -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface-dim shadow-sm flex items-center px-margin-mobile h-14">
+<button aria-label="Retour" class="mr-4 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary text-2xl">arrow_back</span>
+</button>
+<h1 class="font-title-md text-title-md text-primary">Déconnexion</h1>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow flex flex-col px-margin-mobile pt-lg max-w-lg mx-auto w-full">
+<!-- Header Text -->
+<div class="mb-xl text-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Voulez-vous vous déconnecter de SpeedyGo ?</h2>
+</div>
+<!-- Account Identity Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md mb-lg account-card-shadow flex items-center gap-4">
+<div class="relative">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary-fixed">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a young Algerian woman with a friendly expression. She has dark hair and is wearing a modern business-casual outfit. The background is a clean, soft-lit gradient of SpeedyGo primary blue and white, maintaining a premium corporate aesthetic with soft, high-key lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUoUi0ve5LNoRw0NKUI1JJLPZz-NoI_Hx4W4aYbmsnzehe2nNpsL65MYiSsZ1stMuyH6fFoAhYIPTC_FxDzDquYcyzExtFadqP5MNqwktmzKeOH2UQWwyN8Ia2hXOS-ITzgt1TdgRHQVDpFKA7440Ii9I2_DLMs2KaBXfWOtKOCwjmZSKcIBz5ZPkgYdbb17B2fcb-jv6tKa-zI4bmI5RO2UbaAIIMAaigCmqaN8KA10kCazVR3CTj">
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white p-1 rounded-full border-2 border-white">
+<span class="material-symbols-outlined text-[14px] leading-none" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="flex-grow">
+<p class="font-title-md text-title-md text-on-surface">Amel Benali</p>
+<p class="font-body-md text-body-md text-on-surface-variant">+213 555 12 34 56</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-label-sm text-tertiary" style="font-variation-settings: 'FILL' 1;">smartphone</span>
+<p class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Session active sur cet appareil</p>
+</div>
+</div>
+</div>
+<!-- Informative Note / Warning Section -->
+<div class="bg-surface-container rounded-xl p-md space-y-4 mb-xl">
+<div class="flex gap-4">
+<div class="mt-1">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Vos commandes en cours resteront liées à votre compte.
+                </p>
+</div>
+<div class="flex gap-4">
+<div class="mt-1">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">notifications_active</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Vous devrez vous reconnecter pour suivre vos livraisons.
+                </p>
+</div>
+<div class="flex gap-4">
+<div class="mt-1">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Votre panier et vos adresses enregistrées sont en sécurité.
+                </p>
+</div>
+</div>
+<!-- Spacer for push actions to bottom if needed, but centering on mobile is better -->
+<div class="mt-auto pb-xl flex flex-col gap-3 w-full">
+<!-- Primary Logout Action -->
+<button class="w-full bg-primary text-white h-14 rounded-xl font-title-md text-title-md flex items-center justify-center gap-2 active:scale-95 duration-200 transition-all shadow-md hover:bg-primary-container" onclick="handleLogout()">
+<span class="material-symbols-outlined">logout</span>
+                Se déconnecter
+            </button>
+<!-- Secondary Cancel Action -->
+<button class="w-full bg-transparent text-primary h-14 rounded-xl font-title-md text-title-md border border-primary active:bg-surface-container-high transition-colors">
+                Annuler
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Shell Suppression (Applied here as this is a focused task-page) -->
+<script>
+        function handleLogout() {
+            // Visual feedback for logout interaction
+            const btn = event.currentTarget;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">sync</span> Déconnexion...';
+            btn.classList.add('opacity-80');
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                // Success feedback before potential redirect simulation
+                btn.innerHTML = '<span class="material-symbols-outlined">check</span> À bientôt !';
+                btn.classList.remove('bg-primary');
+                btn.classList.add('bg-tertiary');
+            }, 1200);
+        }
+    </script>
+</body></html>

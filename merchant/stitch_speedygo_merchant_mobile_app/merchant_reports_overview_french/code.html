@@ -1,0 +1,268 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Merchant Reports Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#434652",
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-container-high": "#e1e8ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#0a4096",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary-fixed": "#001257",
+                        "tertiary-container": "#516400",
+                        "secondary": "#4658ac",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "secondary-fixed": "#dde1ff",
+                        "primary-container": "#2f59af",
+                        "on-surface": "#121b2e",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "on-primary-fixed": "#001946",
+                        "on-primary-container": "#c7d5ff",
+                        "inverse-surface": "#273044",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "outline": "#747783",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "inverse-primary": "#b1c5ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "secondary-container": "#94a6ff",
+                        "on-secondary-container": "#24388b",
+                        "on-tertiary-container": "#c7e16d",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f9f9ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-dim": "#d1daf4",
+                        "surface": "#f9f9ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-background": "#121b2e",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-error-container": "#93000a",
+                        "background": "#f9f9ff",
+                        "surface-tint": "#315bb1",
+                        "on-secondary-fixed-variant": "#2d3f93"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "24px",
+                        "inset-square": "16px",
+                        "base": "8px",
+                        "stack-sm": "4px",
+                        "gutter": "16px",
+                        "stack-md": "12px",
+                        "inset-squish": "12px 16px",
+                        "margin-horizontal": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { -webkit-tap-highlight-color: transparent; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen w-full flex flex-col mx-auto relative max-w-[390px] overflow-x-hidden pb-[80px]">
+<!-- Top App Bar -->
+<header class="w-full sticky top-0 bg-surface shadow-sm z-50 flex items-center justify-between px-margin-horizontal h-14 w-full z-50">
+<div class="flex items-center gap-3">
+<button aria-label="Store Profile Avatar" class="w-8 h-8 rounded-full overflow-hidden active:scale-95 duration-100 flex items-center justify-center bg-surface-variant text-primary">
+<span class="material-symbols-outlined text-[20px]" data-icon="storefront">storefront</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary truncate">Rapports et Performance</h1>
+</div>
+<button aria-label="notifications" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="flex-1 flex flex-col p-margin-horizontal gap-stack-lg overflow-y-auto">
+<!-- Period Selector -->
+<section class="w-full">
+<div class="flex overflow-x-auto hide-scrollbar gap-2 pb-2">
+<button class="whitespace-nowrap px-4 py-2 rounded-full font-label-lg text-label-lg bg-primary text-on-primary transition-colors">Aujourd'hui</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">Hier</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">Cette semaine</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">Ce mois</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full font-label-lg text-label-lg bg-surface-container border border-outline-variant text-on-surface-variant hover:bg-surface-container-high transition-colors">Personnalisé</button>
+</div>
+</section>
+<!-- KPI Grid -->
+<section class="grid grid-cols-2 gap-stack-md w-full">
+<!-- Ventes -->
+<button class="bg-surface-container-lowest border border-outline-variant rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col justify-between text-left active:scale-95 transition-all duration-100">
+<div class="flex items-center justify-between mb-2 w-full">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wide">Ventes</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-outline text-[20px]" data-icon="payments">payments</span>
+<span class="material-symbols-outlined text-outline text-[18px]">chevron_right</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">42 300 DZD</span>
+<div class="flex items-center gap-1 mt-1 text-tertiary-container bg-[#f0f9eb] w-fit px-1.5 py-0.5 rounded font-label-md text-label-md">
+<span class="material-symbols-outlined text-[14px]" data-icon="trending_up">trending_up</span>
+<span class="">+8%</span>
+</div>
+</div>
+</button>
+<!-- Commandes -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wide">Commandes</span>
+<span class="material-symbols-outlined text-outline text-[20px]" data-icon="receipt_long">receipt_long</span>
+</div>
+<div class="flex flex-col justify-end h-full">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">18</span>
+</div>
+</div>
+<!-- Temps de prép. moy. -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wide line-clamp-1">Temps prép. moy.</span>
+<span class="material-symbols-outlined text-outline text-[20px]" data-icon="timer">timer</span>
+</div>
+<div class="flex flex-col justify-end h-full">
+<span class="font-title-lg text-title-lg text-on-surface font-bold">23 min</span>
+</div>
+</div>
+<!-- Annulations -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wide">Annulations</span>
+<span class="material-symbols-outlined text-outline text-[20px]" data-icon="cancel">cancel</span>
+</div>
+<div class="flex flex-col justify-end h-full">
+<span class="font-title-lg text-title-lg text-error font-bold">2</span>
+</div>
+</div>
+</section>
+<!-- Numeric Summary Banner -->
+<div class="bg-surface-variant rounded-lg p-3 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]" data-icon="update">update</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Dernière mise à jour : 13:00</span>
+</div>
+<!-- Trend Chart Section (Placeholder for complex chart) -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col gap-3">
+<h2 class="font-title-md text-title-md text-on-surface">Tendance des ventes</h2>
+<div class="w-full h-32 bg-surface-container-low rounded-lg relative overflow-hidden flex items-end">
+<!-- Simple pure CSS representation of a line chart trend -->
+<svg class="w-full h-full text-primary" preserveAspectRatio="none" viewBox="0 0 100 40">
+<path d="M0,40 L0,30 C20,25 30,35 50,20 C70,5 80,15 100,10 L100,40 Z" fill="currentColor" fill-opacity="0.1"></path>
+<path d="M0,30 C20,25 30,35 50,20 C70,5 80,15 100,10" fill="none" stroke="currentColor" stroke-width="2"></path>
+</svg>
+</div>
+</section>
+<!-- Popular Products Section -->
+<section class="flex flex-col gap-stack-md">
+<div class="flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-on-surface">Produits les plus vendus</h2>
+<button class="text-primary font-label-lg text-label-lg active:scale-95 transition-all">Voir tout</button>
+</div>
+<div class="flex flex-col gap-2">
+<!-- Rank 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center font-title-md text-title-md font-bold">1</div>
+<div class="flex-1 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Couscous Royal</span>
+<span class="font-body-md text-body-md text-on-surface-variant">8 commandes</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">12 400 DZD</span>
+</div>
+<!-- Rank 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-surface-container-high text-on-surface-variant flex items-center justify-center font-title-md text-title-md font-bold">2</div>
+<div class="flex-1 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Chorba Frik</span>
+<span class="font-body-md text-body-md text-on-surface-variant">5 commandes</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">2 500 DZD</span>
+</div>
+<!-- Rank 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-surface-container-high text-on-surface-variant flex items-center justify-center font-title-md text-title-md font-bold">3</div>
+<div class="flex-1 flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Boisson Sélecto</span>
+<span class="font-body-md text-body-md text-on-surface-variant">4 commandes</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">600 DZD</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter py-base h-[80px] bg-surface-container border-t border-outline-variant shadow-[0_-2px_10px_0_rgba(0,0,0,0.04)] rounded-t-xl md:hidden"><button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200">
+  <span class="material-symbols-outlined text-[24px]">home</span>
+  <span class="font-label-md text-label-md mt-1">Accueil</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200">
+  <span class="material-symbols-outlined text-[24px]">receipt_long</span>
+  <span class="font-label-md text-label-md mt-1">Commandes</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200">
+  <span class="material-symbols-outlined text-[24px]">inventory_2</span>
+  <span class="font-label-md text-label-md mt-1">Catalogue</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 transition-all active:scale-90 duration-200">
+  <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+  <span class="font-label-md text-label-md mt-1 font-semibold">Rapports</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200">
+  <span class="material-symbols-outlined text-[24px]">person</span>
+  <span class="font-label-md text-label-md mt-1">Profil</span>
+</button></nav>
+
+
+
+
+</body></html>

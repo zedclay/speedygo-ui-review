@@ -1,0 +1,200 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f3fb",
+                        "on-secondary-fixed": "#001257",
+                        "on-surface-variant": "#434652",
+                        "on-background": "#1a1b21",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#eeedf5",
+                        "background": "#faf8ff",
+                        "surface-bright": "#faf8ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-variant": "#e2e2ea",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container-high": "#e8e7ef",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#dad9e1",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-fixed": "#001946",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#516400",
+                        "secondary-fixed": "#dde1ff",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "secondary": "#4658ac",
+                        "outline-variant": "#c3c6d4",
+                        "surface": "#faf8ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "tertiary": "#3c4b00",
+                        "on-primary-container": "#c7d5ff",
+                        "inverse-surface": "#2f3036",
+                        "secondary-container": "#94a6ff",
+                        "on-surface": "#1a1b21",
+                        "surface-container-highest": "#e2e2ea",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-tint": "#315bb1",
+                        "inverse-primary": "#b1c5ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "primary-container": "#2f59af",
+                        "inverse-on-surface": "#f0f0f8",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary-container": "#24388b",
+                        "primary": "#0a4096",
+                        "outline": "#747783"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "unit": "4px",
+                        "stack-md": "16px",
+                        "touch-target": "48px",
+                        "gutter": "12px",
+                        "edge-margin": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+        .otp-input:focus {
+            border-bottom: 2px solid #0a4096 !important;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex flex-col">
+<!-- Top Bar -->
+<header class="sticky top-0 z-10 bg-background/80 backdrop-blur-md flex items-center h-16 px-edge-margin border-b border-outline-variant/30">
+<button aria-label="Retour" class="flex items-center justify-center w-touch-target h-touch-target -ml-2 text-on-background active:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-headline-sm text-on-background ml-2">Vérification</h1>
+</header>
+<main class="flex-1 flex flex-col px-edge-margin pt-stack-lg max-w-md mx-auto w-full">
+<!-- Heading Section -->
+<div class="mb-stack-lg">
+<h2 class="text-headline-lg text-on-background mb-unit">Vérifiez votre numéro</h2>
+<p class="text-body-md text-on-surface-variant">Code envoyé au <span class="font-semibold text-on-background">+213 555 31 84 26</span></p>
+</div>
+<!-- OTP Inputs -->
+<div class="flex justify-between gap-2 py-6">
+<input autofocus="" class="otp-input w-full h-14 text-center text-headline-md font-bold border-0 border-b-2 border-outline-variant bg-transparent focus:ring-0 focus:outline-none transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+<input class="otp-input w-full h-14 text-center text-headline-md font-bold border-0 border-b-2 border-outline-variant bg-transparent focus:ring-0 focus:outline-none transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+<input class="otp-input w-full h-14 text-center text-headline-md font-bold border-0 border-b-2 border-outline-variant bg-transparent focus:ring-0 focus:outline-none transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+<input class="otp-input w-full h-14 text-center text-headline-md font-bold border-0 border-b-2 border-outline-variant bg-transparent focus:ring-0 focus:outline-none transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+<input class="otp-input w-full h-14 text-center text-headline-md font-bold border-0 border-b-2 border-outline-variant bg-transparent focus:ring-0 focus:outline-none transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+<input class="otp-input w-full h-14 text-center text-headline-md font-bold border-0 border-b-2 border-outline-variant bg-transparent focus:ring-0 focus:outline-none transition-all" inputmode="numeric" maxlength="1" type="text" value="">
+</div>
+<!-- Timer and Resend Actions -->
+<div class="mt-stack-md flex flex-col items-center gap-stack-sm text-center">
+<p class="text-label-lg text-on-surface-variant" id="countdown-text">
+                Renvoyer le code dans <span class="font-bold text-on-surface" id="timer">00:30</span>
+</p>
+<button class="text-primary font-bold text-label-lg hover:underline transition-all hidden" id="resend-btn">
+                Renvoyer le code
+            </button>
+<button class="flex items-center gap-1 text-primary-container font-medium text-label-lg mt-stack-sm active:opacity-70">
+<span class="material-symbols-outlined text-lg">edit</span>
+                Modifier le numéro
+            </button>
+</div>
+<!-- Illustration / Background Context -->
+<div class="mt-auto py-stack-lg flex justify-center opacity-40 grayscale group overflow-hidden">
+<div class="rounded-full bg-surface-container flex items-center justify-center w-32 h-32">
+<span class="material-symbols-outlined text-[80px] text-primary">security</span>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Action -->
+<footer class="p-edge-margin bg-background border-t border-outline-variant/30">
+<button class="w-full h-touch-target bg-primary text-on-primary rounded-xl font-bold text-body-lg shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform flex items-center justify-center opacity-40 pointer-events-none" disabled="true">
+            Vérifier le code
+        </button>
+</footer>
+<script>
+        // OTP Focus Management
+        const inputs = document.querySelectorAll('.otp-input');
+        inputs.forEach((input, index) => {
+            input.addEventListener('input', (e) => {
+                if (e.target.value.length === 1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && !e.target.value && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+        });
+
+        // Timer Logic
+        let seconds = 55;
+        const timerSpan = document.getElementById('timer');
+        const countdownText = document.getElementById('countdown-text');
+        const resendBtn = document.getElementById('resend-btn');
+
+        const interval = setInterval(() => {
+            seconds--;
+            const min = Math.floor(seconds / 60);
+            const sec = seconds % 60;
+            timerSpan.textContent = `${min.toString().padStart(2, '0')}:${sec.toString().padStart(2, '0')}`;
+
+            if (seconds <= 0) {
+                clearInterval(interval);
+                countdownText.classList.add('hidden');
+                resendBtn.classList.remove('hidden');
+            }
+        }, 1000);
+
+        // Resend button visual feedback
+        resendBtn.addEventListener('click', () => {
+            alert("Un nouveau code a été envoyé !");
+            // Logic to restart timer would go here
+        });
+    </script>
+
+
+
+
+</body></html>

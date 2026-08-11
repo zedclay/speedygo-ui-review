@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Sélection de la langue</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            arabic: ['Noto Sans Arabic', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: '#2f59af',
+              light: '#f1f3ff',
+            },
+            surface: {
+              DEFAULT: '#f9f9ff',
+            },
+            text: {
+              main: '#0e172a',
+              muted: '#475569',
+            }
+          },
+          borderRadius: {
+            'xl': '1rem',
+            '2xl': '1.5rem',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-utilities">
+    body {
+      background-color: theme('colors.surface.DEFAULT');
+      color: theme('colors.text.main');
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .card-shadow {
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .check-icon {
+      background-color: #d9f99d; /* lime-200 */
+      color: #166534; /* green-800 */
+    }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+<!-- BEGIN: Main Container -->
+<main class="w-full max-w-[390px] min-h-[844px] bg-[#F7F9FC] flex flex-col px-6 py-12 relative overflow-hidden shadow-lg">
+<!-- BEGIN: Header & Logo Section -->
+<div class="flex flex-col items-center mt-8 mb-10">
+<!-- App Icon -->
+<div class="w-24 h-24 rounded-2xl overflow-hidden shadow-md mb-8">
+<img alt="SpeedyGo Logo" class="w-full h-full object-cover scale-150 object-center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7I8iN2nNyT-8coc9u_1UeBAGkl1UEgaTs74f0xN8QkQa47stGabPkwRwnt4FHeBy_N9R4MhGT6ZZbaO3TrETaWdN1YdHblU4WpLW3O0ktL0lYduTzT8Gw4XPfT76qtcPsFajVsQMnVABFxmpcyJr3-On2NUjDtViZKLO91EoXArB9tyMY__mb7C-hT_TXIYpTxd3RPFr36w8tJ1DSKbXu58CB5klA6ebWG2MrlkONWochvKqC3L0MTa0ARcY3O068VA">
+</div>
+<!-- Titles -->
+<h1 class="text-3xl font-bold text-[#0F172A] mb-3 text-center tracking-tight">
+        Choisissez votre langue
+      </h1>
+<p class="text-[15px] text-[#475569] text-center leading-relaxed px-4">
+        Vous pourrez changer la langue plus tard depuis votre profil.
+      </p>
+</div>
+<!-- END: Header & Logo Section -->
+<!-- BEGIN: Language Selection Options -->
+<div class="flex flex-col gap-4 mb-8">
+<!-- Selected Option (Français) -->
+<label class="relative flex items-center justify-between p-5 rounded-2xl border-2 border-brand bg-brand-light cursor-pointer transition-colors">
+<input checked="" class="peer sr-only" name="language" type="radio" value="fr">
+<div class="flex flex-col">
+<span class="text-lg font-bold text-[#0F172A] mb-0.5">Français</span>
+<span class="text-sm text-[#475569]">De gauche à droite</span>
+</div>
+<!-- Check Indicator -->
+<div class="w-6 h-6 rounded-full check-icon flex items-center justify-center flex-shrink-0">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+</label>
+<!-- Unselected Option (العربية) -->
+<label class="relative flex items-center justify-between p-5 rounded-2xl border border-gray-200 bg-white cursor-pointer card-shadow hover:border-gray-300 transition-colors">
+<input class="peer sr-only" name="language" type="radio" value="ar">
+<!-- Text container forced to RTL visually for alignment matching screenshot -->
+<div class="flex flex-col items-end flex-grow font-arabic">
+<span class="text-lg font-bold text-[#0F172A] mb-0.5" dir="rtl">العربية</span>
+<span class="text-sm text-[#475569]" dir="rtl">من اليمين إلى اليسار</span>
+</div>
+<!-- Empty Circle Indicator -->
+<div class="w-6 h-6 rounded-full border border-gray-300 bg-white flex-shrink-0 ml-4"></div>
+</label>
+</div>
+<!-- END: Language Selection Options -->
+<!-- BEGIN: Action Section -->
+<div class="mt-auto flex flex-col gap-4 pb-8">
+<!-- Continue Button -->
+<button class="w-full bg-brand hover:bg-[#25468b] text-white font-semibold py-4 rounded-xl text-lg transition-colors shadow-sm">
+        Continuer
+      </button>
+<!-- Terms Link -->
+<p class="text-xs text-center text-[#475569]">
+        En continuant, vous acceptez nos 
+        <a class="text-brand hover:underline font-medium" href="#">Conditions d'utilisation</a>
+</p>
+</div>
+<!-- END: Action Section -->
+</main>
+<!-- END: Main Container -->
+</body></html>

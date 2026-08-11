@@ -1,0 +1,328 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=390, height=844, initial-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Mes Commandes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#121b2e",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f1f3ff",
+                        "inverse-surface": "#273044",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-variant": "#d9e2fc",
+                        "on-surface-variant": "#434652",
+                        "tertiary-fixed": "#d3ee78",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#001257",
+                        "on-secondary-container": "#24388b",
+                        "tertiary": "#3c4b00",
+                        "primary": "#0a4096",
+                        "secondary": "#4658ac",
+                        "surface-dim": "#d1daf4",
+                        "surface-bright": "#f9f9ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container-high": "#e1e8ff",
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-surface": "#121b2e",
+                        "outline-variant": "#c3c6d4",
+                        "background": "#f9f9ff",
+                        "on-primary-fixed": "#001946",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#516400",
+                        "surface-tint": "#315bb1",
+                        "outline": "#747783",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container": "#e9edff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#2f59af"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin-mobile": "16px",
+                        "gutter-mobile": "12px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab-indicator {
+            height: 3px;
+            border-radius: 3px 3px 0 0;
+        }
+        .order-card {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: transform 0.1s ease-in-out;
+        }
+        .order-card:active {
+            transform: scale(0.98);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen text-on-surface">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface-dim shadow-[0_2px_8px_rgba(0,0,0,0.04)] flex items-center justify-between px-margin-mobile h-16">
+<div class="flex items-center gap-3">
+<button class="p-2 -ml-2 text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-title-lg text-title-lg-mobile text-on-surface">Mes commandes</h1>
+</div>
+<button class="p-2 -mr-2 text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low transition-colors rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+</header>
+<!-- Navigation Tabs -->
+<nav class="bg-surface sticky top-16 z-30 flex w-full border-b border-outline-variant/30">
+<button class="flex-1 py-4 flex flex-col items-center justify-center relative text-on-surface-variant/60 font-label-lg text-label-lg">
+<span>En cours</span>
+</button>
+<button class="flex-1 py-4 flex flex-col items-center justify-center relative text-primary font-label-lg text-label-lg font-bold">
+<span>Terminées</span>
+<div class="absolute bottom-0 w-1/2 bg-primary active-tab-indicator"></div>
+</button>
+<button class="flex-1 py-4 flex flex-col items-center justify-center relative text-on-surface-variant/60 font-label-lg text-label-lg">
+<span>Annulées</span>
+</button>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 px-margin-mobile pt-md pb-xl overflow-y-auto bg-surface">
+<!-- Active Order (Pinned or High Priority Section) -->
+<div class="mb-lg">
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-md">Commande active</h2>
+<div class="order-card bg-surface-container-lowest border border-primary/10 rounded-xl p-md">
+<div class="flex justify-between items-start mb-md">
+<div class="flex gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden shrink-0 border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A professional close-up photograph of an artisanal pizza with melting mozzarella, fresh basil leaves, and a blistered crust, set against a warm, rustic Italian kitchen background. The lighting is soft and inviting, emphasizing the textures of the food. The style is modern, clean, and high-end, consistent with a premium delivery service brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATp4wDtIdAqgt42M7sSoyM9Y0lIQawrtlBPKi3JB11N1GnLQ4l7NsXvf7KRfKtY4eyz4OCOLkyVNb_aDU-6ev9BbkMdH5ARGqFqKAEyeUvR7L6fEwIwvkrQwM-zMrkUPpXI-AEnd5ZzTuiwQ6G2Ajvw5XQGbYs_oW9cLTD1cU_IeRdcTpf0TJ6twy2zvDUn6ObI8yP1qDqIqahJr4zzYs4fZq71eFxWl-2WWeFitTdbgVJn1PoX4Vs">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Pizzeria Napoli</h3>
+<p class="font-label-sm text-label-sm text-outline">#SG-260804-0912</p>
+</div>
+</div>
+<div class="bg-primary-container/20 text-primary-container px-3 py-1 rounded-full flex items-center gap-1.5 animate-pulse">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md font-bold text-primary">En préparation</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-md pt-md border-t border-outline-variant/10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="schedule">schedule</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Livraison prévue à 12:45</span>
+</div>
+<button class="bg-primary text-white px-lg py-2 rounded-xl font-label-lg text-label-lg hover:brightness-110 active:scale-95 transition-all">
+                        Suivre
+                    </button>
+</div>
+</div>
+</div>
+<!-- Order History List -->
+<h2 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-md">Historique</h2>
+<div class="space-y-md">
+<!-- Order 2: Completed -->
+<div class="order-card bg-surface-container-lowest rounded-xl p-md border border-outline-variant/10">
+<div class="flex justify-between items-start mb-base">
+<div class="flex gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden shrink-0 border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A high-quality culinary shot of traditional Algerian cuisine from Dar El Bahia, featuring a steaming tagine with slow-cooked meat and vibrant vegetables. The scene is elegantly lit with a focus on rich textures and warm colors, capturing a sense of luxury and authenticity. The aesthetic is clean and professional, using a bright and modern light-mode background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBePzv8pT_x1YFfaa-J4U_x4Jl__uIBWuPPIKvIU-OsVVB_Db9kN8Wm8VqZWlFgELTIWzPjblRGOuit3ggrM28gI7dhO-I_A0Na0H8uAidW1OTdi1hTFhiwgvixz2pcHB2KaM5mCQQiSMcNjTB7wPDjxNJCm_gtas_oq7bU-bxFjvXwmthnxG94conm-XM9rCMzSu0QiI8bHS0oWfDi68vNlinx5Ql6gxZMS1ymZJSQL4LKP3E8bGma">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Dar El Bahia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Amel Benali • Sidi Bel Abbès</p>
+</div>
+</div>
+<div class="bg-tertiary/10 text-tertiary px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md font-bold">Livrée</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-md">
+<div>
+<p class="font-label-sm text-label-sm text-outline">3 août 2026, 20:14 • #SG-260803-1842</p>
+<p class="font-title-md text-title-md text-on-surface mt-1">2 200 DZD</p>
+</div>
+<button class="text-primary border border-primary/20 px-md py-2 rounded-xl font-label-md text-label-md hover:bg-primary/5 active:scale-95 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="refresh">refresh</span>
+                        Commander
+                    </button>
+</div>
+</div>
+<!-- Order 3: Completed -->
+<div class="order-card bg-surface-container-lowest rounded-xl p-md border border-outline-variant/10">
+<div class="flex justify-between items-start mb-base">
+<div class="flex gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden shrink-0 border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A sleek and professional display of a gourmet burger and golden fries from Le Gourmet. The shot is captured in a minimalist, modern studio style with clean lighting that highlights the freshness of the ingredients. The composition is artistic yet commercial, fitting for a high-end food delivery app's order history page." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtAemZ7VDgRAjc6KS30uWgEQjsomLt9xsLSGZpHLqpGL4qZ9SDny-zoizIwiNAUu94BR-888Q0wc6C3B6ffsSrx9nO3S-JTyPizPbtsW196fZKN00cmeYGYcRzr2QJyCU84oszlk5KUKWWbY8fY84Tm1HeL-vAlX76EEYZLj_TtZqV41bJYs4_K4qsKAdWfG6ekwbAWm8X4MBPyYdNgK-Ai6c1EjYki3pxrvvom3u85ASsAbvai79m">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Le Gourmet</h3>
+<p class="font-label-sm text-label-sm text-outline">#SG-260731-1255</p>
+</div>
+</div>
+<div class="bg-tertiary/10 text-tertiary px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md font-bold">Livrée</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-md">
+<div>
+<p class="font-label-sm text-label-sm text-outline">31 juil. 2026</p>
+<p class="font-title-md text-title-md text-on-surface mt-1">1 850 DZD</p>
+</div>
+<button class="text-primary border border-primary/20 px-md py-2 rounded-xl font-label-md text-label-md hover:bg-primary/5 active:scale-95 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="refresh">refresh</span>
+                        Commander
+                    </button>
+</div>
+</div>
+<!-- Order 4: Cancelled -->
+<div class="order-card bg-surface-container-lowest rounded-xl p-md border border-outline-variant/10 opacity-80">
+<div class="flex justify-between items-start mb-base">
+<div class="flex gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden shrink-0 grayscale border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist logo presentation for a fast-food brand on a white background. The image is designed to be a placeholder for a cancelled order, maintaining a professional and high-end aesthetic without distractions. The colors are muted, and the lighting is even and flat, suggesting a reliable and systematic design environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9YgKGGMy_H9BvtYjnNzuavRxL2LR3_JW7NG0xG-Faln30oEe9lvNSChaGatJyAt8Pd3o31g7JaOlcdsIU78w9sMKZ1_HYzoD1Y_9lcSS4u55n3B0FUGKUnxRMOQ93sZzTpkGI2Y3UQoi2o7HqqsNnhgkkPElBvNiHGdsti4ANszYmZFb1V371aDJQn21o9VhylxPBgMIIZz_oNk05RiM8xnyNuxUxG7Q5Mh2bFZkYu52SDOaYKrvH">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Burger King</h3>
+<p class="font-label-sm text-label-sm text-outline">#SG-260725-1420</p>
+</div>
+</div>
+<div class="bg-error/10 text-error px-3 py-1 rounded-full">
+<span class="font-label-md text-label-md font-bold">Annulée</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-md">
+<div>
+<p class="font-label-sm text-label-sm text-outline">25 juil. 2026</p>
+<p class="font-title-md text-title-md text-on-surface mt-1">1 200 DZD</p>
+</div>
+<button class="text-on-surface-variant border border-outline-variant/30 px-md py-2 rounded-xl font-label-md text-label-md hover:bg-surface-container-low active:scale-95 transition-all">
+                        Détails
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<footer class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 bg-surface dark:bg-surface-container-lowest border-t border-outline-variant dark:border-outline shadow-[0_-4px_12px_rgba(10,64,150,0.08)] z-50">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant opacity-60 hover:bg-surface-container-high transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant opacity-60 hover:bg-surface-container-high transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-md text-label-md mt-1">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-fixed-dim text-on-primary-container dark:text-on-primary-fixed rounded-2xl px-4 py-1 transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="receipt_long" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label-md text-label-md font-bold">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant opacity-60 hover:bg-surface-container-high transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-label-md text-label-md mt-1">Wallet</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant opacity-60 hover:bg-surface-container-high transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</button>
+</footer>
+<script>
+        // Simple Micro-interaction for tabs
+        document.querySelectorAll('nav button').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('nav button').forEach(btn => {
+                    btn.classList.remove('text-primary', 'font-bold');
+                    btn.classList.add('text-on-surface-variant/60');
+                    const indicator = btn.querySelector('.active-tab-indicator');
+                    if (indicator) indicator.remove();
+                });
+                this.classList.add('text-primary', 'font-bold');
+                this.classList.remove('text-on-surface-variant/60');
+                const indicator = document.createElement('div');
+                indicator.className = 'absolute bottom-0 w-1/2 bg-primary active-tab-indicator';
+                this.appendChild(indicator);
+            });
+        });
+
+        // Pull-to-refresh simulation
+        let startY;
+        document.body.addEventListener('touchstart', e => { startY = e.touches[0].pageY; }, {passive: true});
+        document.body.addEventListener('touchmove', e => {
+            const y = e.touches[0].pageY;
+            if (document.documentElement.scrollTop === 0 && y > startY + 50) {
+                // Potential pull to refresh visual trigger
+            }
+        }, {passive: true});
+    </script>
+</body></html>

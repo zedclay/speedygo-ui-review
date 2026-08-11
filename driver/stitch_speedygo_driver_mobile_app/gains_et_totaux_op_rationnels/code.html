@@ -1,0 +1,281 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mes Gains - SpeedyGo Driver</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#d3ee78",
+                      "on-surface-variant": "#434652",
+                      "background": "#faf8ff",
+                      "on-secondary": "#ffffff",
+                      "primary-container": "#2f59af",
+                      "on-background": "#1a1b21",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "tertiary-container": "#516400",
+                      "on-error": "#ffffff",
+                      "outline-variant": "#c3c6d4",
+                      "on-primary-fixed": "#001946",
+                      "surface-container-highest": "#e2e2ea",
+                      "inverse-on-surface": "#f0f0f8",
+                      "surface-dim": "#dad9e1",
+                      "outline": "#747783",
+                      "secondary-fixed": "#dde1ff",
+                      "on-secondary-container": "#24388b",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "surface-container-high": "#e8e7ef",
+                      "error": "#ba1a1a",
+                      "inverse-primary": "#b1c5ff",
+                      "primary": "#0a4096",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-container": "#c7d5ff",
+                      "surface-bright": "#faf8ff",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "tertiary": "#3c4b00",
+                      "surface-tint": "#315bb1",
+                      "surface-container": "#eeedf5",
+                      "surface-variant": "#e2e2ea",
+                      "inverse-surface": "#2f3036",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "on-secondary-fixed": "#001257",
+                      "on-tertiary-container": "#c7e16d",
+                      "surface-container-low": "#f3f3fb",
+                      "primary-fixed": "#d9e2ff",
+                      "on-tertiary-fixed": "#171e00",
+                      "surface": "#faf8ff",
+                      "secondary": "#4658ac",
+                      "secondary-container": "#94a6ff",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "on-surface": "#1a1b21",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "edge-margin": "16px",
+                      "stack-md": "16px",
+                      "unit": "4px",
+                      "stack-sm": "8px",
+                      "stack-lg": "24px",
+                      "gutter": "12px",
+                      "touch-target": "48px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "price-display": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "price-display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "26px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        body {
+            width: 390px;
+            height: 844px;
+            margin: 0 auto;
+            overflow-x: hidden;
+            background-color: #f7f9fc;
+        }
+        /* Custom scrollbar for horizontal chip list */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md flex flex-col relative overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container font-headline-sm-mobile shadow-md dark:shadow-none flex justify-between items-center w-full px-edge-margin h-touch-target docked full-width top-0 z-40 sticky">
+<!-- Leading: Avatar -->
+<div class="flex items-center">
+<img alt="Driver Profile Picture" class="w-8 h-8 rounded-full border-2 border-on-primary object-cover" data-alt="A close up, professional portrait of an Algerian delivery driver wearing a clean blue polo shirt and a cap. He has a warm smile, dark hair, and a neat beard. The background is slightly blurred showing a sunny, urban outdoor setting with a white van. The lighting is bright and natural, reflecting a reliable and friendly mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOxvxvBVfXCR0EVi1XoIVC3Wwqhod3MrRQq2ACkM_hLW5H8ZMtP3uj7uY7jrNjYujucNG-CHFl3PcrMDYP5fAQ5L3pnXhF0oVOgTwT0bfT-GSG6Wri7Ctlt5CQ4Hy15iOzjJModNtLNM57ammp8mNYaUaYTbdk-XXHNxU72COr5CQHb9zF8TJmqqccDgOPoAqYwMIc2aBZZAMH4FzZwePBct7N_vJ7Ji-TPgfM7Dps8Q4lb7yLf-FG">
+</div>
+<!-- Headline -->
+<div class="text-headline-md font-headline-md font-bold text-on-primary dark:text-on-primary-container text-center flex-1 mx-4">
+            Mes Gains
+        </div>
+<!-- Trailing: Icon -->
+<button aria-label="Notifications" class="w-touch-target h-touch-target flex items-center justify-center hover:bg-primary-container/20 rounded-full transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto pb-24 px-edge-margin pt-4 flex flex-col gap-stack-lg">
+<!-- Driver Info (Contextual) -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-3">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Yacine Mansouri</p>
+
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> En ligne
+            </div>
+</div>
+<!-- Period Selector Chips -->
+<div class="-mx-edge-margin px-edge-margin">
+<div class="flex gap-gutter overflow-x-auto no-scrollbar pb-2"><button class="shrink-0 px-4 h-10 rounded-full font-label-lg text-label-lg bg-primary text-on-primary border border-primary flex items-center justify-center">Aujourd'hui</button><button class="shrink-0 px-4 h-10 rounded-full font-label-lg text-label-lg bg-surface text-on-surface-variant border border-outline-variant hover:bg-surface-container-low flex items-center justify-center">Cette semaine</button><button class="shrink-0 px-4 h-10 rounded-full font-label-lg text-label-lg bg-surface text-on-surface-variant border border-outline-variant hover:bg-surface-container-low flex items-center justify-center">Ce mois</button></div>
+</div>
+<!-- Large 'Total approuvé' Card -->
+<div class="bg-white rounded-xl p-6 flex flex-col items-center justify-center text-center shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant"><p class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider mb-1">GAINS APPROUVÉS</p><p class="text-xs text-on-surface-variant mb-2">Prestations de livraison validées</p><h2 class="font-price-display text-price-display text-primary mb-1">18 900 DZD</h2><div class="flex items-center gap-1 mt-2 text-tertiary-container bg-tertiary-fixed/30 px-3 py-1 rounded-full"><span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">trending_up</span><span class="font-label-md text-label-md">+850 DZD aujourd'hui</span></div><div class="mt-4 pt-4 border-t border-outline-variant/30 w-full flex justify-between items-center"><span class="text-label-md text-on-surface-variant">En attente de validation:</span><span class="font-bold text-label-md text-secondary">1 200 DZD</span></div></div>
+<!-- Secondary KPI Cards (Bento Grid) -->
+<div class="grid grid-cols-2 gap-stack-md">
+<!-- Courses terminées -->
+<div class="bg-white rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex flex-col justify-between aspect-square">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-on-surface mb-1">8</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Courses terminées</p>
+</div>
+</div>
+<!-- Distance totale -->
+<div class="bg-white rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex flex-col justify-between aspect-square">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">route</span>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-on-surface mb-1">46 <span class="text-headline-sm">km</span></p>
+<p class="font-label-md text-label-md text-on-surface-variant">Distance totale</p>
+</div>
+</div>
+<!-- Temps en ligne -->
+<div class="bg-white rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex flex-col justify-between col-span-2">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md text-on-surface">6h 20m</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Temps en ligne</p>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-2 mt-2">
+<div class="bg-tertiary h-2 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+</div>
+<!-- Calculation explanation section -->
+<div class="bg-surface-container-low rounded-xl p-4 border border-outline-variant/30 flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 0;">info</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Les gains correspondent aux prestations de livraison validées pour la période sélectionnée. Les espèces encaissées auprès des clients sont suivies séparément dans le rapprochement de caisse.</p>
+</div>
+<!-- Primary Action button -->
+<button class="w-full h-touch-target bg-primary text-on-primary font-label-lg text-label-lg rounded-full flex items-center justify-center gap-2 hover:bg-primary-fixed-variant transition-colors shadow-md mt-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">list_alt</span>
+            Consulter l'historique détaillé
+        </button>
+<!-- Padding for bottom nav -->
+<div class="h-8"></div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-container-highest font-label-md-mobile docked full-width bottom-0 z-50 border-t border-outline-variant dark:border-outline shadow-lg fixed bottom-0 w-full flex justify-around items-center py-2 px-4 md:hidden"><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim group flex-1" href="#"><div class="w-16 h-8 flex items-center justify-center rounded-full group-hover:bg-surface-variant transition-colors mb-1"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">local_shipping</span></div><span class="text-xs">Commandes</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim group flex-1" href="#"><div class="w-16 h-8 flex items-center justify-center rounded-full group-hover:bg-surface-variant transition-colors mb-1"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">history</span></div><span class="text-xs">Historique</span></a><a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-xl px-4 py-1 flex-1" href="#"><div class="w-16 h-8 flex items-center justify-center rounded-full bg-secondary-container transition-colors mb-1"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span></div><span class="text-xs font-bold">Gains</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim group flex-1" href="#"><div class="w-16 h-8 flex items-center justify-center rounded-full group-hover:bg-surface-variant transition-colors mb-1"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span></div><span class="text-xs">Profil</span></a></nav>
+
+
+</body></html>

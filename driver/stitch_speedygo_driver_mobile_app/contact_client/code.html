@@ -1,0 +1,208 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Contact Client - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary": "#3c4b00",
+                "on-tertiary": "#ffffff",
+                "outline": "#747783",
+                "on-error-container": "#93000a",
+                "on-secondary-fixed-variant": "#2d3f93",
+                "background": "#faf8ff",
+                "surface-variant": "#e2e2ea",
+                "secondary": "#4658ac",
+                "on-primary-fixed-variant": "#0e4298",
+                "inverse-surface": "#2f3036",
+                "primary-fixed": "#d9e2ff",
+                "primary-fixed-dim": "#b1c5ff",
+                "surface-tint": "#315bb1",
+                "on-tertiary-container": "#c7e16d",
+                "surface-container": "#eeedf5",
+                "secondary-fixed": "#dde1ff",
+                "surface-dim": "#dad9e1",
+                "on-tertiary-fixed": "#171e00",
+                "surface-container-high": "#e8e7ef",
+                "on-error": "#ffffff",
+                "on-surface": "#1a1b21",
+                "error": "#ba1a1a",
+                "tertiary-fixed-dim": "#b7d15f",
+                "outline-variant": "#c3c6d4",
+                "primary": "#0a4096",
+                "on-tertiary-fixed-variant": "#3d4c00",
+                "surface-bright": "#faf8ff",
+                "secondary-fixed-dim": "#b9c3ff",
+                "on-secondary-container": "#24388b",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary": "#ffffff",
+                "inverse-on-surface": "#f0f0f8",
+                "error-container": "#ffdad6",
+                "surface": "#faf8ff",
+                "on-surface-variant": "#434652",
+                "on-primary-container": "#c7d5ff",
+                "on-primary": "#ffffff",
+                "on-secondary-fixed": "#001257",
+                "tertiary-fixed": "#d3ee78",
+                "tertiary-container": "#516400",
+                "inverse-primary": "#b1c5ff",
+                "surface-container-low": "#f3f3fb",
+                "secondary-container": "#94a6ff",
+                "surface-container-highest": "#e2e2ea",
+                "primary-container": "#2f59af",
+                "on-background": "#1a1b21",
+                "on-primary-fixed": "#001946"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "edge-margin": "16px",
+                "stack-lg": "24px",
+                "gutter": "12px",
+                "stack-md": "16px",
+                "unit": "4px",
+                "stack-sm": "8px",
+                "touch-target": "48px"
+        },
+        "fontFamily": {
+                "headline-sm": ["Hanken Grotesk"],
+                "label-md": ["Hanken Grotesk"],
+                "headline-lg": ["Hanken Grotesk"],
+                "body-lg": ["Hanken Grotesk"],
+                "price-display": ["Hanken Grotesk"],
+                "label-lg": ["Hanken Grotesk"],
+                "headline-md": ["Hanken Grotesk"],
+                "body-md": ["Hanken Grotesk"]
+        },
+        "fontSize": {
+                "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                "price-display": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body {
+    background-color: #faf8ff;
+    color: #1a1b21;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  .mobile-container {
+    width: 390px;
+    height: 844px;
+    background-color: #faf8ff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body>
+<div class="mobile-container">
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container shadow-md dark:shadow-none docked full-width top-0 z-50">
+<button aria-label="Go Back" class="w-touch-target h-touch-target flex items-center justify-center -ml-2 rounded-full hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-headline-md font-headline-md font-bold">arrow_back</span>
+</button>
+<h1 class="text-headline-sm font-headline-sm font-bold flex-1 text-center truncate px-2">Contact Client</h1>
+<div class="w-touch-target h-touch-target flex items-center justify-center -mr-2 rounded-full hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-headline-md font-headline-md font-bold">notifications</span>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<div class="bg-surface-container-low px-edge-margin py-stack-sm flex items-center gap-gutter border-b border-surface-variant">
+<span class="material-symbols-outlined text-secondary font-variation-settings: 'FILL' 1;">local_mall</span>
+<p class="text-label-md font-label-md text-on-surface-variant">Communication liée à la commande <span class="font-bold text-on-surface">#SG-260803</span></p>
+</div>
+<div class="px-edge-margin py-stack-lg flex flex-col items-center">
+<div class="w-24 h-24 rounded-full overflow-hidden mb-stack-md shadow-md ring-4 ring-surface-container-high relative">
+<img alt="Avatar de Sara B." class="w-full h-full object-cover" data-alt="A brightly lit, professional headshot of an Algerian woman with dark hair, smiling warmly. She is outdoors with a soft-focus urban background, captured in high quality, clear lighting suitable for a modern delivery app profile picture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLeJBC-RIJBuCLr87cYCjucIgJkrHCsZxGQKrPZCtEbsnUjZXKrsZMceju_hwrIhe24heJoeEXeeZxUYToXEC8vi9NhYa6c7M9CCeNEVf3g39F29KwgRK_ag7AoH0cFxkKxPdHmTP4svrBDD86FF54sew4R12oBPDIAq2gCKrZfQUn4DJMij6pUlfmzaol8d4_70Limbe1Ym0nROsKn4_83c_fgojSI949p83iehi6NBvJ2ySyFaJu">
+</div>
+<h2 class="text-headline-md font-headline-md text-on-surface text-center mb-unit">Sara B.</h2>
+<div class="flex items-center justify-center gap-2 bg-surface-container rounded-full px-4 py-1 mb-stack-lg">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">location_on</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Cité El Salem</span>
+</div>
+<div class="w-full bg-white rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-[#E1E8F0] mb-stack-lg">
+<div class="flex items-center gap-stack-md mb-stack-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">phone_in_talk</span>
+</div>
+<div class="flex-1">
+<p class="text-label-md font-label-md text-on-surface-variant">Numéro protégé</p>
+<p class="text-body-md font-body-md text-on-surface font-medium">+213 55 ••• •• 89</p>
+</div>
+</div>
+<div class="flex items-start gap-gutter bg-surface-container-low p-3 rounded-lg mt-stack-sm border border-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">privacy_tip</span>
+<p class="text-label-md font-label-md text-on-surface-variant leading-tight">
+                        Utilisez ces options uniquement pour cette livraison. Votre numéro personnel est protégé.
+                    </p>
+</div>
+</div>
+<div class="w-full flex flex-col gap-stack-sm">
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl flex items-center justify-center gap-gutter text-label-lg font-label-lg hover:bg-primary/90 transition-colors shadow-md active:scale-[0.98]">
+<span class="material-symbols-outlined font-variation-settings: 'FILL' 1;">call</span>
+                    Appeler Sara B.
+                </button>
+<button class="w-full h-14 bg-surface-container-high text-on-surface rounded-xl flex items-center justify-center gap-gutter text-label-lg font-label-lg hover:bg-surface-dim transition-colors border border-outline-variant active:scale-[0.98]">
+<span class="material-symbols-outlined">chat</span>
+                    Envoyer un message
+                </button>
+</div>
+</div>
+</main>
+<div class="px-edge-margin pb-stack-md pt-stack-sm bg-surface/90 backdrop-blur-sm border-t border-surface-variant absolute bottom-[72px] w-full z-40">
+<button class="w-full h-12 flex items-center justify-center gap-gutter text-primary bg-primary/10 rounded-lg text-label-lg font-label-lg hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">map</span>
+            RETOUR À LA NAVIGATION
+        </button>
+</div>
+<nav class="fixed bottom-0 w-[390px] flex justify-around items-center bg-surface dark:bg-surface-container-highest py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t border-outline-variant dark:border-outline z-50">
+<button aria-current="page" class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-xl px-4 py-1 scale-90 transition-all duration-150 w-16">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl w-16 transition-colors">
+<span class="material-symbols-outlined">history</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">History</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl w-16 transition-colors">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Earnings</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl w-16 transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Profile</span>
+</button>
+</nav>
+</div>
+</body></html>

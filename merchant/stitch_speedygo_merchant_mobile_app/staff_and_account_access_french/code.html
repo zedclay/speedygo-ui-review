@@ -1,0 +1,254 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Personnel et Accès - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-low": "#f1f3ff",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "on-secondary-container": "#24388b",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "surface-bright": "#f9f9ff",
+                      "inverse-surface": "#273044",
+                      "outline": "#747783",
+                      "surface-container-lowest": "#ffffff",
+                      "surface": "#f9f9ff",
+                      "secondary-fixed": "#dde1ff",
+                      "secondary": "#4658ac",
+                      "on-primary-fixed": "#001946",
+                      "outline-variant": "#c3c6d4",
+                      "secondary-container": "#94a6ff",
+                      "on-error-container": "#93000a",
+                      "on-secondary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "primary": "#0a4096",
+                      "surface-dim": "#d1daf4",
+                      "tertiary": "#3c4b00",
+                      "surface-container-highest": "#d9e2fc",
+                      "on-surface": "#121b2e",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-container": "#516400",
+                      "inverse-primary": "#b1c5ff",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "tertiary-fixed": "#d3ee78",
+                      "surface-container": "#e9edff",
+                      "primary-fixed": "#d9e2ff",
+                      "surface-variant": "#d9e2fc",
+                      "on-secondary-fixed": "#001257",
+                      "primary-container": "#2f59af",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "surface-container-high": "#e1e8ff",
+                      "background": "#f9f9ff",
+                      "inverse-on-surface": "#edf0ff",
+                      "surface-tint": "#315bb1",
+                      "error-container": "#ffdad6",
+                      "on-primary-container": "#c7d5ff",
+                      "on-tertiary-fixed": "#171e00",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "on-surface-variant": "#434652",
+                      "on-tertiary-container": "#c7e16d",
+                      "on-background": "#121b2e",
+                      "error": "#ba1a1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "inset-squish": "12px 16px",
+                      "inset-square": "16px",
+                      "stack-lg": "24px",
+                      "base": "8px",
+                      "stack-sm": "4px",
+                      "stack-md": "12px",
+                      "gutter": "16px",
+                      "margin-horizontal": "16px"
+              },
+              "fontFamily": {
+                      "number-xl": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "title-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "title-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                      "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                      "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                      "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                      "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                      "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                      "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                      "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                      "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen relative pb-24 mx-auto max-w-[390px] shadow-2xl overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface w-full top-0 sticky z-50 flat no shadows flex items-center justify-between px-margin-horizontal h-14">
+<button class="w-10 h-10 flex items-center justify-center text-primary dark:text-primary-fixed hover:bg-surface-container-high transition-colors active:scale-95 transition-transform rounded-full">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg font-bold text-primary dark:text-primary-fixed text-center flex-1">Personnel et Accès</h1>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-95 transition-transform rounded-full">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<main class="p-inset-square space-y-stack-lg">
+<!-- Store Context Info -->
+<section class="bg-white rounded-lg p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined text-2xl">storefront</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Dar El Benna</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Gestion de l'équipe</p>
+</div>
+</div>
+</section>
+<!-- Active Staff List -->
+<section>
+<h2 class="font-title-md text-title-md text-on-surface mb-stack-md">Membres actifs</h2>
+<div class="space-y-stack-md">
+<!-- Owner -->
+<div class="bg-white rounded-lg p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="font-title-md text-title-md">AB</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Amine Bensaïd</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Propriétaire</p>
+</div>
+</div>
+<span class="px-2 py-1 bg-surface-container-high text-primary font-label-md text-label-md rounded border border-outline-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">shield</span> Admin
+                        </span>
+</div>
+</div>
+<!-- Operator -->
+<div class="bg-white rounded-lg p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="font-title-md text-title-md">SB</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Sara Belkacem</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Opérateur de commandes</p>
+</div>
+</div>
+<button class="text-on-surface-variant p-1">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-2 pt-3 border-t border-outline-variant/30">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-[#3c4b00]"></div>
+<span class="font-label-md text-label-md text-on-surface-variant">Actif maintenant</span>
+</div>
+<button class="font-label-md text-label-md text-error hover:underline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">person_remove</span> Révoquer
+                        </button>
+</div>
+</div>
+<!-- Catalog Manager -->
+<div class="bg-white rounded-lg p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="font-title-md text-title-md">YM</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Yacine Mansouri</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Gestionnaire de catalogue</p>
+</div>
+</div>
+<button class="text-on-surface-variant p-1">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-2 pt-3 border-t border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Dernière activité: Il y a 2h</span>
+</div>
+<button class="font-label-md text-label-md text-error hover:underline flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">person_remove</span> Révoquer
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Pending Invitations -->
+<section>
+<h2 class="font-title-md text-title-md text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-xl text-primary">mail</span> Invitations en attente
+            </h2>
+<div class="bg-white rounded-lg p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/50 border-dashed">
+<div class="flex justify-between items-center">
+<div>
+<p class="font-title-md text-title-md text-on-surface">+213 661 12 34 56</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Rôle: Opérateur</p>
+</div>
+<button class="font-label-md text-label-md text-primary bg-surface-container-high px-3 py-1.5 rounded-full hover:bg-surface-variant transition-colors">
+                        Renvoyer
+                    </button>
+</div>
+<div class="mt-3 pt-2 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">Envoyée hier</span>
+<button class="font-label-md text-label-md text-error hover:underline">Annuler</button>
+</div>
+</div>
+</section>
+<!-- Roles Summary -->
+<section class="bg-surface-container rounded-lg p-inset-square border border-outline-variant/30">
+<h3 class="font-title-md text-title-md text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">info</span> Résumé des rôles
+            </h3>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span>
+<span><strong>Opérateur:</strong> Peut accepter/annuler des commandes et gérer le statut des préparations.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span>
+<span><strong>Gestionnaire:</strong> Peut modifier les prix, ajouter/retirer des produits du catalogue.</span>
+</li>
+</ul>
+</section>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-6 right-6 z-40">
+<button class="bg-primary hover:bg-primary-container text-on-primary h-14 px-6 rounded-full shadow-[0_4px_12px_rgba(0,0,0,0.12)] flex items-center gap-2 font-label-lg text-label-lg active:scale-95 transition-all">
+<span class="material-symbols-outlined">person_add</span>
+            Inviter un membre
+        </button>
+</div>
+</body></html>

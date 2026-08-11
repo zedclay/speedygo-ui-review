@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Résumé des ventes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-dim": "#d1daf4",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-tint": "#315bb1",
+                        "primary-fixed": "#d9e2ff",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-secondary-container": "#24388b",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-container-high": "#e1e8ff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary-container": "#c7e16d",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#516400",
+                        "surface": "#f9f9ff",
+                        "on-background": "#121b2e",
+                        "inverse-surface": "#273044",
+                        "on-secondary-fixed": "#001257",
+                        "on-surface": "#121b2e",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-variant": "#d9e2fc",
+                        "outline": "#747783",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "outline-variant": "#c3c6d4",
+                        "inverse-primary": "#b1c5ff",
+                        "error-container": "#ffdad6",
+                        "primary": "#0a4096",
+                        "secondary-container": "#94a6ff",
+                        "surface-container": "#e9edff",
+                        "on-primary-fixed": "#001946",
+                        "background": "#f9f9ff",
+                        "on-surface-variant": "#434652",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#2f59af",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#4658ac",
+                        "on-primary-container": "#c7d5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "inset-square": "16px",
+                        "margin-horizontal": "16px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface pb-[80px] md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 bg-surface shadow-sm shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] z-50">
+<div class="flex items-center justify-between px-margin-horizontal h-14 w-full">
+<button aria-label="Retour" class="w-11 h-11 flex items-center justify-center text-primary rounded-full hover:bg-surface-container-high transition-colors active:scale-95 duration-100">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="font-title-lg text-title-lg text-primary tracking-tight">SpeedyGo</h1>
+<span class="font-label-md text-label-md text-on-surface-variant">Résumé des ventes</span>
+</div>
+<button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center text-primary rounded-full hover:bg-surface-container-high transition-colors active:scale-95 duration-100">
+<span class="material-symbols-outlined text-[24px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="w-full max-w-4xl mx-auto md:mt-6 md:px-margin-horizontal md:pb-[100px]">
+<!-- Period Selector -->
+<div class="px-margin-horizontal md:px-0 py-stack-md overflow-x-auto hide-scrollbar">
+<div class="flex gap-stack-sm min-w-max">
+<button class="h-[44px] px-inset-square rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg flex items-center justify-center active:scale-95 transition-transform">
+                    Aujourd'hui
+                </button>
+<button class="h-[44px] px-inset-square rounded-full border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all">
+                    Hier
+                </button>
+<button class="h-[44px] px-inset-square rounded-full border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all">
+                    Cette semaine
+                </button>
+<button class="h-[44px] px-inset-square rounded-full border border-outline-variant text-on-surface font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined mr-2 text-[18px]">calendar_month</span>
+                    Personnalisé
+                </button>
+</div>
+</div>
+<div class="px-margin-horizontal md:px-0 flex flex-col gap-stack-lg mt-stack-sm">
+<!-- Primary KPI: Total Sales -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col gap-stack-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-[100px] -z-0"></div>
+<h2 class="font-title-md text-title-md text-on-surface-variant relative z-10 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">account_balance_wallet</span>
+                    Ventes totales
+                </h2>
+<div class="flex items-end gap-3 relative z-10">
+<span class="font-number-xl text-number-xl text-primary tracking-tight">42,300</span>
+<span class="font-title-lg text-title-lg text-primary pb-1">DZD</span>
+</div>
+<div class="flex items-center gap-2 mt-1 relative z-10">
+<span class="flex items-center justify-center w-6 h-6 rounded-full bg-tertiary-container/20 text-tertiary-container">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'wght' 600;">trending_up</span>
+</span>
+<span class="font-label-md text-label-md text-tertiary-container">+12% vs Hier</span>
+</div>
+</section>
+<!-- Secondary KPI Grid -->
+<section class="grid grid-cols-2 gap-stack-md">
+<div class="bg-surface-container-lowest rounded-xl p-inset-squish shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">shopping_bag</span>
+                        Nombre de commandes
+                    </span>
+<span class="font-headline-lg text-headline-lg text-on-surface">18</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-inset-squish shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col gap-1">
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">receipt</span>
+                        Panier moyen
+                    </span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg text-on-surface">2,350</span>
+<span class="font-label-md text-label-md text-on-surface-variant">DZD</span>
+</div>
+</div>
+</section>
+<!-- Sales Chart Area -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col gap-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface">Tendances des ventes</h3>
+<!-- Simplified CSS Bar Chart Representation for visual layout without JS lib -->
+<div class="h-48 w-full flex items-end justify-between gap-2 mt-4 pt-4 border-b border-outline-variant relative">
+<!-- Y Axis Labels -->
+<div class="absolute -left-2 top-0 h-full flex flex-col justify-between text-[10px] text-outline-variant font-medium py-1">
+<span class="">50k</span>
+<span class="">25k</span>
+<span class="">0</span>
+</div>
+<!-- Bars -->
+<div class="w-1/6 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-fixed-dim/50 rounded-t-sm h-[30%] hover:bg-primary-container transition-colors cursor-pointer relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap transition-opacity">15k DZD</div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium">10h</span>
+</div>
+<div class="w-1/6 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-fixed-dim/50 rounded-t-sm h-[50%] hover:bg-primary-container transition-colors cursor-pointer relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap transition-opacity">25k DZD</div>
+</div>
+<span class="text-[10px] text-on-surface-variant font-medium">11h</span>
+</div>
+<div class="w-1/6 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-container rounded-t-sm h-[85%] relative group">
+<!-- Active/Peak hour highlighted -->
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap transition-opacity">42.3k DZD</div>
+</div>
+<span class="text-[10px] text-primary font-bold">12h</span>
+</div>
+<div class="w-1/6 flex flex-col items-center gap-2">
+<div class="w-full bg-primary-fixed-dim/50 rounded-t-sm h-[40%] hover:bg-primary-container transition-colors cursor-pointer relative group"></div>
+<span class="text-[10px] text-on-surface-variant font-medium">13h</span>
+</div>
+<div class="w-1/6 flex flex-col items-center gap-2">
+<div class="w-full bg-surface-container-high border border-dashed border-outline-variant rounded-t-sm h-[20%]"></div>
+<span class="text-[10px] text-outline-variant font-medium">14h</span>
+</div>
+</div>
+</section>
+<!-- Payment Methods -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col gap-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface">Méthodes de paiement</h3>
+<div class="flex flex-col gap-3 mt-2">
+<!-- Cash on Delivery -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim/20 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Paiement à la livraison</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-title-md text-title-md text-on-surface">42,300 DZD</span>
+<span class="font-label-md text-label-md text-on-surface-variant">100%</span>
+</div>
+</div>
+<div class="w-full h-[1px] bg-outline-variant/30"></div>
+<!-- Edahabia / CIB (Placeholder for when available) -->
+<div class="flex items-center justify-between opacity-50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Edahabia / CIB</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-title-md text-title-md text-on-surface">0 DZD</span>
+<span class="font-label-md text-label-md text-on-surface-variant">0%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Sync Note -->
+<div class="flex items-center justify-center gap-2 py-4 mb-6">
+<span class="material-symbols-outlined text-[16px] text-outline">sync</span>
+<span class="font-label-md text-label-md text-outline">Dernière mise à jour : 13:00</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter py-base h-[80px] bg-surface-container border-t border-outline-variant shadow-[0_-2px_10px_0_rgba(0,0,0,0.04)] rounded-t-xl"><a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-md text-label-md mt-1">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+<span class="font-label-md text-label-md mt-1">Commandes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">inventory_2</span>
+<span class="font-label-md text-label-md mt-1">Catalogue</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-5 py-1 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<span class="font-label-md text-label-md mt-1 font-semibold">Rapports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-md text-label-md mt-1">Profil</span>
+</a></nav>
+
+
+</body></html>

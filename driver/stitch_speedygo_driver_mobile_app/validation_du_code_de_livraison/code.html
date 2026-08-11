@@ -1,0 +1,263 @@
+<!DOCTYPE html><html class="dark" dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Saisie du code de livraison - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#315bb1",
+                        "outline-variant": "#c3c6d4",
+                        "surface-dim": "#dad9e1",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-bright": "#faf8ff",
+                        "on-surface": "#1a1b21",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "primary-container": "#2f59af",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "tertiary-container": "#516400",
+                        "inverse-surface": "#2f3036",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeedf5",
+                        "on-background": "#1a1b21",
+                        "on-secondary-container": "#24388b",
+                        "secondary-fixed": "#dde1ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f3f3fb",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f0f0f8",
+                        "surface-container-highest": "#e2e2ea",
+                        "secondary": "#4658ac",
+                        "tertiary": "#3c4b00",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-secondary-fixed": "#001257",
+                        "primary": "#0a4096",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container-high": "#e8e7ef",
+                        "surface-variant": "#e2e2ea",
+                        "outline": "#747783",
+                        "surface": "#faf8ff",
+                        "on-primary-fixed": "#001946",
+                        "background": "#faf8ff",
+                        "on-surface-variant": "#434652",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "stack-lg": "24px",
+                        "edge-margin": "16px",
+                        "unit": "4px",
+                        "gutter": "12px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased h-screen flex flex-col max-w-[390px] mx-auto overflow-hidden relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top App Bar (Modified for transactional sub-page) -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-primary text-on-primary shadow-md z-10 shrink-0">
+<button aria-label="Retour" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-primary">arrow_back</span>
+</button>
+<h1 class="text-headline-sm font-headline-sm text-on-primary text-center flex-1 pr-10">Code de livraison #SG-260803</h1>
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 overflow-y-auto flex flex-col">
+<!-- Customer & Payment Summary Card -->
+<section class="p-edge-margin shrink-0">
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant flex flex-col gap-4">
+<div class="flex items-center gap-4 border-b border-surface-variant pb-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="text-headline-sm font-headline-sm text-on-surface truncate">Sara Belkacem</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Livraison en cours</p>
+</div>
+<button aria-label="Contacter le client" class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-sm shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</button>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="text-label-lg font-label-lg text-on-surface-variant uppercase tracking-wider mb-1">Montant à encaisser</p>
+<p class="text-price-display font-price-display text-primary">2 450 <span class="text-headline-sm font-headline-sm">DZD</span></p>
+</div>
+<div class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span class="text-label-lg font-label-lg">Espèces</span>
+</div>
+</div>
+</div>
+</section><div class="px-edge-margin -mt-2 mb-4"><p class="text-label-md font-label-md text-on-surface-variant flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">info</span>Confirmez que vous avez reçu le paiement avant de valider la livraison.</p></div>
+<!-- Code Entry Section -->
+<section class="flex-1 flex flex-col items-center justify-center px-edge-margin pb-stack-lg gap-4">
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-primary">dialpad</span>
+<h3 class="text-headline-md font-headline-md text-on-surface">Saisissez le code PIN</h3>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-[280px] mx-auto">Demandez au client le code à 4 chiffres pour confirmer la remise de la commande.</p>
+</div>
+<!-- PIN Display -->
+<div class="flex gap-3 justify-center" id="pin-display">
+<!-- Javascript will populate the values here. We use placeholders for structure -->
+<div class="w-[56px] h-[64px] bg-surface-container rounded-lg text-headline-lg font-headline-lg flex items-center justify-center text-on-surface shadow-sm transition-colors pin-cell border-primary border-2 bg-surface-container-lowest" data-index="0"></div>
+<div class="w-[56px] h-[64px] bg-surface-container rounded-lg border border-outline-variant text-headline-lg font-headline-lg flex items-center justify-center text-on-surface shadow-sm transition-colors pin-cell" data-index="1"></div>
+<div class="w-[56px] h-[64px] bg-surface-container rounded-lg border border-outline-variant text-headline-lg font-headline-lg flex items-center justify-center text-on-surface shadow-sm transition-colors pin-cell" data-index="2"></div>
+<div class="w-[56px] h-[64px] bg-surface-container rounded-lg border border-outline-variant text-headline-lg font-headline-lg flex items-center justify-center text-on-surface shadow-sm transition-colors pin-cell" data-index="3"></div>
+</div>
+<button class="text-label-lg font-label-lg text-primary flex items-center gap-2 hover:underline">
+<span class="material-symbols-outlined text-[18px]">report_problem</span>
+                Signaler un problème
+            </button>
+</section>
+<!-- Numeric Keypad -->
+<section class="bg-surface-container-lowest pb-edge-margin pt-4 px-edge-margin shadow-[0_-4px_16px_rgba(0,0,0,0.05)] shrink-0 rounded-t-xl z-20">
+<div class="grid grid-cols-3 gap-x-6 gap-y-2 mb-4">
+<!-- Row 1 -->
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="1">1</button>
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="2">2</button>
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="3">3</button>
+<!-- Row 2 -->
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="4">4</button>
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="5">5</button>
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="6">6</button>
+<!-- Row 3 -->
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="7">7</button>
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="8">8</button>
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="9">9</button>
+<!-- Row 4 -->
+<div class="h-14"></div> <!-- Empty space -->
+<button class="h-14 rounded-full bg-surface-container flex items-center justify-center text-headline-lg font-headline-lg text-on-surface active:bg-outline-variant transition-colors keypad-btn" data-value="0">0</button>
+<button aria-label="Effacer" class="h-14 rounded-full flex items-center justify-center text-on-surface-variant active:bg-surface-container transition-colors keypad-delete">
+<span class="material-symbols-outlined text-3xl">backspace</span>
+</button>
+</div>
+<!-- Sticky Action Button -->
+<button class="w-full h-touch-target bg-surface-variant text-on-surface-variant rounded-full text-headline-sm font-headline-sm flex items-center justify-center shadow-sm transition-all opacity-70 cursor-not-allowed pointer-events-none" disabled="" id="verify-btn" data-initial-state="disabled">Confirmer la livraison</button>
+</section>
+</main>
+<script>
+        // Simple logic for the PIN pad interaction
+        document.addEventListener('DOMContentLoaded', () => {
+            const pinLength = 4;
+            let currentPin = '';
+            const cells = document.querySelectorAll('.pin-cell');
+            const keypadBtns = document.querySelectorAll('.keypad-btn');
+            const deleteBtn = document.querySelector('.keypad-delete');
+            const verifyBtn = document.getElementById('verify-btn');
+
+            function updateDisplay() {
+                cells.forEach((cell, index) => {
+                    // Reset styling
+                    cell.classList.remove('border-2', 'border-primary', 'bg-surface-container-lowest');
+                    cell.classList.add('border', 'border-outline-variant', 'bg-surface-container');
+                    
+                    if (index < currentPin.length) {
+                        // Filled cell
+                        cell.textContent = '•'; // Use a dot for visual feedback, or currentPin[index] if you want to show numbers
+                        cell.classList.remove('bg-surface-container');
+                        cell.classList.add('bg-surface-container-lowest', 'border-primary', 'border-2');
+                    } else if (index === currentPin.length) {
+                        // Active cell
+                        cell.textContent = '';
+                        cell.classList.remove('border-outline-variant', 'border');
+                        cell.classList.add('border-primary', 'border-2', 'bg-surface-container-lowest');
+                    } else {
+                        // Empty upcoming cell
+                        cell.textContent = '';
+                    }
+                });
+
+                // Update Verify button state
+                if (currentPin.length === pinLength) {
+                    verifyBtn.disabled = false;
+                    verifyBtn.classList.remove('bg-surface-variant', 'text-on-surface-variant', 'opacity-70', 'cursor-not-allowed', 'pointer-events-none');
+                    verifyBtn.classList.add('bg-primary', 'text-on-primary', 'shadow-md', 'hover:bg-primary-container', 'hover:text-on-primary-container');
+                    // Optional: Add a pulse animation to draw attention
+                    verifyBtn.classList.add('animate-pulse');
+                    setTimeout(() => verifyBtn.classList.remove('animate-pulse'), 1000);
+                } else {
+                    verifyBtn.disabled = true;
+                    verifyBtn.classList.add('bg-surface-variant', 'text-on-surface-variant', 'opacity-70', 'cursor-not-allowed', 'pointer-events-none');
+                    verifyBtn.classList.remove('bg-primary', 'text-on-primary', 'shadow-md', 'hover:bg-primary-container', 'hover:text-on-primary-container', 'animate-pulse');
+                }
+            }
+
+            keypadBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    if (currentPin.length < pinLength) {
+                        currentPin += btn.dataset.value;
+                        updateDisplay();
+                    }
+                });
+            });
+
+            deleteBtn.addEventListener('click', () => {
+                if (currentPin.length > 0) {
+                    currentPin = currentPin.slice(0, -1);
+                    updateDisplay();
+                }
+            });
+            
+            // Initialize
+            updateDisplay();
+        });
+    </script>
+
+
+</body></html>

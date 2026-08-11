@@ -1,0 +1,235 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Paramètres de Langue</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#b1c5ff",
+                    "on-primary-container": "#c7d5ff",
+                    "on-surface": "#121b2e",
+                    "primary-container": "#2f59af",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "on-secondary-fixed": "#001257",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#d9e2fc",
+                    "tertiary": "#3c4b00",
+                    "surface": "#f9f9ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-tertiary-container": "#c7e16d",
+                    "surface-dim": "#d1daf4",
+                    "surface-container-high": "#e1e8ff",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#001946",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-tertiary-fixed": "#171e00",
+                    "background": "#f9f9ff",
+                    "primary-fixed": "#d9e2ff",
+                    "primary": "#0a4096",
+                    "surface-container-low": "#f1f3ff",
+                    "secondary-fixed": "#dde1ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#24388b",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "inverse-surface": "#273044",
+                    "on-surface-variant": "#434652",
+                    "outline-variant": "#c3c6d4",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "surface-tint": "#315bb1",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-background": "#121b2e",
+                    "tertiary-container": "#516400",
+                    "secondary": "#4658ac",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#d9e2fc",
+                    "secondary-container": "#94a6ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "outline": "#747783",
+                    "surface-container": "#e9edff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "sm": "8px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "gutter-mobile": "12px",
+                    "base": "8px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                "sans": ["Inter", "sans-serif"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .custom-radio:checked + div {
+            border-color: #0a4096;
+            background-color: #f1f3ff;
+        }
+        .custom-radio:checked + div .radio-circle {
+            border-color: #0a4096;
+        }
+        .custom-radio:checked + div .radio-circle::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #0a4096;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-sans">
+<div class="max-w-md mx-auto min-h-screen flex flex-col relative bg-surface-container-lowest">
+<!-- Header Section (TopAppBar Shared Logic Equivalent) -->
+<header class="flex items-center px-4 py-4 sticky top-0 bg-surface-container-lowest z-10 border-b border-outline-variant/30">
+<button aria-label="Retour" class="p-2 hover:bg-surface-container-high rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="ml-4 text-title-lg text-on-surface font-bold">Langue</h1>
+</header>
+<main class="flex-1 px-4 py-6 overflow-y-auto">
+<!-- Greeting (Contextual for Amel Benali) -->
+<div class="mb-8">
+<h2 class="text-headline-lg-mobile text-on-surface">Bonjour, Amel</h2>
+<p class="text-body-md text-on-surface-variant mt-1">Choisissez votre langue de préférence pour l'application SpeedyGo.</p>
+</div>
+<!-- Language Selection Cards -->
+<div class="space-y-4 mb-10">
+<!-- French Option -->
+<label class="block relative cursor-pointer group">
+<input checked="" class="hidden custom-radio" name="language" type="radio" value="fr">
+<div class="flex items-center justify-between p-5 rounded-lg border-2 border-outline-variant transition-all duration-200 hover:shadow-md bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="flex flex-col">
+<span class="text-title-md text-on-surface">Français</span>
+<span class="text-label-md text-on-surface-variant">Couramment utilisé en Algérie</span>
+</div>
+</div>
+<div class="radio-circle relative w-6 h-6 border-2 border-outline rounded-full shrink-0"></div>
+</div>
+</label>
+<!-- Arabic Option -->
+<label class="block relative cursor-pointer group">
+<input class="hidden custom-radio" name="language" type="radio" value="ar">
+<div class="flex items-center justify-between p-5 rounded-lg border-2 border-outline-variant transition-all duration-200 hover:shadow-md bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="flex flex-col">
+<span class="text-title-md text-on-surface">Arabe (العربية)</span>
+<span class="text-label-md text-on-surface-variant">Langue nationale et officielle</span>
+</div>
+</div>
+<div class="radio-circle relative w-6 h-6 border-2 border-outline rounded-full shrink-0"></div>
+</div>
+</label>
+</div>
+<!-- Direction Preview Section -->
+<section class="mb-10">
+<h3 class="text-label-lg text-on-surface-variant uppercase tracking-wider mb-4">Aperçu de la direction</h3>
+<div class="bg-surface-container rounded-xl p-6 border border-outline-variant">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="format_align_left">format_align_left</span>
+<span class="text-body-md font-medium">LTR (Gauche à Droite)</span>
+</div>
+<div class="h-[2px] w-12 bg-outline-variant"></div>
+<div class="flex items-center gap-3 opacity-40">
+<span class="text-body-md font-medium">RTL</span>
+<span class="material-symbols-outlined" data-icon="format_align_right">format_align_right</span>
+</div>
+</div>
+<!-- Preview Card Visual -->
+<div class="bg-surface-container-lowest rounded-lg p-4 border border-outline-variant/50 shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<div>
+<p class="text-title-md leading-none mb-1">Accueil / الرئيسة</p>
+<p class="text-label-sm text-on-surface-variant">Navigation actuelle</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Information Note -->
+<div class="flex gap-3 p-4 bg-secondary-container/20 rounded-lg border border-secondary-container/40">
+<span class="material-symbols-outlined text-secondary shrink-0" data-icon="info" data-size="20px">info</span>
+<p class="text-label-md text-on-secondary-container leading-relaxed">
+                    Vos données et votre session actuelle seront conservées après le changement. L'application redémarrera pour appliquer les préférences.
+                </p>
+</div>
+</main>
+<!-- Fixed Bottom Action Area -->
+<footer class="p-4 bg-surface-container-lowest border-t border-outline-variant">
+<button class="w-full bg-primary text-on-primary py-4 px-6 rounded-lg font-bold text-body-lg shadow-lg shadow-primary/20 hover:bg-primary-fixed-dim active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span>Enregistrer les modifications</span>
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+</button>
+</footer>
+</div>
+<script>
+        // Simple micro-interaction for radio cards
+        const radioLabels = document.querySelectorAll('label');
+        radioLabels.forEach(label => {
+            label.addEventListener('click', () => {
+                // Future expansion: Handle visual toggle of LTR/RTL preview based on selection
+                const isArabic = label.querySelector('input').value === 'ar';
+                const previewSection = document.querySelector('.bg-surface-container');
+                
+                if (isArabic) {
+                    // This is just a UI simulation, actual logic would flip the interface
+                    console.log('Arabic selected - interface would flip to RTL');
+                } else {
+                    console.log('French selected - interface remains LTR');
+                }
+            });
+        });
+
+        // Back button click simulation
+        document.querySelector('header button').addEventListener('click', () => {
+            console.log('Returning to settings...');
+        });
+    </script>
+</body></html>

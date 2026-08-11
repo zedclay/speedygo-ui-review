@@ -1,0 +1,279 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Informations du véhicule</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "error": "#ba1a1a",
+                      "outline-variant": "#c3c6d4",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "on-background": "#1a1b21",
+                      "tertiary": "#3c4b00",
+                      "secondary-fixed": "#dde1ff",
+                      "on-primary-fixed": "#001946",
+                      "on-primary": "#ffffff",
+                      "on-tertiary-fixed": "#171e00",
+                      "on-surface": "#1a1b21",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "tertiary-container": "#516400",
+                      "outline": "#747783",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e2e2ea",
+                      "surface-container-low": "#f3f3fb",
+                      "on-tertiary-container": "#c7e16d",
+                      "primary": "#0a4096",
+                      "surface-dim": "#dad9e1",
+                      "primary-container": "#2f59af",
+                      "secondary-container": "#94a6ff",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "tertiary-fixed": "#d3ee78",
+                      "surface-container-high": "#e8e7ef",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "surface-bright": "#faf8ff",
+                      "on-secondary-fixed": "#001257",
+                      "on-secondary-container": "#24388b",
+                      "surface-tint": "#315bb1",
+                      "inverse-on-surface": "#f0f0f8",
+                      "inverse-surface": "#2f3036",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#eeedf5",
+                      "secondary": "#4658ac",
+                      "primary-fixed": "#d9e2ff",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-container": "#c7d5ff",
+                      "surface": "#faf8ff",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#434652",
+                      "background": "#faf8ff",
+                      "surface-container-highest": "#e2e2ea",
+                      "inverse-primary": "#b1c5ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "touch-target": "48px",
+                      "gutter": "12px",
+                      "stack-sm": "8px",
+                      "unit": "4px",
+                      "edge-margin": "16px",
+                      "stack-md": "16px",
+                      "stack-lg": "24px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "price-display": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "26px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "18px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "price-display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        /* Hide scrollbar for vehicle types */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col relative pb-[88px] selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (Onboarding Mode - No shell nav) -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-surface sticky top-0 z-10 border-b border-surface-container-highest">
+<button aria-label="Retour" class="h-touch-target w-touch-target flex items-center justify-start text-on-surface hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded-full">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="text-center"><span class="font-label-lg text-label-lg text-on-surface-variant block">Étape 3 sur 3</span><span class="font-label-md text-label-md text-primary block">Véhicule</span><div class="flex items-center justify-center gap-1 mt-1"><div class="h-1 w-6 rounded-full bg-primary"></div><div class="h-1 w-6 rounded-full bg-primary"></div><div class="h-1 w-6 rounded-full bg-primary"></div></div></div>
+<div class="w-touch-target"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 px-edge-margin pt-stack-lg pb-stack-lg w-full max-w-md mx-auto relative z-0">
+<div class="mb-stack-lg">
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-unit">Informations du véhicule</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Dernière étape avant de prendre la route.</p>
+</div>
+<form class="flex flex-col gap-stack-lg">
+<!-- Vehicle Type Selection -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-stack-sm">Type de véhicule</label>
+<div class="flex overflow-x-auto gap-stack-sm no-scrollbar pb-1">
+<!-- Selected Type (Voiture) -->
+<label class="relative flex-none w-28 h-28 cursor-pointer">
+<input checked="" class="peer sr-only" name="vehicle_type" type="radio" value="car">
+<div class="w-full h-full rounded-xl bg-surface-container-lowest border-[1.5px] border-outline-variant peer-checked:border-primary peer-checked:bg-primary-fixed peer-checked:shadow-[0_4px_12px_rgba(10,64,150,0.08)] flex flex-col items-center justify-center gap-2 transition-all duration-200">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant peer-checked:text-primary">directions_car</span>
+<span class="font-label-md text-label-md text-on-surface-variant peer-checked:text-primary font-bold">Voiture</span>
+</div>
+<div class="absolute top-2 right-2 hidden peer-checked:block text-primary">
+<span class="material-symbols-outlined text-[16px] font-bold" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</label>
+<!-- Moto Type -->
+<label class="relative flex-none w-28 h-28 cursor-pointer">
+<input class="peer sr-only" name="vehicle_type" type="radio" value="moto">
+<div class="w-full h-full rounded-xl bg-surface-container-lowest border-[1.5px] border-outline-variant peer-checked:border-primary peer-checked:bg-primary-fixed peer-checked:shadow-[0_4px_12px_rgba(10,64,150,0.08)] flex flex-col items-center justify-center gap-2 transition-all duration-200 hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant peer-checked:text-primary">two_wheeler</span>
+<span class="font-label-md text-label-md text-on-surface-variant peer-checked:text-primary font-bold">Moto</span>
+</div>
+<div class="absolute top-2 right-2 hidden peer-checked:block text-primary">
+<span class="material-symbols-outlined text-[16px] font-bold" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</label>
+<!-- Velo Type -->
+<label class="relative flex-none w-28 h-28 cursor-pointer">
+<input class="peer sr-only" name="vehicle_type" type="radio" value="bike">
+<div class="w-full h-full rounded-xl bg-surface-container-lowest border-[1.5px] border-outline-variant peer-checked:border-primary peer-checked:bg-primary-fixed peer-checked:shadow-[0_4px_12px_rgba(10,64,150,0.08)] flex flex-col items-center justify-center gap-2 transition-all duration-200 hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-[32px] text-on-surface-variant peer-checked:text-primary">pedal_bike</span>
+<span class="font-label-md text-label-md text-on-surface-variant peer-checked:text-primary font-bold">Vélo</span>
+</div>
+<div class="absolute top-2 right-2 hidden peer-checked:block text-primary">
+<span class="material-symbols-outlined text-[16px] font-bold" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Inputs -->
+<div class="flex flex-col gap-stack-md">
+<div class="relative group">
+<input class="block w-full h-[56px] px-4 pt-5 pb-2 bg-surface-container-lowest border-[1.5px] border-outline-variant rounded-lg text-on-surface font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors peer placeholder-transparent" id="marque" name="marque" placeholder="Marque" type="text" value="Renault">
+<label class="absolute left-4 top-2 text-[12px] font-label-md text-outline peer-focus:text-primary transition-all peer-placeholder-shown:text-[16px] peer-placeholder-shown:top-[16px] peer-placeholder-shown:text-on-surface-variant peer-focus:top-2 peer-focus:text-[12px]" for="marque">Marque</label>
+</div>
+<div class="relative group">
+<input class="block w-full h-[56px] px-4 pt-5 pb-2 bg-surface-container-lowest border-[1.5px] border-outline-variant rounded-lg text-on-surface font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors peer placeholder-transparent" id="modele" name="modele" placeholder="Modèle" type="text" value="Symbol">
+<label class="absolute left-4 top-2 text-[12px] font-label-md text-outline peer-focus:text-primary transition-all peer-placeholder-shown:text-[16px] peer-placeholder-shown:top-[16px] peer-placeholder-shown:text-on-surface-variant peer-focus:top-2 peer-focus:text-[12px]" for="modele">Modèle</label>
+</div>
+<div class="relative group">
+<input class="block w-full h-[56px] px-4 pt-5 pb-2 bg-surface-container-lowest border-[1.5px] border-outline-variant rounded-lg text-on-surface font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors peer placeholder-transparent uppercase tracking-wider font-bold" id="plaque" maxlength="13" name="plaque" placeholder="000000-000-00" type="text" value="123456-116-22" required="true">
+<label class="absolute left-4 top-2 text-[12px] font-label-md text-outline peer-focus:text-primary transition-all peer-placeholder-shown:text-[16px] peer-placeholder-shown:top-[16px] peer-placeholder-shown:text-on-surface-variant peer-focus:top-2 peer-focus:text-[12px]" for="plaque">Plaque d'immatriculation</label>
+<div class="absolute right-4 top-[16px] text-outline-variant flex items-center">
+<span class="material-symbols-outlined text-[20px]">pin</span>
+</div>
+</div>
+</div>
+<!-- Optional Upload -->
+<div class="mt-stack-sm">
+<label class="block font-label-lg text-label-lg text-on-surface mb-stack-sm">Photo du véhicule (Optionnel)</label>
+<div class="w-full h-32 rounded-xl bg-surface-container-low border-2 border-dashed border-outline-variant hover:border-primary hover:bg-surface-container flex flex-col items-center justify-center gap-2 cursor-pointer transition-colors">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Ajouter une photo</span>
+</div>
+</div>
+</form>
+</main>
+<!-- Sticky Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-md border-t border-surface-container-highest p-edge-margin pb-stack-lg z-50">
+<button class="w-full h-[56px] bg-primary text-on-primary font-headline-sm text-headline-sm rounded-xl flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container active:scale-[0.98] transition-all shadow-[0_4px_12px_rgba(10,64,150,0.2)]">
+<span class="">Terminer l'inscription</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+
+
+</body></html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>SpeedyGo — UI/UX Review</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="home-page">
+    <div class="home-shell">
+      <header class="home-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"><span></span></div>
+          SpeedyGo
+        </div>
+      </header>
+
+      <section class="home-hero">
+        <h1>UI/UX Review</h1>
+        <p>Interactive design review before development</p>
+      </section>
+
+      <section class="app-grid" aria-label="Applications">
+        <article class="app-card">
+          <h2 class="app-card-label">Customer App</h2>
+          <p>Customer ordering and delivery experience</p>
+          <a class="btn btn-primary btn-block" href="./review.html?app=customer"
+            >Open App</a
+          >
+        </article>
+
+        <article class="app-card">
+          <h2 class="app-card-label">Merchant App</h2>
+          <p>Merchant order and catalog management</p>
+          <a class="btn btn-primary btn-block" href="./review.html?app=merchant"
+            >Open App</a
+          >
+        </article>
+
+        <article class="app-card">
+          <h2 class="app-card-label">Driver App</h2>
+          <p>Driver delivery and operational experience</p>
+          <a class="btn btn-primary btn-block" href="./review.html?app=driver"
+            >Open App</a
+          >
+        </article>
+      </section>
+
+      <section class="validation" aria-label="Design Validation">
+        <h3>Design Validation</h3>
+        <p>
+          Please review the Customer, Merchant and Driver applications before
+          development begins.
+        </p>
+        <div class="validation-actions">
+          <a
+            id="feedback-btn"
+            class="btn btn-secondary"
+            href="#"
+            hidden
+            >Send Feedback</a
+          >
+          <button id="reviewed-btn" type="button" class="btn btn-lime">
+            UI/UX Reviewed
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./home.js"></script>
+  </body>
+</html>

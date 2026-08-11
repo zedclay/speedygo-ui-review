@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Catégorie de l'établissement</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-chip {
+            animation: scaleIn 0.2s ease-out;
+        }
+        @keyframes scaleIn {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        /* Custom scrollbar for clean operational feel */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #c3c6d4; border-radius: 10px; }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#d1daf4",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-container": "#e9edff",
+                    "primary-fixed": "#d9e2ff",
+                    "surface-container-high": "#e1e8ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001946",
+                    "inverse-surface": "#273044",
+                    "on-surface": "#121b2e",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface-container-highest": "#d9e2fc",
+                    "inverse-primary": "#b1c5ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "tertiary-container": "#516400",
+                    "primary": "#0a4096",
+                    "error-container": "#ffdad6",
+                    "surface": "#f9f9ff",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#24388b",
+                    "surface-container-low": "#f1f3ff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#001257",
+                    "on-primary-container": "#c7d5ff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-background": "#121b2e",
+                    "secondary": "#4658ac",
+                    "on-tertiary-fixed": "#171e00",
+                    "surface-variant": "#d9e2fc",
+                    "surface-tint": "#315bb1",
+                    "secondary-container": "#94a6ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "background": "#f9f9ff",
+                    "outline-variant": "#c3c6d4",
+                    "tertiary": "#3c4b00",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "24px",
+                    "gutter": "16px",
+                    "base": "8px",
+                    "stack-md": "12px",
+                    "margin-horizontal": "16px",
+                    "stack-sm": "4px",
+                    "inset-squish": "12px 16px",
+                    "inset-square": "16px"
+            },
+            "fontFamily": {
+                    "number-xl": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "title-md": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col max-w-[390px] mx-auto shadow-2xl relative overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface h-14 flex items-center px-4 justify-between max-w-[390px] mx-auto">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary truncate">Dar El Benna</h1>
+</div>
+<div class="flex items-center">
+<span class="text-primary font-bold text-headline-md tracking-tight">SpeedyGo</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="mt-14 pb-32 flex-1 px-4 pt-6">
+<div class="mb-6">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Catégorie de l'établissement</h2>
+<p class="text-on-surface-variant font-body-md">Sélectionnez les catégories qui décrivent le mieux votre activité.</p>
+</div>
+<!-- Search Bar -->
+<div class="relative mb-6">
+<div class="absolute inset-y-0 left-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full h-12 pl-10 pr-4 bg-surface-container-low border border-outline-variant rounded-lg focus:border-primary focus:ring-1 focus:ring-primary transition-all outline-none text-on-surface font-body-md" placeholder="Rechercher une catégorie..." type="text">
+</div>
+<!-- Selection Feedback Area (Chips) -->
+<div class="flex flex-wrap gap-2 mb-6 min-h-[40px]" id="selected-container">
+<!-- Dynamic Chips will appear here -->
+<div class="bg-primary-container text-on-primary-container rounded-full px-3 py-1.5 flex items-center gap-2 active-chip border border-primary/20">
+<span class="font-label-lg text-label-lg">Restaurant</span>
+<button class="material-symbols-outlined text-[18px]" onclick="this.parentElement.remove()">close</button>
+</div>
+</div>
+<div class="bg-surface-container-high/30 rounded-xl p-4 mb-6 border border-surface-variant">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">info</span>
+<p class="text-on-surface-variant font-body-md leading-tight">
+                    Votre choix définit les champs de votre inventaire et la visibilité dans l'application client.
+                </p>
+</div>
+</div>
+<!-- Category Grid -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Category Item 1: Selected State -->
+<button class="category-card group relative p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border-2 border-primary rounded-xl shadow-sm transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container">restaurant</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Restaurant</span>
+<div class="absolute top-2 right-2">
+<span class="material-symbols-outlined text-primary font-bold text-[20px]">check_circle</span>
+</div>
+</button>
+<!-- Category Item 2 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">bakery_dining</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Boulangerie</span>
+</button>
+<!-- Category Item 3 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">local_grocery_store</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Épicerie</span>
+</button>
+<!-- Category Item 4 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">shopping_basket</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Supermarché</span>
+</button>
+<!-- Category Item 5 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">kebab_dining</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Boucherie</span>
+</button>
+<!-- Category Item 6 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">medical_services</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Pharmacie</span>
+</button>
+<!-- Category Item 7 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">content_cut</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Cosmétiques</span>
+</button>
+<!-- Category Item 8 -->
+<button class="category-card group p-4 flex flex-col items-center justify-center text-center gap-3 bg-white border border-outline-variant rounded-xl shadow-sm hover:border-primary/50 transition-all active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary">devices</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">Électronique</span>
+</button>
+</div>
+</main>
+<!-- Sticky Footer -->
+<footer class="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-outline-variant max-w-[390px] mx-auto z-50">
+<button class="w-full h-[52px] bg-primary text-white font-title-md rounded-lg flex items-center justify-center gap-2 shadow-md hover:bg-primary-container transition-all active:scale-95">
+<span>Enregistrer et continuer</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</footer>
+<script>
+        // Micro-interaction: Toggle selection state visually
+        const cards = document.querySelectorAll('.category-card');
+        const selectedContainer = document.getElementById('selected-container');
+
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                const isSelected = card.classList.contains('border-primary');
+                const label = card.querySelector('span:not(.material-symbols-outlined)').innerText;
+                const icon = card.querySelector('.material-symbols-outlined').innerText;
+
+                if (isSelected) {
+                    // Deselect
+                    card.classList.remove('border-primary', 'border-2');
+                    card.classList.add('border-outline-variant', 'border');
+                    const checkIcon = card.querySelector('.absolute');
+                    if (checkIcon) checkIcon.remove();
+                    
+                    // Remove chip
+                    const chips = selectedContainer.querySelectorAll('div');
+                    chips.forEach(chip => {
+                        if (chip.innerText.includes(label)) chip.remove();
+                    });
+                } else {
+                    // Select
+                    card.classList.remove('border-outline-variant', 'border');
+                    card.classList.add('border-primary', 'border-2');
+                    
+                    const checkMark = document.createElement('div');
+                    checkMark.className = 'absolute top-2 right-2';
+                    checkMark.innerHTML = '<span class="material-symbols-outlined text-primary font-bold text-[20px]">check_circle</span>';
+                    card.appendChild(checkMark);
+
+                    // Add chip
+                    const chip = document.createElement('div');
+                    chip.className = 'bg-primary-container text-on-primary-container rounded-full px-3 py-1.5 flex items-center gap-2 active-chip border border-primary/20';
+                    chip.innerHTML = `
+                        <span class="font-label-lg text-label-lg">${label}</span>
+                        <button class="material-symbols-outlined text-[18px]">close</button>
+                    `;
+                    
+                    chip.querySelector('button').addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        chip.remove();
+                        card.click(); // Trigger unselect on original card
+                    });
+
+                    selectedContainer.appendChild(chip);
+                }
+            });
+        });
+
+        // Search logic placeholder
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            cards.forEach(card => {
+                const label = card.querySelector('span:not(.material-symbols-outlined)').innerText.toLowerCase();
+                if (label.includes(query)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body></html>

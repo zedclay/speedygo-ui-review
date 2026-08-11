@@ -1,0 +1,341 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Restaurants</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#001257",
+                    "surface-dim": "#d1daf4",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "error": "#ba1a1a",
+                    "on-background": "#121b2e",
+                    "surface-container": "#e9edff",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c3c6d4",
+                    "on-tertiary-container": "#c7e16d",
+                    "surface": "#f9f9ff",
+                    "primary-container": "#2f59af",
+                    "on-surface-variant": "#434652",
+                    "on-secondary-container": "#24388b",
+                    "surface-bright": "#f9f9ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "inverse-primary": "#b1c5ff",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#315bb1",
+                    "primary-fixed": "#d9e2ff",
+                    "inverse-surface": "#273044",
+                    "primary": "#0a4096",
+                    "surface-container-low": "#f1f3ff",
+                    "on-primary-fixed": "#001946",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d3ee78",
+                    "background": "#f9f9ff",
+                    "tertiary-container": "#516400",
+                    "surface-container-highest": "#d9e2fc",
+                    "secondary-container": "#94a6ff",
+                    "on-primary": "#ffffff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-primary-container": "#c7d5ff",
+                    "secondary": "#4658ac",
+                    "surface-container-high": "#e1e8ff",
+                    "tertiary": "#3c4b00",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "secondary-fixed": "#dde1ff",
+                    "on-surface": "#121b2e",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-tertiary-fixed": "#171e00",
+                    "surface-variant": "#d9e2fc",
+                    "outline": "#747783"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "gutter-mobile": "12px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .custom-shadow { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02); }
+        .active-order-pulse { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .7; } }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-40">
+<!-- Top App Bar -->
+<header class="bg-surface sticky top-0 z-50 shadow-sm flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest transition-colors duration-200">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Restaurants</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest transition-colors duration-200">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+</header>
+<main>
+<!-- Subcategory Chip Row -->
+<div class="overflow-x-auto hide-scrollbar flex gap-2 px-4 py-3 bg-surface">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg whitespace-nowrap shadow-md">All</button>
+<button class="px-5 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap border border-outline-variant/30">Grillades</button>
+<button class="px-5 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap border border-outline-variant/30">Fast food</button>
+<button class="px-5 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap border border-outline-variant/30">Traditionnel</button>
+<button class="px-5 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap border border-outline-variant/30">Pizza</button>
+</div>
+<!-- Filter & Sort Row -->
+<div class="flex items-center justify-between px-4 py-2 bg-surface/80 backdrop-blur-md border-y border-outline-variant/20 sticky top-16 z-40">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-outline-variant hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+<span class="font-label-md text-label-md">Trier par</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-outline-variant bg-surface-container-low hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+<span class="font-label-md text-label-md">Filtrer (2)</span>
+</button>
+</div>
+<!-- Popular Products Horizontal Section -->
+<section class="mt-6 px-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-title-lg text-title-lg text-on-surface">Produits populaires</h2>
+<button class="text-primary font-label-lg text-label-lg">Voir tout</button>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-2">
+<!-- Product Card 1 -->
+<div class="min-w-[160px] bg-surface-container-lowest rounded-xl custom-shadow overflow-hidden border border-outline-variant/20">
+<div class="h-28 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A mouth-watering close-up of a gourmet grilled chicken burger with melted cheddar cheese, fresh lettuce, and tomato slices. The lighting is warm and cinematic, emphasizing the texture of the toasted brioche bun and the juicy chicken breast. The background is a soft-focus modern Algerian restaurant setting with hints of primary blue and lime green decor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY6PZhsw0L1bjp2PqV_iOjjUXhMkwKVk3tXxXZQTm4u2PbCqaWyd6p46QQMa3O_rRK4xRTN-beBXXXpHhf9VBb6EV92XWOgU_J0a8-8Crm9B_IkAXuRR6YdFtg35qI2yR4iXci7GWDMWNQEx4CuWMVivz_kvt1x3OJBrwRRlv2bCT8FHMiEryRz2dYYv4UPppsDtGpwU1puQmIWnD-0_m-BbvPJnyoaR4FMe8i_aKiio01wCIDH-x-">
+<div class="absolute top-2 right-2 bg-white/90 backdrop-blur shadow-sm p-1.5 rounded-full">
+<span class="material-symbols-outlined text-primary text-[18px]">add_shopping_cart</span>
+</div>
+</div>
+<div class="p-3">
+<h3 class="font-title-md text-title-md truncate">Burger Poulet</h3>
+<p class="font-label-md text-label-md text-primary font-bold mt-1">850 DZD</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="min-w-[160px] bg-surface-container-lowest rounded-xl custom-shadow overflow-hidden border border-outline-variant/20">
+<div class="h-28 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A vibrant platter of authentic Algerian kebabs served on a wooden board. The meat is perfectly charred and glistening, accompanied by colorful grilled vegetables like peppers and onions. Soft, diffused daylight highlights the succulent quality of the food. The style is premium food photography, clean and appetizing, set against a minimalist light blue background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkbSI0qIvNyaJelhCa3RI0-aS9fgILE0rzw8o9S4S7Y_g6VzcTTmjTPzWYriRTSe-mWBuzszClyeBtxq1P3eNtoh2FrX7CIgDTFgH6ybZNWKXXJMgBF5cshdL44OPg3wgzDjpxfg7GEY2oNVw4LWRmNIgoNUo_me6FWnDmr-iwwxPVshuD5Lb_eHnLs2dqIjMS2IxcCKV_6eonJrcZnmlJcV0c4Sqb3Yxv0lzGM-ydXsMIhFzcNAxY">
+<div class="absolute top-2 right-2 bg-white/90 backdrop-blur shadow-sm p-1.5 rounded-full">
+<span class="material-symbols-outlined text-primary text-[18px]">add_shopping_cart</span>
+</div>
+</div>
+<div class="p-3">
+<h3 class="font-title-md text-title-md truncate">Brochettes Mix</h3>
+<p class="font-label-md text-label-md text-primary font-bold mt-1">1,200 DZD</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="min-w-[160px] bg-surface-container-lowest rounded-xl custom-shadow overflow-hidden border border-outline-variant/20">
+<div class="h-28 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A freshly baked wood-fired pizza with bubbling mozzarella cheese and fresh basil leaves. The crust is thin and artisanally charred at the edges. High-key lighting creates a bright and energetic feel, emphasizing the premium quality of the ingredients. The composition is modern and stylish, following a contemporary delivery app aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnPQuV5rnkS0SHr-qn6k55Pc4-wVz_h7Y3RzRPsews3UwBl2iaPAOcjcQ5TzhJoToR4_o6KE3exV0aU0xnsDh4KZMmBB712NGqGJhaaO_jaJZuzsaOMioEfXvu5NQdqCXfhnHHCeC2bieg8x17QMXBLUczh2b9THc1uHR5QNXEfKOapuc2JTusHSiw6yLTrYQpNAJjqOchdYo78O70OG4BV0NsA-LcApVkw_Rvxhq5q7NfhBZjM_Fx">
+<div class="absolute top-2 right-2 bg-white/90 backdrop-blur shadow-sm p-1.5 rounded-full">
+<span class="material-symbols-outlined text-primary text-[18px]">add_shopping_cart</span>
+</div>
+</div>
+<div class="p-3">
+<h3 class="font-title-md text-title-md truncate">Pizza Margherita</h3>
+<p class="font-label-md text-label-md text-primary font-bold mt-1">950 DZD</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Merchant List -->
+<section class="mt-8 px-4 flex flex-col gap-6">
+<h2 class="font-title-lg text-title-lg text-on-surface">Tous les restaurants</h2>
+<!-- Merchant Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden custom-shadow border border-outline-variant/20">
+<div class="h-44 w-full relative">
+<img class="w-full h-full object-cover" data-alt="The exterior and interior ambiance of Dar El Bahia restaurant in Algeria. The image captures a blend of traditional Algerian architecture with modern premium finishes. Soft afternoon light spills through large windows onto elegantly set tables. The mood is sophisticated and welcoming, using a palette of earthy tones and primary blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdNs58_EJjX5yMrcwQDlMRsgefOYU8LZqP5r1jNeH70dz32-aopWRlMCtw4qTeBZYEuNjw1Qcp0C0IhDCdAZe0imKccVvs8-DZN673LIMuGcTJiJGZxvf4Xu3OLq8CbEDR7kLf5Qld0taHu4Hap3amisuWqEkbHgrJQSDraJJ-jYN2q_OqZea6p6OTaCjtF-31k5nXjy1F9RY_7HDOhPiMYvrBIM0Y39IJ-VXZ5bEykHGoDHBL1YTV">
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-lg flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-yellow-500 text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg font-bold">4.8</span>
+</div>
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="bg-tertiary text-on-tertiary px-3 py-1 rounded-lg font-label-md text-label-md font-bold uppercase">Ouvert</span>
+<span class="bg-primary-container text-white px-3 py-1 rounded-lg font-label-md text-label-md font-bold">Livraison offerte</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Dar El Bahia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Traditionnel, Grillades, Couscous</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg font-bold text-primary">200 DZD</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Livraison</p>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-6 border-t border-outline-variant/20 pt-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+<span class="font-label-md text-label-md">25-35 min</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">distance</span>
+<span class="font-label-md text-label-md">2.4 km</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Merchant Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden custom-shadow border border-outline-variant/20 opacity-90">
+<div class="h-44 w-full relative">
+<img class="w-full h-full object-cover grayscale-[20%]" data-alt="A trendy, fast-food interior in Algiers specializing in modern burgers and tacos. The design features neon signs, sleek metal furniture, and vibrant lime green accents against a dark blue background. The space is bustling with young professionals. Professional architectural photography with high contrast and sharp details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbL1yfC2CmhyCv91TrcE-ZIYyp-slxHjKe1W-1Qyd572QsP-e2AIy_t5Bq0rrkT_2jei1H3FCsUEEts_03SizijB-CnSTXZpMg6o5Cm6YbrG5xJ8b8kIq8dASKwS7ROrKXN4NuwGjr2_wxnYPKXCJB38DBVDuo_spNTmzvYJgsAMvF7t2z2gozm66AzXCC3biY3j3269DTVN0L91nv6k2-a4YIA--cWds2eB10Q06zacWiIUkDcyDL">
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur px-2 py-1 rounded-lg flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-yellow-500 text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg font-bold">4.5</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Le Gourmet Fast</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Fast food, Burgers, Tacos</p>
+</div>
+<div class="text-right">
+<p class="font-label-lg text-label-lg font-bold text-primary">150 DZD</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Livraison</p>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-6 border-t border-outline-variant/20 pt-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+<span class="font-label-md text-label-md">15-25 min</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">distance</span>
+<span class="font-label-md text-label-md">1.1 km</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Active Order Card -->
+<div class="fixed bottom-24 left-4 right-4 z-50">
+<div class="bg-primary text-on-primary p-4 rounded-2xl shadow-xl flex items-center justify-between border-2 border-white/20 backdrop-blur-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center active-order-pulse">
+<span class="material-symbols-outlined text-white">moped</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md">Commande en route</h4>
+<p class="font-label-sm text-label-sm opacity-80 uppercase tracking-wider">#SG-260803-1842</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right">
+<p class="font-label-lg text-label-lg font-bold">8 min</p>
+<p class="font-label-sm text-label-sm opacity-70">Arrivée</p>
+</div>
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface border-t border-outline-variant shadow-md">
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-transform duration-150 scale-95 active:scale-90">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary font-bold bg-primary-container rounded-2xl p-2 transition-transform duration-150 scale-95 active:scale-90">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-md text-label-md">Browse</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-transform duration-150 scale-95 active:scale-90">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-md text-label-md">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-transform duration-150 scale-95 active:scale-90">
+<span class="material-symbols-outlined">local_offer</span>
+<span class="font-label-md text-label-md">Offers</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-transform duration-150 scale-95 active:scale-90">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Account</span>
+</button>
+</nav>
+<script>
+        // Micro-interaction for category chip selection
+        document.querySelectorAll('.hide-scrollbar button').forEach(button => {
+            button.addEventListener('click', function() {
+                document.querySelectorAll('.hide-scrollbar button').forEach(btn => {
+                    btn.classList.remove('bg-primary', 'text-on-primary', 'shadow-md');
+                    btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+                });
+                this.classList.add('bg-primary', 'text-on-primary', 'shadow-md');
+                this.classList.remove('bg-surface-container', 'text-on-surface-variant');
+            });
+        });
+
+        // Add haptic-like scale effect to all buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+    </script>
+</body></html>

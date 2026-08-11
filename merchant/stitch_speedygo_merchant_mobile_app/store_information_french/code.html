@@ -1,0 +1,259 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Store Information</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#24388b",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001946",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary-container": "#516400",
+                        "on-surface": "#121b2e",
+                        "secondary-container": "#94a6ff",
+                        "on-background": "#121b2e",
+                        "outline": "#747783",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "outline-variant": "#c3c6d4",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#434652",
+                        "on-primary-container": "#c7d5ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#001257",
+                        "surface-bright": "#f9f9ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f1f3ff",
+                        "primary": "#0a4096",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary": "#3c4b00",
+                        "primary-container": "#2f59af",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#e9edff",
+                        "secondary-fixed": "#dde1ff",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#273044",
+                        "background": "#f9f9ff",
+                        "surface": "#f9f9ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-variant": "#d9e2fc",
+                        "secondary": "#4658ac",
+                        "surface-tint": "#315bb1",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-dim": "#d1daf4",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#b1c5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-horizontal": "16px",
+                        "base": "8px",
+                        "inset-squish": "12px 16px",
+                        "stack-lg": "24px",
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "gutter": "16px",
+                        "inset-square": "16px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; display: inline-block; }
+        .sticky-bottom { position: sticky; bottom: 0; background: white; border-top: 1px solid #E2E8F0; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex justify-center items-start min-h-screen">
+<!-- Mobile Container (390x844 simulated) -->
+<main class="w-[390px] min-h-[844px] bg-surface relative flex flex-col shadow-2xl overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface dark:bg-surface-dim shadow-sm">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full transition-colors duration-200 active:scale-95 hover:bg-surface-container">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary">Informations</h1>
+</div>
+<div class="flex items-center">
+<img alt="SpeedyGo Logo" class="h-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKA2QY0oZLHzhsmBptibqLRqCZ2Pz7Aatvg63mVXP1d8q1FWIsjd62dCt4w0igc6kn7paXhm2X_FEA0_5xEdn5uJF5Rd-xg4RTmdwVGumwVEpG4IdSV4vt48UGZZJ-UoBnzglZ4ERjAY1dj6I3Bej36VRoAMVeTVLqD8gXP3oIpmNySnDS4qpiErp_PI3dxIwfBlQ118N-Tpag2-Hn5TedWpdREuthSGt1WprV7WoNODKI7IiGI79gKWUfZQ5JuxUsvA">
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="mt-14 mb-32 flex-grow px-margin-horizontal pt-6 pb-10 space-y-stack-lg">
+<!-- Progress Section -->
+<div class="space-y-2">
+<div class="flex justify-between items-end">
+<span class="font-label-md text-label-md text-on-surface-variant">Étape 4 de 4</span>
+<span class="font-label-lg text-label-lg text-primary">100% complété</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-full transition-all duration-700 ease-out"></div>
+</div>
+</div>
+<!-- Header Info -->
+<div class="space-y-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">Détails de l'établissement</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Configurez comment les clients verront votre commerce sur l'application.</p>
+</div>
+<!-- Section 1: Nom de l'établissement (Bilingual) -->
+<div class="bg-white p-inset-square rounded-xl shadow-sm border border-outline-variant space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<h3 class="font-title-md text-title-md">Nom de l'établissement</h3>
+</div>
+<div class="space-y-4">
+<div class="space-y-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Nom en Français</label>
+<input class="w-full h-12 border border-outline-variant rounded-lg px-4 font-body-lg text-body-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="text" value="Dar El Benna">
+</div>
+<div class="space-y-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-end">الاسم بالعربية</label>
+<input class="w-full h-12 border border-outline-variant rounded-lg px-4 font-body-lg text-body-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all text-right" dir="rtl" type="text" value="دار البنة">
+</div>
+</div>
+</div>
+<!-- Customer Preview Card -->
+<div class="bg-primary-fixed-dim/20 p-inset-square rounded-xl border border-primary/10 space-y-stack-md">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider">Aperçu Client</span>
+<button class="text-primary font-label-lg text-label-lg hover:underline transition-all">Modifier</button>
+</div>
+<div class="flex items-center gap-4 bg-white p-3 rounded-lg shadow-sm border border-outline-variant">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0 border border-outline-variant" data-alt="A premium food photography shot showing a traditional North African tagine with steam rising, professional studio lighting, warm color palette, top-down perspective, high-end restaurant aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhBMrEJmclKkZYqblCOkbbeEQSeodyRd2vAuwrgc07uz5p6CxzzZcn6yXXDlkYkTrknoAIAoeKVy9F79N2SiEoE27iqp9vcWDp9AZbwvSYJQ75Vk2kpQ7DjtMb9wXV9Qqpz-BA7NZX78rY-tUdHUuNLO2-9KE8hSzxtgb0Fjp2HnPgMOnCHybiSOfdvuexYVbNb8PvSdV-_R6mDLSmT2Jf-ajPvKYN3lysOCnyf1y62NYAS_b8nmIU')"></div>
+<div class="flex-grow">
+<div class="flex justify-between">
+<h4 class="font-title-md text-title-md">Dar El Benna</h4>
+<div class="flex items-center gap-0.5 text-yellow-600">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg">4.8</span>
+</div>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant line-clamp-1">Restaurant et Cuisine Traditionnelle</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-label-md text-label-md px-2 py-0.5 bg-green-100 text-green-800 rounded">Ouvert</span>
+<span class="font-label-md text-label-md text-on-surface-variant">• 15-25 min</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Catégorie et Description -->
+<div class="bg-white p-inset-square rounded-xl shadow-sm border border-outline-variant space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">category</span>
+<h3 class="font-title-md text-title-md">Description de l’établissement</h3>
+</div>
+<div class="space-y-4">
+
+<div class="space-y-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Description courte</label>
+<textarea class="w-full border border-outline-variant rounded-lg p-4 font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" placeholder="Présentez brièvement votre établissement..." rows="3">Savourez le meilleur de la cuisine traditionnelle maghrébine, préparé avec passion et des ingrédients frais de saison.</textarea>
+</div>
+</div>
+</div>
+<!-- Section 3: Contact de l'établissement -->
+<div class="bg-white p-inset-square rounded-xl shadow-sm border border-outline-variant space-y-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">contact_phone</span>
+<h3 class="font-title-md text-title-md">Contact de l'établissement</h3>
+</div>
+<div class="space-y-4">
+<div class="space-y-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Numéro de téléphone</label>
+<div class="relative">
+<span class="absolute left-4 top-3.5 flex items-center gap-1.5 font-body-lg text-body-lg border-r pr-3 border-outline-variant">
+<img alt="DZ" class="w-5 h-3 rounded-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaS1Ac_P1wQdJUMEhTQdD9IKGtq_f-CK9BweVYtzBPp427bYt7BhJJQ9N5ySIeZcpAI68_JpjupsrJPu_XZZA-jMJ5iAQsC4hn5i6t-ldchahmnLkyWWEsNZMDYULzCGCvH2eYxdoKUEWODUkXOybQqYjPoYSBGK62XUq7rWN0FIKkljo9Ef2ObCJrUY-1qPyUoLXdNP0aZUTBZPwAbsTdgx8Zsiu5Q3nsAu-6427iyHhXb0eWcnat">
+                                +213
+                            </span>
+<input class="w-full h-12 border border-outline-variant rounded-lg pl-24 pr-4 font-body-lg text-body-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="tel" value="555 24 18 72">
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant">E-mail (Optionnel)</label>
+<input class="w-full h-12 border border-outline-variant rounded-lg px-4 font-body-lg text-body-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="contact@darelbennadz.com" type="email">
+</div>
+</div>
+</div>
+<button class="w-full h-12 flex items-center justify-center gap-2 font-label-lg text-label-lg text-primary border-2 border-primary/20 rounded-xl hover:bg-primary/5 transition-all active:scale-95">
+<span class="material-symbols-outlined">visibility</span>
+                Aperçu de la fiche client
+            </button>
+</div>
+<!-- Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 w-full z-50 bg-white shadow-[0_-4px_12px_rgba(0,0,0,0.05)] px-margin-horizontal pt-4 pb-8 border-t border-outline-variant flex gap-base">
+<button class="h-14 bg-primary text-white flex-grow rounded-xl flex items-center justify-center gap-2 font-title-md text-title-md shadow-lg shadow-primary/20 active:scale-[0.98] transition-all">
+                Continuer
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</main>
+<script>
+        // Micro-interactions and focus states
+        document.querySelectorAll('input, textarea, select').forEach(element => {
+            element.addEventListener('focus', () => {
+                element.parentElement.querySelector('label')?.classList.add('text-primary');
+            });
+            element.addEventListener('blur', () => {
+                element.parentElement.querySelector('label')?.classList.remove('text-primary');
+            });
+        });
+
+        // Simple button active effect simulation
+        const continueBtn = document.querySelector('button.bg-primary');
+        continueBtn.addEventListener('click', function() {
+            const originalContent = this.innerHTML;
+            this.innerHTML = '<span class="animate-spin material-symbols-outlined">progress_activity</span>';
+            setTimeout(() => {
+                this.innerHTML = originalContent;
+            }, 1500);
+        });
+    </script>
+
+
+</body></html>

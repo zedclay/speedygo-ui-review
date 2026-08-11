@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SpeedyGo Merchant - Driver Assigned</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f9f9ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-container-high": "#e1e8ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-background": "#121b2e",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container": "#e9edff",
+                        "on-primary-fixed": "#001946",
+                        "on-primary-container": "#c7d5ff",
+                        "primary-container": "#2f59af",
+                        "outline": "#747783",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-container": "#516400",
+                        "tertiary": "#3c4b00",
+                        "on-secondary-fixed": "#001257",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9ff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-dim": "#d1daf4",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#d9e2fc",
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "inverse-on-surface": "#edf0ff",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary-container": "#94a6ff",
+                        "primary": "#0a4096",
+                        "on-surface": "#121b2e",
+                        "surface": "#f9f9ff",
+                        "secondary": "#4658ac",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#d9e2fc",
+                        "on-tertiary-container": "#c7e16d",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#24388b",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "inverse-surface": "#273044",
+                        "on-surface-variant": "#434652",
+                        "surface-tint": "#315bb1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "inset-square": "16px",
+                        "stack-lg": "24px",
+                        "base": "8px",
+                        "stack-sm": "4px",
+                        "inset-squish": "12px 16px",
+                        "margin-horizontal": "16px",
+                        "stack-md": "12px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-lg min-h-screen flex flex-col pt-14 pb-32">
+<!-- Sticky Header -->
+<header class="fixed top-0 left-0 w-full z-50 flex flex-col bg-surface shadow-sm px-margin-horizontal pt-3 pb-2 h-auto border-b border-surface-container-high">
+<div class="flex items-center justify-between h-14">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors duration-200 active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-headline-md text-headline-md font-bold text-primary">#SG-260803-1842</h1>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant">more_vert</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">schedule</span>
+<span class="font-body-md text-body-md text-on-surface-variant">En attente du livreur</span>
+</div>
+<div class="bg-tertiary-fixed-dim/20 border border-tertiary-fixed-dim rounded-full px-3 py-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container filled">check_circle</span>
+<span class="font-label-md text-label-md text-tertiary-container uppercase">COMMANDE PRÊTE</span>
+</div>
+</div>
+</header>
+<main class="flex-1 px-margin-horizontal mt-8 flex flex-col gap-stack-lg max-w-2xl mx-auto w-full">
+<!-- Driver Profile Card (High Trust) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-inset-square flex flex-col gap-stack-md">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-4">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-surface-container" data-alt="Professional headshot of a delivery driver wearing a high-visibility vest or jacket, looking friendly and reliable, taken in bright, natural daylight against a neutral background. The lighting is soft and even, highlighting their features. Modern, clean aesthetic matching a corporate mobile app profile picture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp9MQgV_mBZjJQr5A2qqMfevFcLQmd7VaqkebSv_YWjNMi2dhG30a-ej-DkkYqhIyXe4ssbtEiVvufSeKsYhSvrBNjood7D3lHLYRNEoEuP3LXl4tRC0lVZB_tq1fI8POgXqsIP6ZsM86M_-n7ep1gm23jQP-QVfWlMqb4VVJgfrAmF-abobZf8wuHSlsDlhTLA7TV7lFQ2m6o5JmE4HMKibAmjDpyReNl8P-9AfKaV9rACrPesqm9"/>
+<div class="flex flex-col">
+<h2 class="font-title-lg text-title-lg text-on-surface">Yacine Mansouri</h2>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-2 py-0.5 rounded-md">Moto</span>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-[#f59e0b] filled">star</span>
+<span class="font-body-md text-body-md">4.9</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end text-right">
+<span class="font-body-md text-body-md text-on-surface-variant">Statut</span>
+<span class="font-title-md text-title-md text-primary">Livreur en route</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex items-center justify-between border border-surface-container">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">navigation</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Temps Estimé</span>
+<span class="font-headline-md text-headline-md text-primary">Arrivée dans 7 min</span>
+<div class="flex items-center gap-1 mt-1 text-primary cursor-pointer hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span class="font-label-md text-label-md">Actualiser</span>
+</div></div>
+</div>
+</div>
+</div>
+<!-- Order Summary Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-inset-square flex flex-col gap-stack-sm">
+<h3 class="font-title-md text-title-md text-on-surface mb-2">Résumé de la Commande</h3>
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="font-body-md text-body-md text-on-surface-variant">Client</span>
+<span class="font-title-md text-title-md text-on-surface">Sara Belkacem</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="font-body-md text-body-md text-on-surface-variant">Articles</span>
+<span class="font-title-md text-title-md text-on-surface">4 articles</span>
+</div>
+<div class="flex justify-between items-center py-2 pt-3">
+<span class="font-body-md text-body-md text-on-surface-variant">Total (COD)</span>
+<span class="font-title-lg text-title-lg text-primary">2 250 DZD</span>
+</div>
+</div>
+<!-- Pickup Note Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-inset-square flex flex-col gap-stack-md">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-on-surface-variant">storefront</span>
+<h3 class="font-title-md text-title-md text-on-surface">Point de Retrait</h3>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-title-md text-title-md text-on-surface">Dar El Benna</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Boulevard Larbi Tebessi, Sidi Bel Abbès</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex gap-2 border border-surface-container">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">info</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Note pour le livreur</span>
+<span class="font-body-md text-body-md text-on-surface">Entrée côté retrait</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Actions (Sticky) -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-surface-container-high p-inset-square pb-safe flex flex-col gap-3 z-50"><div class="flex flex-col gap-3 px-margin-horizontal w-full max-w-2xl mx-auto">
+<button class="w-full h-14 bg-primary-container text-on-primary font-title-md text-title-md rounded-xl flex items-center justify-center gap-2 hover:opacity-90 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined">call</span>
+        Appeler le livreur
+    </button>
+<button class="w-full h-[52px] bg-transparent text-primary font-title-md text-title-md rounded-xl border border-primary flex items-center justify-center transition-colors hover:bg-primary/5 active:scale-[0.98]">
+        Contacter le support
+    </button>
+</div></div>
+</body></html>

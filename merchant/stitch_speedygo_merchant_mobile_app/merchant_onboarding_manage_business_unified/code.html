@@ -1,0 +1,233 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-highest": "#d9e2fc",
+                        "primary-container": "#2f59af",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary-fixed": "#001257",
+                        "primary": "#0a4096",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface": "#f9f9ff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-fixed": "#001946",
+                        "inverse-primary": "#b1c5ff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-container": "#c7d5ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-tint": "#315bb1",
+                        "surface-dim": "#d1daf4",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-background": "#121b2e",
+                        "on-surface-variant": "#434652",
+                        "inverse-surface": "#273044",
+                        "outline-variant": "#c3c6d4",
+                        "outline": "#747783",
+                        "surface-container-low": "#f1f3ff",
+                        "on-secondary-container": "#24388b",
+                        "on-surface": "#121b2e",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary": "#4658ac",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9ff",
+                        "on-error": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "secondary-container": "#94a6ff",
+                        "tertiary-container": "#516400",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary": "#3c4b00",
+                        "success": "#2e7d32",
+                        "success-container": "#e8f5e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "inset-square": "16px",
+                        "base": "8px",
+                        "margin-horizontal": "16px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .perspective-shadow {
+            box-shadow: 0 20px 40px rgba(10, 64, 150, 0.08);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md flex justify-center items-start min-h-screen">
+<!-- Mobile Container (Mimics M-002-A constraints) -->
+<main class="w-full max-w-[430px] h-screen bg-white flex flex-col relative overflow-hidden shadow-2xl">
+<!-- Top App Bar (Simplified for Onboarding) -->
+<header class="h-14 flex items-center justify-between px-margin-horizontal pt-4">
+<h1 class="font-headline-md text-primary font-bold">SpeedyGo Merchant</h1>
+
+</header>
+<!-- Hero Area (350x286px Fixed) -->
+<section class="flex flex-col items-center justify-center mt-8">
+<div class="relative w-[350px] h-[286px] rounded-xl bg-surface-container overflow-hidden perspective-shadow border border-outline-variant/30" style="transform: rotateY(-0.822222deg) rotateX(5.08889deg);">
+<!-- Background Atmospheric Element -->
+<div class="absolute inset-0 opacity-10">
+
+</div>
+<!-- Interface Mockup Content -->
+<div class="relative z-10 p-5 h-full flex flex-col space-y-4">
+<!-- Store Header Card -->
+<div class="glass-panel p-4 rounded-xl border border-white flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-title-md text-on-surface">Dar El Benna</span>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="w-2 h-2 rounded-full bg-success"></span>
+<span class="text-[10px] uppercase font-bold text-success tracking-wider">Établissement ouvert</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded bg-surface-variant text-primary text-[10px] font-bold">FR</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-outline text-[10px] font-bold">AR</span>
+</div>
+</div>
+<!-- Performance Stats Row -->
+<div class="flex gap-3">
+<div class="flex-1 glass-panel p-3 rounded-xl border border-white">
+<span class="block text-[10px] text-on-surface-variant font-medium">Commandes</span>
+<span class="text-title-lg text-primary">12</span>
+</div>
+<div class="flex-1 glass-panel p-3 rounded-xl border border-white">
+<span class="block text-[10px] text-on-surface-variant font-medium">Revenu</span>
+<span class="text-title-lg text-primary">24 500 <span class="text-xs">DZD</span></span>
+</div>
+</div>
+<!-- Product Management Item -->
+<div class="glass-panel p-4 rounded-xl border border-white flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-cover bg-center shrink-0 border border-outline-variant" data-alt="A macro professional food photograph of a steaming plate of authentic royal couscous with lamb, chickpeas, and vegetables. Soft natural studio lighting, warm color palette, minimalist presentation on a white ceramic plate against a clean modern surface. Cinematic food photography style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHe0zDCzBweJ6D2e7elbabwY7ydUhnOve3g79nMocOFZHMjvkY3Ic-Y0sWayc1-H66ATcIvYCDjMZCwg4tqmB3HkRi7KaA5LvG_Mjo_arHCxKc-vtyy8xPjgSYeL3rRuC1IV5yVrEaBjUPjBNRezkoxbwMvLIX4VE2A-bXOMQDYIjnOT-e2DDy94650_yZdmgbKOBnqekk39iuT1z-gPnfWcDh_Du3jcG4GQj69zcij0qtHqUfpqvD')">
+</div>
+<div class="flex-1 overflow-hidden">
+<span class="block font-title-md text-on-surface truncate">Couscous royal</span>
+<span class="block text-body-md text-on-surface-variant">1 200 DZD</span>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="w-8 h-4 bg-primary rounded-full relative">
+<div class="absolute right-0.5 top-0.5 w-3 h-3 bg-white rounded-full"></div>
+</div>
+<span class="text-[10px] text-success font-bold">Disponible</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Text Block -->
+<section class="flex flex-col items-center px-8 mt-12 text-center">
+<h2 class="font-headline-md text-primary font-bold text-center px-4">
+                Pilotez toute votre activité
+            </h2>
+<p class="font-body-lg text-on-surface-variant mt-4 leading-relaxed text-center">
+                Gérez votre catalogue bilingue, vos disponibilités, vos horaires et vos performances depuis un seul endroit.
+            </p>
+</section>
+<!-- Spacer for vertical balance -->
+<div class="flex-grow"></div>
+<!-- Pagination Indicators -->
+<section class="flex justify-center gap-2 mb-8">
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-2 h-2 rounded-full bg-outline-variant"></div>
+<div class="w-6 h-2 rounded-full bg-primary transition-all duration-300"></div>
+</section>
+<!-- Bottom Action Area -->
+<footer class="px-margin-horizontal pb-12 space-y-3">
+<button class="w-full h-[52px] bg-primary text-white font-bold rounded-xl flex items-center justify-center transition-all active:scale-[0.98] active:bg-primary/90 shadow-md">
+                Créer mon espace marchand
+            </button>
+<button class="w-full h-[48px] border border-primary text-primary font-bold rounded-xl flex items-center justify-center transition-all active:bg-surface-variant/50">
+                J’ai déjà un compte
+            </button>
+<p class="text-[10px] text-on-surface-variant text-center px-4 mt-4 leading-tight">En créant votre espace, vous acceptez les <span class="text-primary font-medium">Conditions d’utilisation</span> et la <span class="text-primary font-medium">Politique de confidentialité</span>.</p></footer>
+</main>
+<script>
+        // Micro-interaction: Subtle hover/tilt effect simulation
+        const card = document.querySelector('.perspective-shadow');
+        if (card) {
+            document.addEventListener('mousemove', (e) => {
+                const xAxis = (window.innerWidth / 2 - e.pageX) / 45;
+                const yAxis = (window.innerHeight / 2 - e.pageY) / 45;
+                card.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+            });
+            
+            document.addEventListener('mouseleave', () => {
+                card.style.transform = `rotateY(0deg) rotateX(0deg)`;
+                card.style.transition = 'all 0.5s ease';
+            });
+            
+            document.addEventListener('mouseenter', () => {
+                card.style.transition = 'none';
+            });
+        }
+    </script>
+
+
+</body></html>

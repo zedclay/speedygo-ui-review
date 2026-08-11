@@ -1,0 +1,180 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Identity Document Upload</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-low": "#f3f3fb",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-background": "#1a1b21",
+                        "surface-container": "#eeedf5",
+                        "inverse-on-surface": "#f0f0f8",
+                        "on-secondary-container": "#24388b",
+                        "surface-variant": "#e2e2ea",
+                        "surface-tint": "#315bb1",
+                        "tertiary": "#3c4b00",
+                        "surface": "#faf8ff",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-bright": "#faf8ff",
+                        "on-primary-fixed": "#001946",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-dim": "#dad9e1",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "outline": "#747783",
+                        "secondary-fixed": "#dde1ff",
+                        "primary": "#0a4096",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface": "#1a1b21",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2ea",
+                        "inverse-surface": "#2f3036",
+                        "tertiary-container": "#516400",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "primary-container": "#2f59af",
+                        "secondary-container": "#94a6ff",
+                        "background": "#faf8ff",
+                        "surface-container-high": "#e8e7ef",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary": "#ffffff",
+                        "secondary": "#4658ac",
+                        "on-surface-variant": "#434652",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#c7d5ff",
+                        "inverse-primary": "#b1c5ff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "unit": "4px",
+                        "stack-md": "16px",
+                        "edge-margin": "16px",
+                        "gutter": "12px",
+                        "touch-target": "48px"
+                    },
+                    fontFamily: {
+                        "price-display": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    fontSize: {
+                        "price-display": ["32px", { lineHeight: "40px", fontWeight: "800" }],
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }],
+                        "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "26px", fontWeight: "400" }],
+                        "headline-sm": ["18px", { lineHeight: "24px", fontWeight: "600" }],
+                        "headline-md": ["22px", { lineHeight: "28px", fontWeight: "700" }],
+                        "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }]
+                    }
+                }
+            }
+        };
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased flex justify-center min-h-screen">
+<div class="w-full max-w-[390px] h-[844px] bg-surface relative flex flex-col shadow-2xl overflow-hidden ring-1 ring-outline-variant/30">
+<!-- App Bar -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-surface-container-lowest border-b border-outline-variant/40 shrink-0 shadow-sm z-10">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors -ml-2 text-on-surface">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="h-6 flex items-center justify-center">
+<img alt="SpeedyGo Logo" class="h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy8GFd62wa07nQwp8jUuuDeXriGE8XuxBvnB0mJ6EjvJu7TufNLfP1FTkgN4nHm1WR4rPR3Ce7ZDqh3_Znc1VpuPZQ_by90hlnlNP-81Xy_VlaskAQJp6_I2fAkxkeoU_I4I0WPBrgvLSa1YkxwKVgoTV0G7HobmcAuZUW52XwVChjQ-UDzaOOo_NaAbUChSGLQcUK3ZP7iMSX51sIeggAi9GxagEvPadGEIrFneLEKBcmeofGW9oBZU_0uRm5IrB3Ag">
+</div>
+<div class="w-10 h-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content Scrollable Area -->
+<main class="flex-1 overflow-y-auto pb-24 scroll-smooth">
+<!-- Progress Header -->
+<div class="px-edge-margin pt-stack-md pb-stack-sm">
+<div class="flex justify-between items-center mb-2">
+<span class="text-label-lg font-label-lg text-primary">Étape 2 sur 3</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Documents</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-2/3 transition-all duration-500 ease-out"></div>
+</div>
+<div class="mt-stack-sm flex justify-center"><span class="text-label-md font-label-md text-on-surface-variant/50">Document 1 sur 2</span></div></div>
+<!-- Title & Instructions -->
+<div class="px-edge-margin py-stack-sm">
+<h1 class="text-headline-lg font-headline-lg text-on-surface mb-unit">Pièce d'identité</h1>
+<p class="text-body-md font-body-md text-on-surface-variant">Veuillez fournir une photo nette de votre carte d'identité ou passeport.</p>
+</div>
+<!-- Document Requirements Panel (Glassmorphism inspired card) -->
+<div class="mx-edge-margin mb-stack-md mt-stack-sm p-4 bg-surface-container-low rounded-xl border border-surface-container-highest shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<h3 class="text-label-lg font-label-lg text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">info</span>
+                    Critères d'acceptation
+                </h3>
+<ul class="space-y-2"><li class="flex items-start gap-2"><span class="material-symbols-outlined text-tertiary-container text-sm mt-0.5">check_circle</span><span class="text-label-md font-label-md text-on-surface-variant">Document entier visible</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-tertiary-container text-sm mt-0.5">check_circle</span><span class="text-label-md font-label-md text-on-surface-variant">Texte lisible</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-tertiary-container text-sm mt-0.5">check_circle</span><span class="text-label-md font-label-md text-on-surface-variant">Pas de reflet important</span></li><li class="flex items-start gap-2"><span class="material-symbols-outlined text-tertiary-container text-sm mt-0.5">check_circle</span><span class="text-label-md font-label-md text-on-surface-variant">Photo nette</span></li></ul>
+</div>
+<!-- Capture Cards Grid -->
+<div class="px-edge-margin grid grid-cols-1 gap-stack-md mb-stack-lg">
+<!-- Recto Card -->
+<button class="relative w-full aspect-[1.6/1] bg-surface-container-lowest rounded-xl border-2 border-dashed border-primary/40 flex flex-col items-center justify-center hover:bg-primary-fixed/30 hover:border-primary transition-all group overflow-hidden active:scale-[0.98]">
+<div class="w-14 h-14 bg-primary-container rounded-full flex items-center justify-center mb-3 shadow-[0_4px_12px_rgba(47,89,175,0.15)] group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-primary-container text-2xl">add_a_photo</span>
+</div>
+<span class="text-label-lg font-label-lg text-primary">Recto (Avant)</span>
+<span class="text-label-md font-label-md text-on-surface-variant mt-1">Ajouter une photo</span>
+</button>
+<!-- Verso Card -->
+<button class="relative w-full aspect-[1.6/1] bg-surface-container-lowest rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center hover:bg-surface-container-low transition-all group overflow-hidden active:scale-[0.98]">
+<div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mb-3 group-hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl">add_a_photo</span>
+</div>
+<span class="text-label-lg font-label-lg text-on-surface">Verso (Arrière)</span>
+<span class="text-label-md font-label-md text-on-surface-variant mt-1">Ajouter une photo</span>
+</button>
+</div>
+<!-- Privacy Note -->
+<div class="px-edge-margin flex items-center justify-center gap-2 mb-stack-lg text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">lock</span>
+<p class="text-label-md font-label-md text-center max-w-[280px]">
+                    Vos documents sont chiffrés et sécurisés pour la vérification.
+                </p>
+</div>
+<div class="h-8"></div> <!-- Bottom padding for scroll -->
+</main>
+<!-- Sticky Footer -->
+<div class="absolute bottom-0 w-full bg-surface-container-lowest border-t border-outline-variant/30 p-edge-margin pb-[calc(16px+env(safe-area-inset-bottom))] shadow-[0_-4px_16px_rgba(0,0,0,0.04)] z-20">
+<button class="w-full h-14 bg-surface-container-high text-on-surface-variant/50 rounded-xl text-headline-sm font-headline-sm flex items-center justify-center transition-all cursor-not-allowed">
+                Continuer
+            </button>
+</div>
+</div>
+
+
+</body></html>

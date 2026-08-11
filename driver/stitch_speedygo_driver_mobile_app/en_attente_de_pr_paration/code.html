@@ -1,0 +1,232 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Waiting for Preparation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed-variant": "#0e4298",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#b1c5ff",
+                        "primary": "#0a4096",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary-fixed": "#001946",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "tertiary-container": "#516400",
+                        "secondary": "#4658ac",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-bright": "#faf8ff",
+                        "surface": "#faf8ff",
+                        "on-surface-variant": "#434652",
+                        "inverse-surface": "#2f3036",
+                        "outline": "#747783",
+                        "primary-fixed": "#d9e2ff",
+                        "outline-variant": "#c3c6d4",
+                        "surface-variant": "#e2e2ea",
+                        "primary-container": "#2f59af",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1a1b21",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container": "#eeedf5",
+                        "surface-tint": "#315bb1",
+                        "surface-dim": "#dad9e1",
+                        "surface-container-high": "#e8e7ef",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "secondary-fixed": "#dde1ff",
+                        "on-background": "#1a1b21",
+                        "surface-container-low": "#f3f3fb",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "background": "#faf8ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-secondary-container": "#24388b",
+                        "on-error": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "secondary-container": "#94a6ff",
+                        "on-primary-container": "#c7d5ff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e2e2ea",
+                        "inverse-on-surface": "#f0f0f8"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "stack-lg": "24px",
+                        "unit": "4px",
+                        "touch-target": "48px",
+                        "edge-margin": "16px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "gutter": "12px"
+                    },
+                    fontFamily: {
+                        "price-display": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"]
+                    },
+                    fontSize: {
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased select-none">
+<!-- Top App Bar (Shared Component) -->
+<header class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container shadow-md fixed w-full top-0 z-50 flex justify-between items-center px-edge-margin h-touch-target">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover border-2 border-on-primary bg-surface-variant" data-alt="Close-up portrait of an Algerian delivery driver named Yacine Mansouri wearing a professional blue SpeedyGo uniform jacket, well-lit outdoors on a clear day, projecting reliability and friendliness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM6L3taJXee-016ZImKF9SU_XhqYNRAXZBhhqK_VhqJqZHsXEiBKBByzo3RTwiG-WIQVpRCFDEjcGzK4JbCrgvis8oUzLXYS9cxsfGtZv8Xtvor8XpuOpAP6ErDZm6qL3tK4mb_XqDbla8bCe4qqCB22_Feks7zW30Th-YFtTQ7ciqeNQX3yFZNKDRoojJeBqyDzSS0jljrcFaAW5VdIQBLxvDPCDl7z2KylaA0d2Lz_U5d0qf7xwt">
+<div aria-label="En ligne" class="absolute bottom-0 right-0 w-3 h-3 bg-tertiary-fixed rounded-full border border-on-primary"></div>
+</div>
+<span class="text-headline-md font-headline-md font-bold text-on-primary dark:text-on-primary-container">SpeedyGo</span>
+</div>
+<button aria-label="Notifications" class="w-touch-target h-touch-target flex items-center justify-center rounded-full hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto pt-[60px] pb-[80px]">
+<!-- Active Task Banner -->
+<div class="bg-primary-container text-on-primary-container px-edge-margin py-stack-md flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined icon-fill text-primary">storefront</span>
+<span class="font-label-lg text-label-lg uppercase tracking-wider text-primary">Récupération</span>
+</div>
+<span class="font-headline-sm text-headline-sm">#SG-260803</span>
+</div>
+<!-- Main Card: Preparation Timer -->
+<section class="m-edge-margin p-stack-lg bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex flex-col items-center text-center relative overflow-hidden">
+<!-- Decorative background element for the card -->
+<div class="absolute top-0 left-0 w-full h-1 bg-tertiary-fixed"></div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mt-2">Dar El Benna</h1>
+<p class="font-body-md text-body-md text-outline mt-unit">Restaurant</p>
+<div class="my-stack-lg p-stack-lg rounded-full bg-surface-container-low border border-surface-variant w-48 h-48 flex flex-col items-center justify-center shadow-inner relative">
+<!-- Outer pulsating ring -->
+<div class="absolute inset-0 rounded-full border-4 border-primary/20 animate-[ping_3s_cubic-bezier(0,0,0.2,1)_infinite]"></div>
+<span class="material-symbols-outlined text-[40px] text-primary mb-2">hourglass_top</span>
+<span class="font-price-display text-price-display text-primary leading-none">~10</span>
+<span class="font-label-lg text-label-lg text-primary mt-1">minutes</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">En préparation</h2>
+<p class="font-body-md text-body-md text-outline mt-unit flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                Prévue à 19:10
+            </p>
+</section>
+<!-- Status Stepper -->
+<section class="mx-edge-margin mb-stack-lg">
+<div class="flex items-center justify-between relative">
+<!-- Connecting Line -->
+<div class="absolute left-6 right-6 top-1/2 -translate-y-1/2 h-1 bg-surface-variant z-0 rounded-full"></div>
+<!-- Active Line Fill (Progress to current step) -->
+<div class="absolute left-6 right-[50%] top-1/2 -translate-y-1/2 h-1 bg-primary z-0 rounded-full"></div>
+<!-- Step 1: Completed -->
+<div class="relative z-10 flex flex-col items-center bg-surface w-16">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[18px] icon-fill">check</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface mt-2">Arrivé</span>
+</div>
+<!-- Step 2: Current -->
+<div class="relative z-10 flex flex-col items-center bg-surface w-24">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest border-4 border-primary flex items-center justify-center shadow-md">
+<div class="w-3 h-3 rounded-full bg-primary animate-pulse"></div>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold mt-2 text-center leading-tight">En<br>préparation</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="relative z-10 flex flex-col items-center bg-surface w-16">
+<div class="w-8 h-8 rounded-full bg-surface-variant flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</div>
+<span class="font-label-md text-label-md text-outline mt-2">Prêt</span>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<section class="px-edge-margin flex flex-col gap-stack-sm pb-stack-lg">
+<!-- Disabled Primary Action -->
+<button aria-disabled="true" class="w-full h-touch-target rounded-xl bg-surface-variant text-outline font-label-lg text-label-lg flex items-center justify-center cursor-not-allowed opacity-80" disabled="">
+<span class="material-symbols-outlined mr-2">lock</span>
+                Confirmer la récupération
+            </button>
+<p class="text-center font-label-md text-label-md text-outline mt-unit mb-stack-sm">
+                En attente de la confirmation du marchand
+            </p>
+<div class="flex gap-stack-sm">
+<button class="flex-1 h-touch-target rounded-xl border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined mr-2 text-[20px]">warning</span>
+                    Retard
+                </button>
+<button class="flex-1 h-touch-target rounded-xl border border-outline-variant bg-surface-container-lowest text-primary font-label-lg text-label-lg flex items-center justify-center hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined mr-2 text-[20px]">call</span>
+                    Contacter
+                </button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shared Component) -->
+<!-- Applying exact labels from JSON as instructed by Conflict Resolution Protocol, despite French context for rest of app -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center bg-surface dark:bg-surface-container-highest py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t-0 z-50">
+<!-- Active Tab: Orders (Mapped to intent of 'Commandes') -->
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-xl px-4 py-1 scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined icon-fill">local_shipping</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Orders</span>
+</a>
+<!-- Inactive Tab: History -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">History</span>
+</a>
+<!-- Inactive Tab: Earnings -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Earnings</span>
+</a>
+<!-- Inactive Tab: Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

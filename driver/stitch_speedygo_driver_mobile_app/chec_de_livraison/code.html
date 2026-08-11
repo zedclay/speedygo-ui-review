@@ -1,0 +1,229 @@
+<!DOCTYPE html><html class="light" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Échec de livraison</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#315bb1",
+                        "surface-bright": "#faf8ff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-primary-fixed": "#001946",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary": "#3c4b00",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-variant": "#e2e2ea",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#faf8ff",
+                        "on-secondary-fixed": "#001257",
+                        "on-background": "#1a1b21",
+                        "inverse-on-surface": "#f0f0f8",
+                        "primary-container": "#2f59af",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-surface-variant": "#434652",
+                        "on-secondary-container": "#24388b",
+                        "on-primary": "#ffffff",
+                        "primary": "#0a4096",
+                        "on-surface": "#1a1b21",
+                        "tertiary-container": "#516400",
+                        "surface-container-low": "#f3f3fb",
+                        "surface-container-highest": "#e2e2ea",
+                        "secondary-fixed": "#dde1ff",
+                        "outline-variant": "#c3c6d4",
+                        "surface-container": "#eeedf5",
+                        "secondary": "#4658ac",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dad9e1",
+                        "secondary-container": "#94a6ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "outline": "#747783",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "inverse-surface": "#2f3036",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface": "#faf8ff",
+                        "surface-container-high": "#e8e7ef",
+                        "on-primary-container": "#c7d5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "edge-margin": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px",
+                        "gutter": "12px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-sm-mobile": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "label-md-mobile": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-lg-mobile": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased md:bg-surface-container-low min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar (Web & Mobile) -->
+<header class="bg-primary text-on-primary shadow-md docked full-width top-0 z-50 sticky">
+<div class="flex justify-between items-center w-full px-edge-margin h-touch-target">
+<!-- Leading: Avatar -->
+<button aria-label="Menu" class="flex items-center justify-center w-8 h-8 rounded-full overflow-hidden bg-primary-container shrink-0 hover:bg-primary-container/20 active:scale-95 transition-transform">
+<img alt="Driver Profile Picture" class="w-full h-full object-cover" data-alt="A professional headshot of an Algerian delivery driver, Yacine Mansouri, wearing a high-visibility vest or company polo. The portrait is brightly lit, representing a reliable and trustworthy persona in a daylight outdoor setting. The style is a clean, modern mobile app profile picture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIR9wAjVwZXPxtv9EUByDy0lgcLlrW5TUbQXlTYvlQWHY6gtLNeg5MLxdFTjxvEBli87GcZlppIpG4o0Yk9Ws5k_g0a05thSEkoJn9eOE-3C70leA4CPQGewGL_amYNcZO1QlOcAZpUCnMxg7wcl_WxZHqHVwBGYfaKYgBt6-hBSNJUulgLVWc2NPhQkc_BzlmcLGlvpMbuixv_ZcTIcUqKCXtHHx5EobgeOaNTuRQYiFmWfL4soVY">
+</button>
+<!-- Headline -->
+<h1 class="text-headline-sm-mobile font-headline-sm-mobile md:text-headline-md md:font-headline-md font-bold truncate px-4 text-center flex-1">
+                SpeedyGo
+            </h1>
+<!-- Trailing: Icon -->
+<button aria-label="Notifications" class="flex items-center justify-center w-touch-target h-touch-target shrink-0 text-on-primary hover:bg-primary-container/20 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+<!-- Contextual Sub-header for Active Task -->
+<div class="bg-error px-edge-margin py-3 flex items-center justify-between shadow-sm">
+<div>
+<div class="text-label-md font-label-md text-on-error opacity-90 uppercase">Commande #SG-260803</div>
+<div class="text-headline-sm font-headline-sm text-on-error mt-1 flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">error</span>
+                    Échec de livraison
+                </div>
+</div>
+<div class="text-right">
+<div class="text-label-md font-label-md text-on-error opacity-90">Client</div>
+<div class="text-label-lg font-label-lg text-on-error">Sara Belkacem</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-2xl mx-auto md:py-stack-lg flex flex-col gap-stack-md px-edge-margin py-stack-md">
+<!-- Admin Review Banner -->
+<div class="bg-error-container text-on-error-container rounded-lg p-4 flex gap-3 shadow-sm border border-error/20"><span class="material-symbols-outlined mt-0.5 shrink-0">info</span><div class=""><p class="text-label-lg font-label-lg font-bold">À soumettre</p><p class="text-label-md font-label-md mt-1 opacity-90">Vérifiez les informations ci-dessous avant de transmettre cet échec de livraison pour examen.</p></div></div>
+<!-- Failure Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant">
+<h2 class="text-label-lg font-label-lg text-on-surface-variant mb-3 flex items-center gap-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-[18px]">assignment_late</span>
+                Détails de l'échec
+            </h2>
+<div class="flex flex-col gap-3">
+<div>
+<div class="text-label-md font-label-md text-on-surface-variant mb-1">Motif sélectionné</div>
+<div class="bg-surface-container-low px-3 py-2 rounded-md text-body-md font-body-md font-medium text-on-surface inline-block">
+                        Client injoignable
+                    </div>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-[16px] text-outline">schedule</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Signalé à 14:32</span>
+</div>
+</div>
+</section>
+<!-- Contact Timeline Card -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant">
+<h2 class="text-label-lg font-label-lg text-on-surface-variant mb-4 flex items-center gap-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-[18px]">history</span>
+                Historique de contact
+            </h2>
+<div class="relative border-l-2 border-surface-variant ml-3 space-y-4 pb-2"><div class="relative pl-6"><div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-surface-container-lowest border-2 border-outline"></div><div class="text-label-md font-label-md text-outline">14:25</div><div class="text-body-md font-body-md font-medium mt-0.5">Appel</div><div class="text-label-md font-label-md text-error mt-0.5 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">call_missed_outgoing</span>Pas de réponse</div></div><div class="relative pl-6"><div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-surface-container-lowest border-2 border-outline"></div><div class="text-label-md font-label-md text-outline">14:28</div><div class="text-body-md font-body-md font-medium mt-0.5">Notification envoyée</div><div class="text-label-md font-label-md text-on-surface-variant mt-0.5 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">notifications</span>Envoyée au client</div></div><div class="relative pl-6"><div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-surface-container-lowest border-2 border-error"></div><div class="text-label-md font-label-md text-outline">14:30</div><div class="text-body-md font-body-md font-medium mt-0.5">Appel</div><div class="text-label-md font-label-md text-error mt-0.5 flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">call_missed_outgoing</span>Pas de réponse</div></div></div>
+</section>
+<!-- Evidence Section -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant">
+<h2 class="text-label-lg font-label-lg text-on-surface-variant mb-3 flex items-center gap-2 border-b border-surface-variant pb-2"><span class="material-symbols-outlined text-[18px]">photo_camera</span>Preuve visuelle (optionnelle)</h2>
+<div class="grid grid-cols-3 gap-2">
+<!-- Thumbnail 1 -->
+<div class="aspect-square rounded-lg overflow-hidden border border-surface-variant relative group">
+<img alt="Preuve de localisation 1" class="w-full h-full object-cover" data-alt="A photo taken from a driver's perspective of an exterior residential building door or gate in Algiers. The photo is intended as proof of arrival, showing the location but no person. Bright outdoor daytime lighting, clear focus on the address number or entrance structure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApkEjqG9UPFejnybfSpxcbtS_bUTE3Hs2AdonMWZ-0DMb-bfQnhitEI5epAsozcWu7XGUZydpZEOgyE_dgYAmEkG5MDU4wGmZBSa6ZN0D4NVvYvkgxMnSE6UU4VtUOSpGHWkpeCIVIJZQdMMgrRY60WDkuztOiAN45VOg8kfHl8HGfJxqx8Pq8XVhOcQGpUsTxtH78wZYmev1Qnic3PnVm7jkCulqTra0lFcRUwXTgisCkK2rHvuN7">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-active:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">zoom_in</span>
+</div>
+</div>
+<!-- Thumbnail 2 -->
+<div class="aspect-square rounded-lg overflow-hidden border border-surface-variant relative group">
+<img alt="Preuve de colis" class="w-full h-full object-cover" data-alt="A close-up photo of a delivery package with a SpeedyGo label on it, resting on a vehicle seat or dashboard. The image serves as proof that the driver has the physical item. Clear lighting, high contrast, focused on the package barcode." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIH0cNPSvdXopWRE7KxdsPKTT33iwqF1F7eU9j8VsaeK7O9pRK42VttkkxuO6XWY6Pf9Yaizk7MH_33lnD4AK96a5HiSnwZHFS65WQuBcvqw1lHfcqg6liQBKmKwtN0sIFT8-zHybKE4PVuaaFwb_55EsiHQZK7EvzI6Ea0Zh2uzRrLlzifthtIBeWdNCaHGzKUtP5ccA4_d6f6m3uT7Q35MThFmHAhU8mUou6vpOHQeY9NuwH4Fqz">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-active:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">zoom_in</span>
+</div>
+</div>
+<!-- Add Photo Button -->
+<button class="aspect-square rounded-lg border-2 border-dashed border-outline-variant bg-surface-container-low flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined mb-1">add_a_photo</span>
+<span class="text-label-md font-label-md">Ajouter</span>
+</button>
+</div>
+</section>
+<!-- Financial Status (Neutral/Warning) -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant text-center">
+<div class="text-label-md font-label-md text-on-surface-variant mb-1 uppercase tracking-wider">Statut Financier</div>
+<div class="text-headline-md font-headline-md text-on-surface">Montant non encaissé</div>
+<div class="text-price-display font-price-display text-outline mt-1">2 450 DZD</div>
+<div class="text-label-md font-label-md text-outline mt-2 flex items-center justify-center gap-1"><span class="material-symbols-outlined text-[14px]">money_off</span>Paiement à la livraison non collecté.</div>
+</section><section class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant"><h2 class="text-label-lg font-label-lg text-on-surface-variant mb-2 flex items-center gap-2">Que devient la commande ?</h2><div class="text-body-md font-medium text-on-surface">Instructions de retour en attente</div><p class="text-label-md font-label-md text-on-surface-variant mt-1">Ne retournez pas ou ne jetez pas la commande sans instruction.</p></section>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3 mt-4 mb-8">
+<button class="w-full bg-primary text-on-primary h-[56px] rounded-lg font-headline-sm text-headline-sm flex items-center justify-center gap-2 shadow-[0_4px_12px_rgba(10,64,150,0.25)] hover:bg-primary/90 active:scale-95 transition-all" onclick="const banner = document.querySelector('.bg-error-container'); banner.querySelector('.text-label-lg').innerText = 'En attente d’examen'; banner.querySelector('.text-label-md').innerText = 'Le dossier a été transmis à l’équipe pour vérification.'; this.innerHTML = '&lt;span class=\'material-symbols-outlined\'&gt;check_circle&lt;/span&gt; Dossier envoyé'; this.disabled = true; this.classList.add('opacity-90'); this.classList.remove('active:scale-95', 'hover:bg-primary/90');"><span class="material-symbols-outlined">send</span>Soumettre pour examen</button>
+<div class="flex gap-3">
+<button class="flex-1 bg-surface-container-high text-on-surface h-touch-target rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container-highest active:scale-95 transition-all border border-surface-variant">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                    Retour
+                </button>
+<button class="flex-1 bg-surface-container-high text-primary h-touch-target rounded-lg font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container-highest active:scale-95 transition-all border border-surface-variant">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+                    Support
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) - Suppressed as this is a focused task/transactional screen based on the Semantic Shell Mandate rules. The user is in a "dead end" reporting a failure. -->
+
+
+</body></html>

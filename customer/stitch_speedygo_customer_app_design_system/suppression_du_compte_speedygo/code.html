@@ -1,0 +1,241 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Supprimer mon compte</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .haptic-feedback:active {
+            transform: scale(0.98);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#516400",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "surface-container-highest": "#d9e2fc",
+                      "outline": "#747783",
+                      "on-secondary": "#ffffff",
+                      "surface-container-low": "#f1f3ff",
+                      "error": "#ba1a1a",
+                      "on-error": "#ffffff",
+                      "on-tertiary-container": "#c7e16d",
+                      "on-secondary-container": "#24388b",
+                      "on-error-container": "#93000a",
+                      "tertiary": "#3c4b00",
+                      "inverse-surface": "#273044",
+                      "surface-bright": "#f9f9ff",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "tertiary-fixed": "#d3ee78",
+                      "surface-variant": "#d9e2fc",
+                      "on-secondary-fixed": "#001257",
+                      "on-primary-fixed": "#001946",
+                      "on-tertiary-fixed": "#171e00",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "primary": "#0a4096",
+                      "on-primary-container": "#c7d5ff",
+                      "inverse-primary": "#b1c5ff",
+                      "secondary-container": "#94a6ff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container": "#e9edff",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "secondary": "#4658ac",
+                      "primary-container": "#2f59af",
+                      "background": "#f9f9ff",
+                      "surface": "#f9f9ff",
+                      "secondary-fixed": "#dde1ff",
+                      "on-primary": "#ffffff",
+                      "surface-tint": "#315bb1",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "surface-dim": "#d1daf4",
+                      "on-background": "#121b2e",
+                      "inverse-on-surface": "#edf0ff",
+                      "surface-container-high": "#e1e8ff",
+                      "on-surface": "#121b2e",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#434652",
+                      "outline-variant": "#c3c6d4",
+                      "primary-fixed": "#d9e2ff",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "8px",
+                      "md": "16px",
+                      "base": "8px",
+                      "xl": "32px",
+                      "margin-mobile": "16px",
+                      "gutter-mobile": "12px",
+                      "xs": "4px",
+                      "lg": "24px"
+              },
+              "fontFamily": {
+                      "label-md": ["Inter"],
+                      "title-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "title-md": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                      "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-surface/80 backdrop-blur-md shadow-sm h-16 w-full flex items-center justify-between px-margin-mobile">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-low active:scale-95 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary">Supprimer mon compte</h1>
+</div>
+</header>
+<main class="flex-1 max-w-lg mx-auto w-full px-margin-mobile py-lg">
+<!-- Warning Card -->
+<section class="mb-lg">
+<div class="bg-error-container text-on-error-container p-md rounded-xl shadow-sm border border-error/10 flex gap-4">
+<div class="flex-shrink-0">
+<span class="material-symbols-outlined text-error" data-icon="warning">warning</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md mb-xs">Action irréversible</h2>
+<p class="font-body-md text-body-md opacity-90">
+                        La suppression de votre compte est définitive. Toutes vos données, y compris l'historique de vos commandes et vos points de fidélité SpeedyGo, seront supprimées de façon permanente.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Consequence Checklist -->
+<section class="mb-lg space-y-md">
+<h3 class="font-title-md text-title-md text-on-surface px-xs">Ce que vous allez perdre :</h3>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden">
+<ul class="divide-y divide-outline-variant/20">
+<li class="flex items-center gap-4 p-md">
+<span class="material-symbols-outlined text-error/70" data-icon="no_accounts">no_accounts</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Accès immédiat à l'application SpeedyGo</span>
+</li>
+<li class="flex items-center gap-4 p-md">
+<span class="material-symbols-outlined text-error/70" data-icon="history">history</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Historique complet de vos livraisons en Algérie</span>
+</li>
+<li class="flex items-center gap-4 p-md">
+<span class="material-symbols-outlined text-error/70" data-icon="support_agent">support_agent</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Tickets de support actifs et résolus</span>
+</li>
+<li class="flex items-center gap-4 p-md">
+<span class="material-symbols-outlined text-error/70" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Vos adresses enregistrées et favoris</span>
+</li>
+</ul>
+</div>
+</section>
+<!-- Reason Selector -->
+<section class="mb-lg">
+<label class="font-title-md text-title-md text-on-surface mb-sm block px-xs">Pourquoi nous quittez-vous ?</label>
+<div class="space-y-sm">
+<div class="flex items-center gap-3 bg-surface-container-lowest p-md rounded-xl border border-outline-variant/30 active:bg-surface-container transition-colors cursor-pointer" onclick="this.querySelector('input').checked = true">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" id="reason-1" name="reason" type="radio">
+<label class="font-body-md text-body-md text-on-surface flex-1" for="reason-1">Le service est trop cher</label>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest p-md rounded-xl border border-outline-variant/30 active:bg-surface-container transition-colors cursor-pointer" onclick="this.querySelector('input').checked = true">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" id="reason-2" name="reason" type="radio">
+<label class="font-body-md text-body-md text-on-surface flex-1" for="reason-2">Problèmes de livraison fréquents</label>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest p-md rounded-xl border border-outline-variant/30 active:bg-surface-container transition-colors cursor-pointer" onclick="this.querySelector('input').checked = true">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" id="reason-3" name="reason" type="radio">
+<label class="font-body-md text-body-md text-on-surface flex-1" for="reason-3">Je n'utilise plus l'application</label>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest p-md rounded-xl border border-outline-variant/30 active:bg-surface-container transition-colors cursor-pointer" onclick="this.querySelector('input').checked = true">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" id="reason-4" name="reason" type="radio">
+<label class="font-body-md text-body-md text-on-surface flex-1" for="reason-4">Autre raison</label>
+</div>
+</div>
+</section>
+<!-- Re-authentication -->
+<section class="mb-xl bg-surface-container-low p-md rounded-xl">
+<h3 class="font-title-md text-title-md text-on-surface mb-sm">Confirmez votre identité</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Veuillez entrer votre mot de passe pour confirmer la suppression du compte de <strong>Amel Benali</strong>.</p>
+<div class="relative">
+<input class="w-full h-14 bg-surface-container-lowest border border-outline-variant rounded-xl px-md focus:ring-2 focus:ring-primary focus:border-primary transition-all outline-none" placeholder="Mot de passe" type="password">
+<button class="absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</section>
+<!-- Actions -->
+<div class="space-y-md mb-xl">
+<button class="w-full h-14 bg-error text-on-error font-title-md text-title-md rounded-xl shadow-md haptic-feedback transition-all hover:bg-red-700 active:bg-red-800 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="delete_forever">delete_forever</span>
+                Supprimer mon compte
+            </button>
+<button class="w-full h-14 bg-transparent text-primary font-title-md text-title-md rounded-xl border border-primary haptic-feedback transition-all hover:bg-primary/5">
+                Annuler
+            </button>
+</div>
+</main>
+<!-- Bottom Context Decoration (Subtle Visual Aid) -->
+<div class="mt-auto w-full max-w-lg mx-auto pb-lg px-margin-mobile text-center">
+<p class="font-label-sm text-label-sm text-outline">
+            Une question ? Contactez notre support avant de partir.
+        </p>
+</div>
+<script>
+        // Simple micro-interaction for visual feedback
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(10);
+                }
+            });
+        });
+
+        // Toggle visibility of password
+        const passInput = document.querySelector('input[type="password"]');
+        const toggleBtn = passInput.nextElementSibling;
+        toggleBtn.addEventListener('click', () => {
+            const isPass = passInput.type === 'password';
+            passInput.type = isPass ? 'text' : 'password';
+            toggleBtn.querySelector('span').innerText = isPass ? 'visibility_off' : 'visibility';
+        });
+    </script>
+</body></html>

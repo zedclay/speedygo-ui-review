@@ -1,0 +1,238 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Disponibilité du produit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#c7e16d",
+                      "primary": "#0a4096",
+                      "secondary-container": "#94a6ff",
+                      "on-tertiary-fixed": "#171e00",
+                      "on-secondary-container": "#24388b",
+                      "secondary": "#4658ac",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#d9e2fc",
+                      "on-error": "#ffffff",
+                      "tertiary": "#3c4b00",
+                      "background": "#f9f9ff",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "on-secondary": "#ffffff",
+                      "tertiary-container": "#516400",
+                      "surface-container": "#e9edff",
+                      "surface-container-high": "#e1e8ff",
+                      "on-primary": "#ffffff",
+                      "on-surface": "#121b2e",
+                      "on-secondary-fixed": "#001257",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "surface-bright": "#f9f9ff",
+                      "primary-container": "#2f59af",
+                      "surface-variant": "#d9e2fc",
+                      "primary-fixed": "#d9e2ff",
+                      "outline-variant": "#c3c6d4",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "surface": "#f9f9ff",
+                      "secondary-fixed": "#dde1ff",
+                      "inverse-surface": "#273044",
+                      "on-surface-variant": "#434652",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#315bb1",
+                      "inverse-on-surface": "#edf0ff",
+                      "tertiary-fixed": "#d3ee78",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#d1daf4",
+                      "surface-container-low": "#f1f3ff",
+                      "outline": "#747783",
+                      "on-primary-fixed": "#001946",
+                      "on-background": "#121b2e",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "inverse-primary": "#b1c5ff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-container": "#c7d5ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-sm": "4px",
+                      "stack-md": "12px",
+                      "inset-squish": "12px 16px",
+                      "inset-square": "16px",
+                      "margin-horizontal": "16px",
+                      "stack-lg": "24px",
+                      "gutter": "16px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "title-md": ["Inter"],
+                      "title-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "number-xl": ["Inter"],
+                      "headline-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased flex justify-center w-full min-h-screen">
+<div class="w-full max-w-[390px] min-h-[844px] bg-background relative flex flex-col shadow-xl ring-1 ring-outline-variant/30 overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim text-primary dark:text-primary-fixed-dim w-full top-0 sticky border-b border-outline-variant flex items-center justify-between px-4 h-16 w-full z-50">
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 active:opacity-70">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg font-headline-md text-headline-md font-bold text-primary truncate px-2">Disponibilité du produit</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors duration-200 active:opacity-70">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto pb-32">
+<!-- Sync Banner -->
+<div class="bg-surface-container-low px-margin-horizontal py-2 flex items-center gap-2 border-b border-outline-variant/50">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">cloud_sync</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Synchronisé avec le catalogue</span>
+</div>
+<div class="px-margin-horizontal py-stack-lg flex flex-col gap-stack-lg">
+<!-- Product Summary -->
+<div class="bg-surface-container rounded-lg p-inset-square shadow-sm flex items-start gap-4 ring-1 ring-outline-variant/50">
+<div class="w-16 h-16 rounded-md overflow-hidden bg-surface-variant flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A high-quality top-down photo of Couscous Royal with lamb, vibrant vegetables, and rich broth in a traditional terracotta bowl, well-lit, professional food photography style, clean white background, high contrast, warm appetizing colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj8C0WhS_f-xv4SktZNfZdxMmvkogYrMEBRg0wHjFe6JYp39SCp_D0pWBNNcghph3u5pyz-Z2dGk9iIh3yLyE75Gg7vfMEtdjUlx_S11osaVj83L_ynl5d-jDH9xaEyQ0rTw_qcGhlXQypIArINSB2jhJwzmIZ8aPQCn-GJa4PterTQHJhZzq7QSJP71hg5A-kr79S_VCDdM_pAL0S0yzNSKXTVAdm6OALwjetmVUdVRkTvJLKRfYh">
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-title-md text-title-md text-on-surface truncate">Couscous Royal</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Plat Principal</p>
+<p class="font-label-lg text-label-lg text-primary mt-2">1 500 DZD</p>
+</div>
+</div>
+<!-- Active Order Warning -->
+<div class="bg-surface-container-high rounded-lg p-inset-squish flex items-start gap-3 border-l-4 border-secondary-container">
+<span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">info</span>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Note : Les modifications n'affectent pas les commandes <span class="font-label-lg text-label-lg text-on-surface">#SG-260803-1845</span> déjà acceptées.
+                    </p>
+</div>
+<!-- Availability Options -->
+<div class="flex flex-col gap-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface">État de disponibilité</h3>
+<div class="flex flex-col gap-3">
+<!-- Option 1: Disponible (Selected) -->
+<label class="relative flex cursor-pointer bg-surface rounded-lg border-[2px] border-primary p-4 shadow-sm hover:bg-surface-container-low transition-colors group overflow-hidden">
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+<div class="flex items-start gap-3 w-full relative z-10">
+<div class="flex items-center h-5 mt-0.5">
+<input checked="" class="w-5 h-5 text-primary border-outline focus:ring-primary focus:ring-offset-0 bg-surface" name="availability" type="radio">
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface">Disponible</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Visible et commandable immédiatement.</p>
+</div>
+</div>
+</label>
+<!-- Option 2: Rupture de stock -->
+<label class="relative flex cursor-pointer bg-surface rounded-lg border border-outline-variant p-4 shadow-sm hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-3 w-full">
+<div class="flex items-center h-5 mt-0.5">
+<input class="w-5 h-5 text-primary border-outline focus:ring-primary focus:ring-offset-0 bg-surface" name="availability" type="radio">
+</div>
+<div class="flex-1">
+<span class="font-label-lg text-label-lg text-on-surface">Rupture de stock</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Affiché comme indisponible jusqu'à réactivation manuelle.</p>
+</div>
+</div>
+</label>
+<!-- Option 3: Temporairement indisponible -->
+<label class="relative flex cursor-pointer bg-surface rounded-lg border border-outline-variant p-4 shadow-sm hover:bg-surface-container-low transition-colors">
+<div class="flex items-start gap-3 w-full">
+<div class="flex items-center h-5 mt-0.5">
+<input class="w-5 h-5 text-primary border-outline focus:ring-primary focus:ring-offset-0 bg-surface" name="availability" type="radio">
+</div>
+<div class="flex-1">
+<span class="font-label-lg text-label-lg text-on-surface">Temporairement indisponible</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Caché du menu pour une durée déterminée.</p>
+</div>
+</div>
+<div class="mt-3 pt-3 border-t border-outline-variant/30 flex items-center justify-between w-full"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">calendar_month</span><span class="font-body-md text-body-md text-on-surface-variant">Jeu. 24 Août</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">schedule</span><span class="font-body-md text-body-md text-on-surface-variant">18:00</span></div></div></label>
+<!-- Option 4: Planifié -->
+<div class="relative bg-surface rounded-lg border border-outline-variant shadow-sm hover:bg-surface-container-low transition-colors overflow-hidden">
+<label class="flex cursor-pointer p-4">
+<div class="flex items-start gap-3 w-full">
+<div class="flex items-center h-5 mt-0.5">
+<input class="w-5 h-5 text-primary border-outline focus:ring-primary focus:ring-offset-0 bg-surface peer" name="availability" type="radio">
+</div>
+<div class="flex-1">
+<span class="font-label-lg text-label-lg text-on-surface">Planifié</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Disponible à partir de demain 10:00</p>
+</div>
+</div>
+</label>
+<!-- Schedule Controls (Hidden by default, shown via peer if needed, but styling static for now to show context) -->
+<div class="bg-surface-container-low px-4 py-3 border-t border-outline-variant flex items-center justify-between opacity-50 pointer-events-none">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">calendar_month</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Jeu. 24 Août</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">schedule</span>
+<span class="font-body-md text-body-md text-on-surface-variant">10:00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Actions -->
+<div class="absolute bottom-0 w-full bg-surface-container border-t border-outline-variant shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] p-4 flex flex-col gap-3 pb-safe z-50">
+<button class="w-full h-12 bg-primary text-on-primary rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-[20px]">save</span>
+                Enregistrer la disponibilité
+            </button>
+<button class="w-full h-12 bg-transparent text-primary border border-primary rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 active:bg-primary-container/10 transition-colors hidden">
+<span class="material-symbols-outlined text-[20px]">update</span>
+                Programmer la réactivation
+            </button>
+</div>
+</div>
+
+
+</body></html>

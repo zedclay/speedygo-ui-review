@@ -1,0 +1,314 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Commande en préparation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#001946",
+                    "surface-container-high": "#e1e8ff",
+                    "tertiary-fixed": "#d3ee78",
+                    "surface-variant": "#d9e2fc",
+                    "surface-tint": "#315bb1",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "surface-container-low": "#f1f3ff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-container-highest": "#d9e2fc",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#273044",
+                    "on-secondary-fixed": "#001257",
+                    "tertiary-container": "#516400",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#e9edff",
+                    "on-primary-container": "#c7d5ff",
+                    "primary-container": "#2f59af",
+                    "tertiary": "#3c4b00",
+                    "outline": "#747783",
+                    "secondary-container": "#94a6ff",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#d1daf4",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#121b2e",
+                    "surface-bright": "#f9f9ff",
+                    "on-secondary-container": "#24388b",
+                    "on-tertiary-container": "#c7e16d",
+                    "secondary": "#4658ac"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.5rem", /* rounded-eight roughly maps to 8px/0.5rem */
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "12px",
+                    "margin-horizontal": "16px",
+                    "stack-lg": "24px",
+                    "inset-squish": "12px 16px",
+                    "base": "8px",
+                    "stack-sm": "4px",
+                    "gutter": "16px",
+                    "inset-square": "16px"
+            },
+            "fontFamily": {
+                    "title-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "number-xl": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .checkbox-custom:checked + label .check-icon {
+            display: block;
+        }
+        .timer-glow {
+            box-shadow: 0 0 15px rgba(47, 89, 175, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- Header Section (Inspired by Shared TopAppBar but customized for task-flow) -->
+<header class="sticky top-0 z-30 bg-surface border-b border-outline-variant px-4 py-3">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<button class="text-on-surface-variant flex items-center justify-center p-1 rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex-1 px-3">
+<h1 class="text-title-md text-on-surface truncate">Commande en préparation</h1>
+<p class="text-label-md text-on-surface-variant uppercase tracking-wider">#SG-260803-1842</p>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-label-md font-bold uppercase">
+                EN PRÉPARATION
+            </div>
+</div>
+<div class="flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">cloud_done</span>
+<span class="text-label-md text-primary">Synchronisé</span>
+</div>
+</div>
+</header>
+<main class="max-w-3xl mx-auto pb-48">
+<!-- Timer Section -->
+<section class="p-6 bg-surface-container-lowest border-b border-outline-variant flex flex-col items-center">
+<h2 class="text-label-lg text-on-surface-variant mb-4 uppercase tracking-widest text-center">TEMPS DE PRÉPARATION RESTANT</h2>
+<div class="flex gap-3 mb-4">
+<div class="flex flex-col items-center">
+<div class="w-20 h-24 bg-primary-container text-white rounded-lg flex items-center justify-center shadow-lg timer-glow">
+<span class="text-headline-lg font-bold">18</span>
+</div>
+<span class="text-label-md mt-2 text-on-surface-variant">Minutes</span>
+</div>
+<div class="text-headline-lg font-bold text-primary py-4">:</div>
+<div class="flex flex-col items-center">
+<div class="w-20 h-24 bg-primary-container text-white rounded-lg flex items-center justify-center shadow-lg timer-glow">
+<span class="text-headline-lg font-bold">42</span>
+</div>
+<span class="text-label-md mt-2 text-on-surface-variant">Secondes</span>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-surface-container px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">schedule</span>
+<p class="text-body-md text-on-surface">Prévu pour <span class="font-bold">13:30</span></p>
+</div>
+</section>
+<!-- Order Summary Cards -->
+<section class="p-4 grid grid-cols-2 gap-3">
+<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant flex flex-col">
+<p class="text-label-md text-on-surface-variant mb-1">Client</p>
+<p class="text-title-md text-on-surface truncate">Sara Belkacem</p>
+<p class="text-body-md text-on-surface-variant truncate mb-2">Sidi Djillali</p>
+<div class="mt-auto">
+<div class="inline-flex items-center gap-1 text-primary cursor-pointer border border-primary px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span class="text-label-md">Appeler</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-outline-variant flex flex-col">
+<p class="text-label-md text-on-surface-variant mb-1">Paiement</p>
+<p class="text-title-md text-on-surface">2 250 DZD</p>
+<div class="flex items-center gap-1 mt-1 text-error">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span class="text-label-md">Paiement à la livraison</span>
+</div>
+</div>
+</section>
+<!-- Customer Note Alert -->
+<section class="px-4 pb-4">
+<div class="flex items-start gap-4 rounded-lg border-2 border-error bg-error-container p-4">
+<div class="text-error mt-0.5">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-on-error-container text-title-md font-bold uppercase">NOTE DU CLIENT : 'Sans piment'</p>
+</div>
+</div>
+</section>
+<!-- Checklist Title -->
+<div class="px-4 py-3 bg-surface-container flex flex-col gap-1 border-t border-b border-outline-variant">
+<div class="flex justify-between items-center">
+<h3 class="text-title-md font-bold text-on-surface">Articles à préparer</h3>
+<button class="text-primary text-label-lg">Tout cocher</button>
+</div>
+<span class="text-label-md text-on-surface-variant">4 produits • 5 unités</span>
+</div>
+<!-- Item Checklist -->
+<section class="bg-surface">
+<div class="divide-y divide-outline-variant">
+<!-- Item 1 -->
+<div class="flex items-center p-4 gap-4 hover:bg-surface-container-low transition-colors">
+<div class="relative flex items-center">
+<input class="peer hidden" id="item1" type="checkbox">
+<label class="w-8 h-8 rounded-lg border-2 border-outline peer-checked:border-primary-container peer-checked:bg-primary-container flex items-center justify-center cursor-pointer transition-all" for="item1">
+<span class="material-symbols-outlined text-white text-[20px] hidden peer-checked:block">check</span>
+</label>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h4 class="text-title-md text-on-surface">Couscous Royal (Agneau, Légumes)</h4>
+<span class="text-title-md font-bold text-on-surface">x1</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center p-4 gap-4 hover:bg-surface-container-low transition-colors">
+<div class="relative flex items-center">
+<input class="peer hidden" id="item2" type="checkbox">
+<label class="w-8 h-8 rounded-lg border-2 border-outline peer-checked:border-primary-container peer-checked:bg-primary-container flex items-center justify-center cursor-pointer transition-all" for="item2">
+<span class="material-symbols-outlined text-white text-[20px] hidden peer-checked:block">check</span>
+</label>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h4 class="text-title-md text-on-surface">Chorba Frik (Bouillon traditionnel)</h4>
+<span class="text-title-md font-bold text-on-surface">x1</span>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center p-4 gap-4 hover:bg-surface-container-low transition-colors">
+<div class="relative flex items-center">
+<input class="peer hidden" id="item3" type="checkbox">
+<label class="w-8 h-8 rounded-lg border-2 border-outline peer-checked:border-primary-container peer-checked:bg-primary-container flex items-center justify-center cursor-pointer transition-all" for="item3">
+<span class="material-symbols-outlined text-white text-[20px] hidden peer-checked:block">check</span>
+</label>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h4 class="text-title-md text-on-surface">Pain (Maison)</h4>
+<span class="text-title-md font-bold text-on-surface">x2</span>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center p-4 gap-4 hover:bg-surface-container-low transition-colors">
+<div class="relative flex items-center">
+<input class="peer hidden" id="item4" type="checkbox">
+<label class="w-8 h-8 rounded-lg border-2 border-outline peer-checked:border-primary-container peer-checked:bg-primary-container flex items-center justify-center cursor-pointer transition-all" for="item4">
+<span class="material-symbols-outlined text-white text-[20px] hidden peer-checked:block">check</span>
+</label>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h4 class="text-title-md text-on-surface">Boisson (Sélecto 1L)</h4>
+<span class="text-title-md font-bold text-on-surface">x1</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Actions -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-surface border-t border-outline-variant shadow-[0_-8px_30px_rgb(0,0,0,0.08)] z-40 max-w-3xl mx-auto">
+<div class="grid grid-cols-2 gap-3 mb-3">
+<button class="flex items-center justify-center gap-2 h-12 rounded-lg bg-surface-container-highest text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+<span>Modifier temps</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-12 rounded-lg bg-surface-container-highest text-on-surface-variant font-semibold">
+<span class="material-symbols-outlined text-[20px]">headset_mic</span>
+<span>Support</span>
+</button>
+</div>
+<button class="w-full h-14 bg-surface-variant text-outline opacity-50 cursor-not-allowed rounded-lg font-bold text-lg flex items-center justify-center gap-3 transition-transform" disabled="">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            Marquer comme prête
+        </button>
+</div>
+<!-- Micro-interaction for timer -->
+<script>
+        // Simple countdown logic for the visual effect
+        let minutes = 18;
+        let seconds = 42;
+        
+        setInterval(() => {
+            if (seconds > 0) {
+                seconds--;
+            } else {
+                if (minutes > 0) {
+                    minutes--;
+                    seconds = 59;
+                }
+            }
+            
+            // Updating the UI if needed, but keeping static for this design representation
+            // We can add a small glow pulse to the timer
+        }, 1000);
+
+        // Visual feedback for item checkboxes
+        const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+        checkboxes.forEach(cb => {
+            cb.addEventListener('change', function() {
+                const parent = this.closest('.flex-1');
+                if (this.checked) {
+                    parent.style.opacity = '0.5';
+                    parent.style.textDecoration = 'line-through';
+                } else {
+                    parent.style.opacity = '1';
+                    parent.style.textDecoration = 'none';
+                }
+            });
+        });
+    </script>
+</body></html>

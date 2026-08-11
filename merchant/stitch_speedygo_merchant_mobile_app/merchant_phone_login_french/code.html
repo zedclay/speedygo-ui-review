@@ -1,0 +1,246 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo Merchant - Connexion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#3c4b00",
+                    "secondary": "#4658ac",
+                    "on-primary-container": "#c7d5ff",
+                    "inverse-surface": "#273044",
+                    "on-error-container": "#93000a",
+                    "surface-dim": "#d1daf4",
+                    "tertiary-container": "#516400",
+                    "surface-tint": "#315bb1",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#d9e2fc",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "background": "#f9f9ff",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-secondary-container": "#24388b",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "surface-bright": "#f9f9ff",
+                    "outline": "#747783",
+                    "on-surface": "#121b2e",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#001946",
+                    "surface-container-high": "#e1e8ff",
+                    "secondary-fixed": "#dde1ff",
+                    "primary-fixed": "#d9e2ff",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-secondary-fixed": "#001257",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface": "#f9f9ff",
+                    "on-background": "#121b2e",
+                    "surface-container-low": "#f1f3ff",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "outline-variant": "#c3c6d4",
+                    "surface-container-highest": "#d9e2fc",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-tertiary-fixed": "#171e00",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#434652",
+                    "secondary-container": "#94a6ff",
+                    "primary-container": "#2f59af",
+                    "inverse-primary": "#b1c5ff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "surface-container": "#e9edff",
+                    "primary": "#0a4096"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "24px",
+                    "inset-square": "16px",
+                    "stack-sm": "4px",
+                    "base": "8px",
+                    "inset-squish": "12px 16px",
+                    "stack-md": "12px",
+                    "margin-horizontal": "16px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "number-xl": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ios-safe-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        /* Custom ring for the merchant input */
+        .merchant-input:focus-within {
+            border-color: #0a4096;
+            box-shadow: 0 0 0 2px rgba(10, 64, 150, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface flex flex-col min-h-screen">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface shadow-sm transition-colors duration-200">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary active:scale-95 transition-transform duration-200 p-2 -ml-2" onclick="history.back()">
+                arrow_back
+            </button>
+<h1 class="font-title-lg text-title-lg text-primary">Connexion</h1>
+</div>
+<div class="flex items-center">
+<button class="material-symbols-outlined text-on-surface-variant p-2">
+                notifications
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20 px-margin-horizontal pb-32 max-w-lg mx-auto w-full">
+<!-- Content Identity Cluster -->
+<section class="space-y-stack-md mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Entrez votre numéro</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                Nous allons vous envoyer un code de vérification (OTP) par SMS pour sécuriser votre accès marchand.
+            </p>
+</section>
+<!-- Input Section -->
+<section class="space-y-stack-lg">
+<div class="group">
+<label class="block font-label-lg text-label-lg text-outline mb-2" for="phone-input">
+                    Numéro de téléphone
+                </label>
+<div class="merchant-input flex items-center border border-outline-variant bg-surface-container-lowest rounded-lg h-[52px] px-4 transition-all duration-200 overflow-hidden">
+<!-- Algerian Flag & Prefix -->
+<div class="flex items-center pr-3 border-r border-outline-variant mr-3">
+<div class="w-6 h-4 bg-cover bg-center rounded-sm mr-2 shadow-sm" data-alt="A clean, minimalist vector representation of the Algerian national flag with a crisp white crescent and star over a green and white background. Professional, high-contrast, suitable for a corporate finance app interface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBW3p8a7SRMwqQU_mQbIF5JznNcJJKdJzBxjMLedUt8h_IG526pWjVWVN48GCTlmfXrRuQVTbamuQu1OrN62RwUzjyq4yeB6DsHdRKOknLDWGHTXBHpWTkMHr9S_jiS8aLEvSXB4wCnIBkAAt4nlOLiFxo6aRFS-kDBXSaSSUVu5iFfzPfLt2eeBJiAR_QwtyRySlSoPLtvczCEZ3CWwLiyGjUjVW56JDNYfQzQsGRdk5_AUdYrGOBu')">
+</div>
+<span class="font-title-md text-title-md text-on-surface">+213</span>
+</div>
+<!-- Actual Input -->
+<input autocomplete="tel-national" class="w-full bg-transparent border-none p-0 focus:ring-0 font-title-md text-title-md text-on-surface placeholder:text-outline-variant" id="phone-input" placeholder="555 24 18 72" type="tel">
+</div>
+</div>
+<!-- Support Link -->
+<div class="flex items-center gap-2 mt-4">
+<span class="material-symbols-outlined text-primary text-sm">help</span>
+<a class="font-label-lg text-label-lg text-primary hover:underline decoration-2 underline-offset-4" href="#">
+                    Besoin d'aide pour vous connecter ?
+                </a>
+</div>
+</section>
+<!-- Visual Context / Identity Anchor (Subtle Graphic) -->
+<section class="mt-12 opacity-50 select-none">
+<div class="flex flex-col items-center text-center space-y-2">
+<div class="p-4 bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">
+                        verified_user
+                    </span>
+</div>
+<p class="font-label-md text-label-md text-outline-variant">Sécurisé par SpeedyGo Merchant System</p>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-outline-variant px-margin-horizontal pt-4 pb-8 ios-safe-bottom flex flex-col gap-3">
+<button class="w-full h-[52px] bg-primary text-on-primary rounded-xl font-title-md text-title-md font-bold shadow-lg shadow-primary/20 active:scale-95 transition-all duration-200 flex items-center justify-center gap-2 group" id="continue-btn">
+            Continuer
+            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="text-center font-label-md text-label-md text-on-surface-variant">
+            En continuant, vous acceptez nos <a class="text-primary hover:underline" href="#">Conditions d'utilisation</a>
+</p>
+</div>
+<!-- Micro-interactions Script -->
+<script>
+        const input = document.getElementById('phone-input');
+        const btn = document.getElementById('continue-btn');
+
+        // Simple formatting mask for Algerian mobile numbers (XX XX XX XX)
+        input.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 9) value = value.slice(0, 9);
+            
+            let formattedValue = '';
+            for (let i = 0; i < value.length; i++) {
+                if (i > 0 && i % 2 === 1 && i < 8) {
+                    formattedValue += value[i] + ' ';
+                } else {
+                    formattedValue += value[i];
+                }
+            }
+            e.target.value = formattedValue.trim();
+
+            // Toggle button state based on length (9 digits for DZ mobile)
+            if (value.length === 9) {
+                btn.classList.remove('opacity-50', 'pointer-events-none');
+                btn.classList.add('bg-primary');
+            } else {
+                btn.classList.add('opacity-50', 'pointer-events-none');
+            }
+        });
+
+        // Initialize button state
+        btn.classList.add('opacity-50', 'pointer-events-none');
+
+        // Form submission simulation
+        btn.addEventListener('click', () => {
+            btn.innerHTML = `
+                <svg class="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Traitement...
+            `;
+            setTimeout(() => {
+                // Mock redirect to OTP screen
+                console.log("Redirecting to OTP verification...");
+            }, 1500);
+        });
+    </script>
+</body></html>

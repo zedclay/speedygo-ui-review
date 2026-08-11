@@ -1,0 +1,332 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        
+        .map-gradient-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, transparent 20%, transparent 80%, rgba(0,0,0,0.05) 100%);
+        }
+
+        .pulse-animation {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: .7; transform: scale(1.1); }
+        }
+
+        .bottom-sheet-shadow {
+            box-shadow: 0 -4px 20px rgba(10, 64, 150, 0.08);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .custom-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#0a4096",
+                        "on-secondary-container": "#24388b",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f1f3ff",
+                        "surface": "#f9f9ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-high": "#e1e8ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "tertiary": "#3c4b00",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-dim": "#d1daf4",
+                        "outline": "#747783",
+                        "on-primary-fixed": "#001946",
+                        "on-error-container": "#93000a",
+                        "secondary": "#4658ac",
+                        "primary-fixed": "#d9e2ff",
+                        "outline-variant": "#c3c6d4",
+                        "on-surface-variant": "#434652",
+                        "surface-tint": "#315bb1",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary-container": "#516400",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface": "#121b2e",
+                        "primary-container": "#2f59af",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "inverse-surface": "#273044",
+                        "background": "#f9f9ff",
+                        "secondary-container": "#94a6ff",
+                        "surface-variant": "#d9e2fc",
+                        "surface-container": "#e9edff",
+                        "on-primary-container": "#c7d5ff",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#121b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "gutter-mobile": "12px",
+                        "sm": "8px",
+                        "base": "8px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-hidden selection:bg-primary-fixed">
+<!-- Main Screen Container -->
+<main class="relative h-screen w-full flex flex-col overflow-hidden">
+<!-- Interactive Style Map Section -->
+<div class="relative h-1/2 w-full bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[20%] opacity-90" data-alt="A clean, high-detail interactive map of Sidi Bel Abbès, Algeria, using a minimalist light-mode aesthetic. A distinct blue polyline marks the delivery route from Dar El Bahia to Sidi Djillali. On this path, a vibrant primary blue scooter icon representing the driver is moving towards a destination pin. The environment features soft pastel tones of beige and light gray for buildings, with gentle green accents for parks like Jardin El Messaoudi, all rendered with sharp, premium vector-like clarity." data-location="Sidi Bel Abbès" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTbSnn88Ap9J48AvkAhjo8_Ptx-2dp8HC0TW1dWLah--V1_FAFXDH6DSh2JOOKcwrcaD8Jl3YcNjdZ60rUhdUlrQoybpqtoNTKs-y9MnZCwNSUe7koHnRfJzMfUqRkN7f-ujwYSUt1PSPlwr-9RKltQ8I3Lqr1FVzH9oF7J7CQoyxxC2-jGLqX8HyZeYBAw1Fr7-p63tmsvaCqC44YpvxghcHRdaynvHqjQGFfeer_C4VbIWI_JEq9">
+</div>
+<!-- Map Overlays -->
+<div class="absolute inset-0 map-gradient-overlay pointer-events-none"></div>
+<!-- Tracking Markers Logic (Visual representation) -->
+<div class="absolute top-[40%] left-[45%] z-10">
+<div class="relative flex items-center justify-center">
+<div class="absolute w-12 h-12 bg-primary/20 rounded-full pulse-animation"></div>
+<div class="bg-primary text-white p-2 rounded-full shadow-lg border-2 border-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">moped</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-[20%] right-[30%] z-10">
+<div class="bg-tertiary-fixed text-tertiary p-2 rounded-full shadow-md border-2 border-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<!-- Overlaid Top Bar (Fixed position logic) -->
+<header class="fixed top-0 left-0 w-full z-50 px-margin-mobile pt-sm">
+<div class="bg-surface/90 backdrop-blur-md rounded-2xl h-14 flex items-center justify-between px-4 shadow-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high active:scale-95 transition-all text-on-surface">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">COMMANDE</span>
+<h1 class="font-title-md text-title-md text-primary tracking-tight">#SG-260803-1842</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high active:scale-95 transition-all text-primary">
+<span class="material-symbols-outlined">support_agent</span>
+</button>
+</div>
+</header>
+<!-- Premium Bottom Sheet -->
+<section class="absolute bottom-0 left-0 w-full h-[55%] bg-surface rounded-t-[32px] bottom-sheet-shadow z-40 flex flex-col">
+<!-- Drag Handle -->
+<div class="flex justify-center py-3">
+<div class="w-12 h-1.5 bg-outline-variant rounded-full"></div>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar px-margin-mobile pb-8">
+<!-- Status Header -->
+<div class="flex items-center justify-between mb-lg">
+<div class="flex flex-col">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">En cours de livraison</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Arrivée estimée dans <span class="text-primary font-bold">12 min</span></p>
+</div>
+<div class="w-14 h-14 bg-surface-container-highest rounded-2xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">delivery_dining</span>
+</div>
+</div>
+<!-- Driver Card -->
+<div class="bg-surface-container-low rounded-3xl p-4 mb-lg border border-surface-container-high">
+<div class="flex items-center gap-4 mb-4">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-white shadow-sm" data-alt="Close up professional headshot of a friendly Algerian courier named Riad, wearing a professional navy blue delivery uniform with the SpeedyGo logo. High-end portrait photography style, soft natural studio lighting against a clean neutral background. Professional, trustworthy, and approachable appearance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRseVmZyQavvRi7iPYL63fyTFCaUSCCkVRXjFRDHoJkEGMkxS00ZfPArnUZfD0spy-yi0wcE7x8YKPPC0v1hV3DJb0QNaiK6vNzCm66B-x0igmv-lN-btuVXARrIcHwahtu8ef4-vhzr0qYzmCHU18TFj9AaKw4ncCCNpo7r0pu-jUYli4KFXahA1Y96nPzqqUvr8f142IjdUCysE-aJVzBkwb6yNq7LiiR65VzVduG7k6mPbW01Ib">
+<div class="absolute -bottom-1 -right-1 bg-white px-1.5 py-0.5 rounded-full shadow-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.9</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Riad Mansouri</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Scooter blanc • 16-123-22</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 h-12 bg-surface rounded-xl border border-outline-variant text-primary font-title-md hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined">call</span>
+<span>Appeler</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-12 bg-primary rounded-xl text-white font-title-md hover:bg-primary-container active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Message</span>
+</button>
+</div>
+</div>
+<!-- Order Details & Payment -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 mb-lg flex items-center justify-between border border-outline-variant/30">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-secondary-container/20 rounded-xl flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant">Montant à payer</span>
+<span class="font-title-lg text-title-lg text-on-surface">2 200 DZD</span>
+</div>
+</div>
+<div class="px-3 py-1 bg-surface-container-highest rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px]">account_balance_wallet</span>
+<span class="font-label-md text-label-md">Espèces</span>
+</div>
+</div>
+<!-- Mini Timeline -->
+<div class="mb-lg">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-4">Progression</h4>
+<div class="flex items-center">
+<!-- Step 1: Done -->
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-tertiary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">Prête</span>
+</div>
+<div class="h-[2px] flex-1 mx-1 bg-tertiary"></div>
+<!-- Step 2: Active -->
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white pulse-animation ring-4 ring-primary-container/30">
+<span class="material-symbols-outlined text-[18px]">moped</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-primary font-bold">Livraison</span>
+</div>
+<div class="h-[2px] flex-1 mx-1 bg-outline-variant"></div>
+<!-- Step 3: Pending -->
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">home</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-on-surface-variant">Arrivée</span>
+</div>
+</div>
+</div>
+<!-- Last Update Footer -->
+<div class="flex justify-center items-center gap-2 pt-2 border-t border-surface-container-high">
+<span class="w-2 h-2 bg-tertiary-fixed-dim rounded-full"></span>
+<p class="font-label-md text-label-md text-on-surface-variant">Mis à jour à 20:42</p>
+</div>
+</div>
+</section>
+<!-- Floating Map Utility Action (Only relevant on map screens) -->
+<div class="absolute right-margin-mobile top-20 z-30 flex flex-col gap-3">
+<button class="w-12 h-12 bg-surface/90 backdrop-blur-md rounded-2xl flex items-center justify-center text-on-surface shadow-md border border-white hover:bg-surface transition-colors active:scale-90">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+<button class="w-12 h-12 bg-surface/90 backdrop-blur-md rounded-2xl flex items-center justify-center text-on-surface shadow-md border border-white hover:bg-surface transition-colors active:scale-90">
+<span class="material-symbols-outlined">layers</span>
+</button>
+</div>
+</main>
+<script>
+        // Simple micro-interaction for the pull handle
+        const sheet = document.querySelector('section');
+        const handle = document.querySelector('.w-12.h-1.5');
+        
+        let isDragging = false;
+        let startY = 0;
+        let sheetHeight = 55; // percentage
+
+        handle.addEventListener('touchstart', (e) => {
+            isDragging = true;
+            startY = e.touches[0].clientY;
+        });
+
+        document.addEventListener('touchmove', (e) => {
+            if (!isDragging) return;
+            const currentY = e.touches[0].clientY;
+            const diff = startY - currentY;
+            const movePercent = (diff / window.innerHeight) * 100;
+            const newHeight = Math.min(Math.max(sheetHeight + movePercent, 40), 95);
+            sheet.style.height = `${newHeight}%`;
+        });
+
+        document.addEventListener('touchend', () => {
+            if (isDragging) {
+                isDragging = false;
+                // Snap to predefined states logic could go here
+                sheetHeight = parseFloat(sheet.style.height);
+            }
+        });
+
+        // Toggle animation pause on low power / interaction
+        document.querySelectorAll('.pulse-animation').forEach(el => {
+            el.addEventListener('click', () => {
+                el.style.animationPlayState = el.style.animationPlayState === 'paused' ? 'running' : 'paused';
+            });
+        });
+    </script>
+</body></html>

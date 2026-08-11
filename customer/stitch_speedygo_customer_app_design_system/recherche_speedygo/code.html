@@ -1,0 +1,279 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9ff;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom hide scrollbar */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "on-primary-container": "#c7d5ff",
+                      "outline-variant": "#c3c6d4",
+                      "surface-tint": "#315bb1",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-container": "#c7e16d",
+                      "on-primary-fixed": "#001946",
+                      "on-surface": "#121b2e",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "on-secondary-container": "#24388b",
+                      "secondary": "#4658ac",
+                      "surface-dim": "#d1daf4",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#e1e8ff",
+                      "primary-fixed": "#d9e2ff",
+                      "on-tertiary-fixed": "#171e00",
+                      "error": "#ba1a1a",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "primary": "#0a4096",
+                      "on-error": "#ffffff",
+                      "surface-variant": "#d9e2fc",
+                      "surface": "#f9f9ff",
+                      "surface-container": "#e9edff",
+                      "on-surface-variant": "#434652",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "surface-bright": "#f9f9ff",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "on-secondary-fixed": "#001257",
+                      "error-container": "#ffdad6",
+                      "inverse-on-surface": "#edf0ff",
+                      "inverse-surface": "#273044",
+                      "tertiary-container": "#516400",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#121b2e",
+                      "tertiary": "#3c4b00",
+                      "inverse-primary": "#b1c5ff",
+                      "tertiary-fixed": "#d3ee78",
+                      "surface-container-low": "#f1f3ff",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "primary-container": "#2f59af",
+                      "secondary-fixed": "#dde1ff",
+                      "background": "#f9f9ff",
+                      "secondary-container": "#94a6ff",
+                      "outline": "#747783",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#d9e2fc"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "md": "16px",
+                      "xs": "4px",
+                      "sm": "8px",
+                      "base": "8px",
+                      "xl": "32px",
+                      "margin-mobile": "16px",
+                      "gutter-mobile": "12px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "title-lg": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "title-md": ["Inter"]
+              },
+              "fontSize": {
+                      "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                      "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="flex flex-col min-h-screen text-on-surface">
+<!-- Top App Bar (C-015 Hierarchy 1) -->
+<header class="bg-surface sticky top-0 z-50">
+<div class="flex items-center px-margin-mobile h-16 gap-sm">
+<button class="p-sm -ml-sm text-on-surface hover:bg-surface-container transition-colors rounded-full active:scale-90 duration-150">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex-1 relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">search</span>
+<input autofocus="" class="w-full h-12 pl-10 pr-4 bg-white border border-outline-variant rounded-xl font-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all shadow-sm" placeholder="Rechercher un marchand ou un produit" type="text">
+</div>
+</div>
+<!-- Context Bar (User Info & Order) -->
+<div class="px-margin-mobile pb-sm flex items-center justify-between">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Sidi Djillali, Sidi Bel Abbès</span>
+</div>
+<div class="bg-primary-container/20 px-2 py-0.5 rounded-full border border-primary/10">
+<span class="font-label-sm text-label-sm text-primary">#SG-260803-1842</span>
+</div>
+</div>
+</header>
+<main class="flex-1 flex flex-col pt-sm">
+<!-- Recent Searches (C-015 Hierarchy 2) -->
+<section class="mb-lg">
+<div class="flex items-center justify-between px-margin-mobile mb-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Recherches récentes</h2>
+<button class="font-label-lg text-label-lg text-primary hover:underline transition-all">Tout effacer</button>
+</div>
+<div class="px-margin-mobile flex flex-wrap gap-sm">
+<button class="flex items-center gap-xs bg-white border border-outline-variant/30 py-2 px-md rounded-full shadow-sm hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">history</span>
+<span class="font-body-md text-body-md">Poulet grillé</span>
+</button>
+<button class="flex items-center gap-xs bg-white border border-outline-variant/30 py-2 px-md rounded-full shadow-sm hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">history</span>
+<span class="font-body-md text-body-md">Boulangerie</span>
+</button>
+</div>
+</section>
+<!-- Suggestions For You (C-015 Hierarchy 3) - Bento/Card Layout -->
+<section class="mb-lg">
+<div class="px-margin-mobile mb-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Suggestions pour vous</h2>
+</div>
+<div class="grid grid-cols-2 gap-sm px-margin-mobile">
+<!-- Burger Card -->
+<div class="col-span-1 bg-white rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden active:scale-[0.98] transition-transform">
+<div class="w-full h-24 bg-cover bg-center" data-alt="A macro photography shot of a gourmet Algerian burger with melting local cheese, fresh vegetables, and a golden toasted brioche bun. The lighting is warm and directional, emphasizing textures and a premium food-delivery aesthetic. The background is a clean, slightly blurred kitchen setting with a bright light-mode atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZE3l5RR_C536odOIBr5rOmUkXwQUBDgg8zrt8o33dVNZWz_6mJtHOI4oVPpTlsShT8VOcB-YF_9K0Jm4t4RCIPmkzHBee6mnyc0HR_jxdFnF2I9CUoyKN5ZuCgzPoNbNh1R8X7lAHoff6aVgppejs3FftGk_JFs2cWZPBEWU-hEJzXUBeeCw44Gzds14qo7PWhqe9DxyWS8ml4B-n_R7JHBtpZZGLhJ_iKta673S-SsIeYbHQ703c')"></div>
+<div class="p-sm">
+<span class="font-title-md text-label-lg">Burger</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Populaire à Sidi Bel Abbès</p>
+</div>
+</div>
+<!-- Pizza Card -->
+<div class="col-span-1 bg-white rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden active:scale-[0.98] transition-transform">
+<div class="w-full h-24 bg-cover bg-center" data-alt="A professional food commercial photograph of an artisanal pizza topped with fresh basil, mozzarella, and locally sourced olives. The colors are vibrant with deep reds and rich greens. The setting is bright and modern, representing high-speed delivery quality for the SpeedyGo app in Algeria." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBN8ufzB_eaWc8jVSHhQOqIEgHH1VXjPPqoyna8TT_eFXacIFhVK1tQ_dQtKKooHF456-wzTyRZgDBNeKm2nj4cmBsOJOxC_mdYXtxuBKOTrhQ6JXngr1IfXbkYfIqMLdQysiwAJPzvc_zPzC5Ou82Js5zU-tetptQrc4wLv3QQcRuVVQqFg36yGCbCG7VFvqOomHhJB5Czf0hCmc3fYm8hs5iuzcIQkGbQHrxwsPrtFTUb9FK4unFt')"></div>
+<div class="p-sm">
+<span class="font-title-md text-label-lg">Pizza</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Livré en 20 mins</p>
+</div>
+</div>
+<!-- Pâtisserie (Full Width Suggestion) -->
+<div class="col-span-2 flex bg-white rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden active:scale-[0.98] transition-transform">
+<div class="p-md flex-1">
+<span class="font-title-md text-label-lg">Pâtisserie Algérienne</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Baklava, Makroud et délices locaux frais du jour.</p>
+<div class="mt-sm inline-flex items-center gap-xs text-primary font-label-lg">
+<span class="">Explorer</span>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</div>
+</div>
+<div class="w-32 bg-cover bg-center" data-alt="A close-up shot of exquisite Algerian pastries like baklava and makroud beautifully arranged on a minimalist white ceramic plate. The lighting is soft, natural, and high-key. The color palette is composed of honey golds and creamy whites, evoking a premium and authentic local culinary experience." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBinFjvKlfsx8kxiRLeOdCZgaxArKbUpAb6Eekd0JoPgUBKrP_o_fqwVc7tu2VfKghXaH4BWe-nJ2tg2zSaXqAERwXxacxFxXr7kwWvXrgiSMmfIvAPDCL66wSPL7lxPrh38RITHZJTkTrD5R6BI1o_f0Qx7BTY7Xf4CWFTxcov7QAuwNt6lvsViDdcbE4Ss4ZIOIlugXr9K5R7jviW_Zo5ITlgckM2kOiSCrbPWFZETO-yLn6sC0jk')"></div>
+</div>
+</div>
+</section>
+<!-- Popular Categories (C-015 Hierarchy 4) -->
+<section class="mb-lg">
+<div class="px-margin-mobile mb-sm">
+<h2 class="font-title-md text-title-md text-on-surface">Catégories populaires</h2>
+</div>
+<div class="px-margin-mobile flex items-start justify-between gap-xs"><button class="flex flex-col items-center gap-xs flex-1">
+  <div class="w-14 h-14 rounded-full bg-[#E8EEFF] flex items-center justify-center hover:bg-primary-container/30 transition-colors">
+    <span class="material-symbols-outlined text-[#2F59AF] text-[24px]">local_drink</span>
+  </div>
+  <span class="font-label-md text-label-md text-on-surface">Lait</span>
+</button>
+<button class="flex flex-col items-center gap-xs flex-1">
+  <div class="w-14 h-14 rounded-full bg-[#E8EEFF] flex items-center justify-center hover:bg-primary-container/30 transition-colors">
+    <span class="material-symbols-outlined text-[#2F59AF] text-[24px]">medical_services</span>
+  </div>
+  <span class="font-label-md text-label-md text-on-surface">Pharmacie</span>
+</button>
+<button class="flex flex-col items-center gap-xs flex-1">
+  <div class="w-14 h-14 rounded-full bg-[#E8EEFF] flex items-center justify-center hover:bg-primary-container/30 transition-colors">
+    <span class="material-symbols-outlined text-[#2F59AF] text-[24px]">sanitizer</span>
+  </div>
+  <span class="font-label-md text-label-md text-on-surface">Shampoing</span>
+</button>
+<button class="flex flex-col items-center gap-xs flex-1">
+  <div class="w-14 h-14 rounded-full bg-[#E8EEFF] flex items-center justify-center hover:bg-primary-container/30 transition-colors">
+    <span class="material-symbols-outlined text-[#2F59AF] text-[24px]">shopping_basket</span>
+  </div>
+  <span class="font-label-md text-label-md text-on-surface">Épicerie</span>
+</button>
+<button class="flex flex-col items-center gap-xs flex-1">
+  <div class="w-14 h-14 rounded-full bg-[#E8EEFF] flex items-center justify-center hover:bg-primary-container/30 transition-colors">
+    <span class="material-symbols-outlined text-[#2F59AF] text-[24px]">grid_view</span>
+  </div>
+  <span class="font-label-md text-label-md text-on-surface">Plus</span>
+</button></div>
+</section>
+<!-- Dynamic Offer Placeholder (Micro-interaction anchor) -->
+<div class="px-margin-mobile mb-xl">
+<div class="bg-primary rounded-2xl p-md text-on-primary flex items-center justify-between overflow-hidden relative">
+<div class="relative z-10">
+<p class="font-label-lg text-on-primary/80">Offre du jour</p>
+<h3 class="font-title-lg text-title-lg mb-xs">-30% sur votre 1ère commande</h3>
+<p class="font-label-md text-label-md bg-white/20 inline-block px-2 py-1 rounded-md">CODE: WELCOME30</p>
+</div>
+<span class="material-symbols-outlined text-[64px] opacity-20 absolute -right-4 -bottom-4 rotate-12 select-none" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+</div>
+</main>
+<!-- Interactive script for simple effects -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.querySelector('input');
+            const clearBtn = document.querySelector('button.text-primary');
+            const recentSearchesSection = document.querySelector('section:nth-of-type(1)');
+
+            // Autofocus behavior
+            searchInput.focus();
+
+            // Clear all functionality
+            clearBtn.addEventListener('click', () => {
+                recentSearchesSection.style.transition = 'opacity 0.3s ease';
+                recentSearchesSection.style.opacity = '0';
+                setTimeout(() => {
+                    recentSearchesSection.remove();
+                }, 300);
+            });
+
+            // Keyboard safety placeholder simulation
+            searchInput.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') {
+                    console.log('Search initiated for:', searchInput.value);
+                }
+            });
+        });
+    </script>
+
+
+</body></html>

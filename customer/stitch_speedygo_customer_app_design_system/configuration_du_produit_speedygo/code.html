@@ -1,0 +1,302 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Personnaliser le produit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#b1c5ff",
+                    "inverse-surface": "#273044",
+                    "on-primary-fixed": "#001946",
+                    "outline-variant": "#c3c6d4",
+                    "on-tertiary-fixed": "#171e00",
+                    "secondary": "#4658ac",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "primary-fixed": "#d9e2ff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "outline": "#747783",
+                    "background": "#f9f9ff",
+                    "on-background": "#121b2e",
+                    "surface-tint": "#315bb1",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#24388b",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#516400",
+                    "surface-container-high": "#e1e8ff",
+                    "surface": "#f9f9ff",
+                    "on-surface-variant": "#434652",
+                    "surface-container-low": "#f1f3ff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#edf0ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "surface-container-highest": "#d9e2fc",
+                    "surface-container": "#e9edff",
+                    "primary-container": "#2f59af",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-surface": "#121b2e",
+                    "tertiary-fixed": "#d3ee78",
+                    "secondary-fixed": "#dde1ff",
+                    "tertiary": "#3c4b00",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "primary": "#0a4096",
+                    "on-tertiary-container": "#c7e16d",
+                    "secondary-container": "#94a6ff",
+                    "surface-dim": "#d1daf4",
+                    "on-secondary-fixed": "#001257",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "surface-variant": "#d9e2fc",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-primary-container": "#c7d5ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter-mobile": "12px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "title-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9ff;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .bento-card {
+            background: white;
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 2px 8px rgba(0, 25, 70, 0.04);
+            border-radius: 12px;
+        }
+        .glass-footer {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .custom-radio:checked + label {
+            border-color: #0a4096;
+            background-color: #f1f3ff;
+        }
+        .custom-radio:checked + label .radio-circle {
+            background-color: #0a4096;
+            box-shadow: inset 0 0 0 3px #f1f3ff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface flex flex-col min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="bg-surface sticky top-0 z-50 shadow-sm flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest transition-colors duration-200">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">Personnaliser</h1>
+</div>
+<div class="relative">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest transition-colors duration-200">
+<span class="material-symbols-outlined text-primary">shopping_basket</span>
+</button>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full border-2 border-surface">2</span>
+</div>
+</header>
+<main class="flex-grow px-4 pb-48 max-w-md mx-auto w-full space-y-6 mt-4">
+<!-- Product Summary -->
+<section class="bento-card p-3 flex items-center gap-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A gourmet grilled chicken burger with melting cheese, fresh lettuce, and ripe tomatoes on a toasted brioche bun. The lighting is warm and cinematic, highlighting the juicy texture of the chicken. The composition is a close-up against a soft-focus background of a modern Algerian restaurant, 'Dar El Bahia', with deep blue and white corporate aesthetic colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsQa4Qp_EZbP6xjrJ3KTq-sDWBLvAMJahiFKVEySowxhpZw7589ZjwfvhdB6Ivnsg82wWTdc-AV3DC8NgVmqU10Enz8D6K8keKzIAS1ogZm_VEoIH77nnHWZM_JxHaaN3oF7oy5nL3b3LkHlCQF1AT7HmKoT2DLU8I2pxYFs2afXGj3WMPeqbgfo8_1axeGlnnF2hwqPPxlVQ0yRA0CJBwc2MeZwvauUimn-IuJ_11MDteqo8bzYD0">
+</div>
+<div class="flex-grow">
+<h2 class="font-title-md text-title-md text-on-surface leading-tight">Burger au poulet grillé</h2>
+<p class="text-label-md text-on-surface-variant">Dar El Bahia</p>
+<div class="mt-2 flex items-center justify-between">
+<span class="font-title-md text-primary">850 DZD</span>
+<div class="flex items-center bg-surface-container-low rounded-full px-1">
+<button class="w-8 h-8 flex items-center justify-center text-primary"><span class="material-symbols-outlined text-lg">remove</span></button>
+<span class="w-8 text-center font-bold text-on-surface">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-primary"><span class="material-symbols-outlined text-lg">add</span></button>
+</div>
+</div>
+</div>
+</section>
+<!-- Required Section: Formula -->
+<section class="space-y-3">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Choix de la formule</h3>
+<p class="text-label-sm text-primary font-bold">Sélectionnez 1 option</p>
+</div>
+<span class="bg-surface-container-highest text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">Obligatoire</span>
+</div>
+<div class="space-y-3">
+<!-- Option 1: Sandwich Seul -->
+<div class="relative">
+<input class="hidden custom-radio" id="formula_1" name="formula" type="radio">
+<label class="flex items-center justify-between p-4 bento-card cursor-pointer transition-all border-2 border-transparent" for="formula_1"><div class="flex items-center gap-3"><div class="radio-circle w-5 h-5 rounded-full border-2 border-outline-variant flex items-center justify-center"></div><div class="flex flex-col"><span class="font-body-lg text-body-lg text-on-surface">Sandwich seul</span><span class="text-label-sm text-on-surface-variant">Burger uniquement</span></div></div><span class="text-label-lg text-on-surface-variant">0 DZD</span></label>
+</div>
+<!-- Option 2: Menu Complet (Default) -->
+<div class="relative">
+<input checked="" class="hidden custom-radio" id="formula_2" name="formula" type="radio">
+<label class="flex items-center justify-between p-4 bento-card cursor-pointer transition-all border-2 border-primary" for="formula_2"><div class="flex items-center gap-3"><div class="radio-circle w-5 h-5 rounded-full border-2 border-outline-variant flex items-center justify-center"></div><div class="flex flex-col"><span class="font-body-lg text-body-lg text-on-surface font-semibold">Menu complet</span><span class="text-label-sm text-on-surface-variant">Burger + frites + boisson</span></div></div><span class="text-label-lg text-primary font-bold">+150 DZD</span></label>
+</div>
+</div>
+</section>
+<!-- Optional Section: Extras -->
+<section class="space-y-3">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Suppléments</h3>
+<p class="text-label-sm text-on-surface-variant">Optionnel <span class="text-[10px] opacity-70">(Facultatif)</span></p>
+</div>
+<div class="space-y-3">
+<!-- Extra 1: Cheese -->
+<label class="flex items-center justify-between p-4 bento-card cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="flex items-center">
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant" type="checkbox" checked="checked">
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">Fromage</span>
+</div>
+<span class="text-label-lg text-on-surface-variant">+100 DZD</span>
+</label>
+<!-- Extra 2: Sauce -->
+<label class="flex items-center justify-between p-4 bento-card cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="flex items-center">
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant" type="checkbox">
+</div>
+<span class="font-body-lg text-body-lg text-on-surface">Sauce maison supplémentaire</span>
+</div>
+<span class="text-label-lg text-on-surface-variant">+50 DZD</span>
+</label>
+</div>
+</section>
+<!-- Special Instructions -->
+<section class="space-y-3">
+<h3 class="font-title-md text-title-md text-on-surface">Instructions spéciales</h3>
+<div class="bento-card p-4">
+<textarea class="w-full border-none focus:ring-0 p-0 text-body-md placeholder:text-outline bg-transparent" placeholder="Ex: Pas d'oignons, bien cuit..." rows="3"></textarea>
+</div>
+</section>
+</main>
+<!-- Sticky Footer Container -->
+<div class="fixed bottom-0 left-0 right-0 z-40">
+<!-- Order Tracking Bar -->
+<div class="bg-on-background text-on-primary-container px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">pedal_bike</span>
+<span class="text-label-md font-semibold tracking-tight text-white">#SG-260803-1842</span>
+</div>
+<span class="text-label-md font-bold text-tertiary-fixed">Arrivée dans 12 min</span>
+</div>
+<!-- CTA Section -->
+<div class="glass-footer p-4 border-t border-outline-variant/30 flex flex-col gap-4">
+<button class="w-full bg-primary text-white h-14 rounded-xl flex items-center justify-between px-6 shadow-lg shadow-primary/20 active:scale-95 transition-all duration-150">
+<span class="font-title-md">Ajouter au panier</span>
+<span class="font-display-lg text-[20px]">1 100 DZD</span>
+</button>
+<!-- Safe area spacer for home indicator -->
+<div class="h-2"></div>
+</div>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+        // Simple logic for the quantity stepper
+        let count = 1;
+        const countDisplay = document.querySelector('span.w-8');
+        const buttons = document.querySelectorAll('button.w-8');
+        
+        buttons[0].addEventListener('click', () => {
+            if(count > 1) {
+                count--;
+                countDisplay.innerText = count;
+            }
+        });
+        
+        buttons[1].addEventListener('click', () => {
+            count++;
+            countDisplay.innerText = count;
+        });
+
+        // Toggle radio visual focus
+        const radios = document.querySelectorAll('.custom-radio');
+        radios.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                radios.forEach(r => {
+                    const label = document.querySelector(`label[for="${r.id}"]`);
+                    if(r.checked) {
+                        label.classList.add('border-primary');
+                        label.classList.remove('border-transparent');
+                    } else {
+                        label.classList.remove('border-primary');
+                        label.classList.add('border-transparent');
+                    }
+                });
+            });
+        });
+        
+        // Initial state set
+        window.onload = () => {
+           const initialActive = document.querySelector('.custom-radio:checked');
+           if(initialActive) {
+               const label = document.querySelector(`label[for="${initialActive.id}"]`);
+               label.classList.add('border-primary');
+               label.classList.remove('border-transparent');
+           }
+        }
+    </script>
+
+
+</body></html>

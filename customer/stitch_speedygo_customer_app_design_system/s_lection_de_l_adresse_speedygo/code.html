@@ -1,0 +1,279 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Adresse de livraison</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-radio .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+        .sticky-cta-shadow {
+            box-shadow: 0 -4px 12px rgba(10, 64, 150, 0.08);
+        }
+        /* Custom tap targets */
+        .tap-target {
+            min-height: 48px;
+            min-width: 48px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#121b2e",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#434652",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-background": "#121b2e",
+                        "on-primary-fixed": "#001946",
+                        "on-primary": "#ffffff",
+                        "secondary": "#4658ac",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-variant": "#d9e2fc",
+                        "secondary-container": "#94a6ff",
+                        "on-secondary-container": "#24388b",
+                        "surface": "#f9f9ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "primary": "#0a4096",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary-container": "#516400",
+                        "surface-container": "#e9edff",
+                        "background": "#f9f9ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary-fixed": "#001257",
+                        "surface-container-high": "#e1e8ff",
+                        "primary-container": "#2f59af",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary": "#3c4b00",
+                        "surface-container-low": "#f1f3ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c3c6d4",
+                        "inverse-surface": "#273044",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-dim": "#d1daf4",
+                        "outline": "#747783",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "secondary-fixed": "#dde1ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "xl": "32px",
+                        "gutter-mobile": "12px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+<!-- Top App Bar -->
+<header class="bg-surface shadow-sm sticky top-0 z-50 flex justify-between items-center px-4 h-16 w-full">
+<button aria-label="Retour" class="tap-target flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">Adresse de livraison</h1>
+<button aria-label="Ajouter une adresse" class="tap-target flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</header>
+<main class="pb-32 px-margin-mobile">
+<!-- Order Reference Summary -->
+<div class="mt-4 mb-6">
+<p class="text-on-surface-variant font-label-md uppercase tracking-wider">Commande #SG-260803-1842</p>
+<p class="font-title-md text-on-surface">Dar El Bahia</p>
+</div>
+<!-- Section: Selected Address -->
+<section class="mb-8">
+<h2 class="font-label-lg text-on-surface-variant mb-4 px-1">ADRESSE SÉLECTIONNÉE</h2>
+<div class="bg-surface-container-lowest border-2 border-primary rounded-xl p-4 relative shadow-sm transition-all duration-200">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<div>
+<h3 class="font-title-md text-on-surface">Domicile</h3>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Zone éligible
+                            </span>
+</div>
+</div>
+<div class="text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">radio_button_checked</span>
+</div>
+</div>
+<div class="mt-3 space-y-1">
+<p class="font-body-md text-on-surface">Amel Benali</p>
+<p class="font-body-md text-on-surface-variant">Cité 1500 Logements AADL, Bloc 12</p>
+<p class="font-body-md text-on-surface-variant">Sidi Djillali, Sidi Bel Abbès</p>
+<p class="font-body-md text-primary font-medium mt-2">+213 555 12 34 56</p>
+</div>
+<div class="absolute bottom-4 right-4">
+<button class="tap-target text-outline hover:text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Current Location Option -->
+<button class="w-full flex items-center gap-4 p-4 mb-8 bg-surface-container-low rounded-xl border border-outline-variant hover:bg-surface-container-high transition-colors active:scale-[0.98]">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">my_location</span>
+</div>
+<div class="text-left">
+<p class="font-title-md text-primary">Utiliser ma position actuelle</p>
+<p class="text-on-surface-variant font-label-md">Précision : 15m • Sidi Bel Abbès</p>
+</div>
+</button>
+<!-- Section: Saved Addresses -->
+<section>
+<h2 class="font-label-lg text-on-surface-variant mb-4 px-1">VOS ADRESSES ENREGISTRÉES</h2>
+<div class="space-y-4">
+<!-- Address Card: Bureau -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:border-primary-container transition-all cursor-pointer active:scale-[0.99] group" onclick="selectAddress(this)">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div>
+<h3 class="font-title-md text-on-surface">Bureau</h3>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm mt-1">
+                                    Zone éligible
+                                </span>
+</div>
+</div>
+<div class="text-outline group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined radio-icon">radio_button_unchecked</span>
+</div>
+</div>
+<div class="mt-3 ml-13">
+<p class="font-body-md text-on-surface-variant">Zone Industrielle, Lot 45, Sidi Bel Abbès</p>
+</div>
+</div>
+<!-- Address Card: Parents -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-4 shadow-sm hover:border-primary-container transition-all cursor-pointer active:scale-[0.99] group" onclick="selectAddress(this)">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">family_restroom</span>
+</div>
+<div>
+<h3 class="font-title-md text-on-surface">Parents</h3>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px] mr-1">info</span>
+                                    Hors zone
+                                </span>
+</div>
+</div>
+<div class="text-outline group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined radio-icon">radio_button_unchecked</span>
+</div>
+</div>
+<div class="mt-3">
+<p class="font-body-md text-on-surface-variant">Rue des Martyrs, Commune de Tessala</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom CTA -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface pt-4 pb-8 px-margin-mobile sticky-cta-shadow z-50">
+<button class="w-full bg-primary-container text-on-primary font-title-md py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-primary transition-all active:scale-95 shadow-md tap-target">
+<span>Utiliser cette adresse</span>
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</footer>
+<!-- Bottom Navigation Mockup (Filtered for Task-Focused Page - Should be hidden per guidelines, but the template shared components include it. Following "The Shell Visibility & Relevance Filter" -> Task focused back action implies suppression. I will suppress it to prioritize the CTA) -->
+<script>
+        function selectAddress(element) {
+            // Remove active styles from all cards
+            document.querySelectorAll('section:last-of-type > div > div').forEach(card => {
+                card.classList.remove('border-primary', 'border-2');
+                card.classList.add('border-outline-variant', 'border');
+                const icon = card.querySelector('.radio-icon');
+                if (icon) {
+                    icon.textContent = 'radio_button_unchecked';
+                    icon.style.fontVariationSettings = "'FILL' 0";
+                }
+            });
+
+            // Note: In a real app, this would also toggle the "Domicile" card state.
+            // For this UI demo, we show interaction on the secondary list.
+            element.classList.remove('border-outline-variant', 'border');
+            element.classList.add('border-primary', 'border-2');
+            const icon = element.querySelector('.radio-icon');
+            if (icon) {
+                icon.textContent = 'radio_button_checked';
+                icon.style.fontVariationSettings = "'FILL' 1";
+            }
+        }
+
+        // Ripple / Interaction feedback
+        document.querySelectorAll('.active\\:scale-95').forEach(button => {
+            button.addEventListener('touchstart', () => {
+                button.classList.add('opacity-80');
+            });
+            button.addEventListener('touchend', () => {
+                button.classList.remove('opacity-80');
+            });
+        });
+    </script>
+</body></html>

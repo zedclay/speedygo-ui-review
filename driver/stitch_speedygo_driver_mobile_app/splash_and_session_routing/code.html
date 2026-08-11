@@ -1,0 +1,151 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Driver - Lancement</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e2e2ea",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#434652",
+                        "inverse-on-surface": "#f0f0f8",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary-fixed": "#d9e2ff",
+                        "on-surface": "#1a1b21",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#faf8ff",
+                        "surface": "#faf8ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "tertiary": "#3c4b00",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "primary": "#0a4096",
+                        "on-secondary-fixed": "#001257",
+                        "secondary-container": "#94a6ff",
+                        "inverse-primary": "#b1c5ff",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2f3036",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "on-secondary-container": "#24388b",
+                        "tertiary-container": "#516400",
+                        "secondary-fixed": "#dde1ff",
+                        "background": "#faf8ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-container-high": "#e8e7ef",
+                        "secondary": "#4658ac",
+                        "primary-container": "#2f59af",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "outline": "#747783",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "surface-container-low": "#f3f3fb",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-tint": "#315bb1",
+                        "surface-container": "#eeedf5",
+                        "surface-variant": "#e2e2ea",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed": "#001946",
+                        "surface-dim": "#dad9e1",
+                        "on-background": "#1a1b21"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "touch-target": "48px",
+                        "stack-sm": "8px",
+                        "gutter": "12px",
+                        "edge-margin": "16px",
+                        "stack-md": "16px",
+                        "stack-lg": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .progress-bar-fill {
+            transition: width 2s ease-in-out;
+            width: 0%;
+        }
+        .loaded .progress-bar-fill {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-primary text-on-primary h-screen w-screen overflow-hidden flex flex-col justify-between items-center relative font-body-md select-none">
+<!-- Background Shader -->
+
+<!-- Main Content Container -->
+<div class="z-10 flex-1 flex flex-col items-center justify-center w-full px-edge-margin">
+<!-- Logo -->
+<div class="mb-stack-lg animate-pulse duration-[3000ms]">
+<img alt="SpeedyGo Driver Logo" class="w-64 h-auto drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIybjd1fidksSuWcjzoU5yFUJ0ijgEulDJiiIZFahrLO-OFUBEgWKUT4SheLgHFh9gj-M58zZx37kYbmXb5wTeIzEZWF_oqhE44pfKG68i_LpURVEvlLxGZg1Lx1McTacYtI6YnPMUBJY_Y9zwnyySlJjGuG3RpL1Ewutu34I17C17mygAbSBNYG15lW5DZ-tcvS3L47y9dK_xlOquFpMW5QWsASpRiA7n4S-WviNsdC3_EVubjeBXjYaQ3Yu68CS5Iw">
+</div>
+<!-- App Title Lockup -->
+<h1 class="text-on-primary font-headline-lg text-headline-lg tracking-tight mb-unit">
+            SpeedyGo Driver
+        </h1>
+</div>
+<!-- Bottom Routing Status Area -->
+<div class="z-10 w-full px-edge-margin pb-[64px] flex flex-col items-center gap-stack-sm">
+<!-- Status Text -->
+<p class="text-on-primary/80 font-label-lg text-label-lg animate-pulse">
+            Préparation de votre espace livreur…
+        </p>
+<!-- Progress Bar -->
+<div class="w-full max-w-[240px] h-[4px] bg-primary-container rounded-full overflow-hidden mt-stack-sm">
+<div class="progress-bar-fill h-full bg-tertiary-fixed-dim rounded-full shadow-[0_0_8px_rgba(183,209,95,0.5)]"></div>
+</div>
+</div>
+<script>
+        // Simulate routing loading sequence
+        document.addEventListener('DOMContentLoaded', () => {
+            // Start progress bar animation shortly after load
+            setTimeout(() => {
+                document.body.classList.add('loaded');
+            }, 100);
+            
+            // In a real app, this would handle actual session checks and routing
+            // setTimeout(() => {
+            //     window.location.href = '/home'; 
+            // }, 2500);
+        });
+    </script>
+</body></html>

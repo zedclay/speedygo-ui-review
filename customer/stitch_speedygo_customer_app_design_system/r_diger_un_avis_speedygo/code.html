@@ -1,0 +1,273 @@
+<!DOCTYPE html><html lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>SpeedyGo - Rédiger un avis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#121b2e",
+                    "surface-variant": "#d9e2fc",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#24388b",
+                    "on-primary-fixed": "#001946",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "inverse-surface": "#273044",
+                    "surface-dim": "#d1daf4",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#4658ac",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#516400",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "background": "#f9f9ff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#94a6ff",
+                    "outline": "#747783",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#c7d5ff",
+                    "on-surface": "#121b2e",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c3c6d4",
+                    "tertiary": "#3c4b00",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#c7e16d",
+                    "surface-container-highest": "#d9e2fc",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "surface": "#f9f9ff",
+                    "on-surface-variant": "#434652",
+                    "surface-container-low": "#f1f3ff",
+                    "secondary-fixed": "#dde1ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "inverse-on-surface": "#edf0ff",
+                    "primary-container": "#2f59af",
+                    "surface-bright": "#f9f9ff",
+                    "surface-tint": "#315bb1",
+                    "surface-container-high": "#e1e8ff",
+                    "on-secondary-fixed": "#001257",
+                    "surface-container": "#e9edff",
+                    "inverse-primary": "#b1c5ff",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-error": "#ffffff",
+                    "primary": "#0a4096",
+                    "tertiary-fixed": "#d3ee78"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "gutter-mobile": "12px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            user-select: none;
+        }
+        .custom-shadow-l1 {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        .custom-shadow-l2 {
+            box-shadow: 0 4px 12px rgba(10, 64, 150, 0.08);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .chip-active {
+            background-color: #0a4096;
+            color: #ffffff;
+        }
+        .safe-area-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky bg-surface z-40 flex items-center justify-between px-margin-mobile h-16 shadow-sm transition-shadow duration-300">
+<div class="flex items-center gap-4">
+<button aria-label="Retour" class="active:scale-95 transition-transform text-on-surface-variant flex items-center justify-center h-12 w-12 rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">Rédiger un avis</h1>
+</div>
+<div class="h-10 w-10 rounded-full overflow-hidden bg-surface-container-high flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A portrait photograph of Amel Benali, a young Algerian woman with a professional and friendly expression. The lighting is soft and natural, emphasizing a clean and corporate look. The image has a circular crop, following the SpeedyGo mobile app's premium user interface design, with a soft-focus office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxz0Ats-O0O1zMMO2kV74Dl8HrKKZ4apFCnpQsuzTS_Zhr5e_e-b0nQUSo4o7B1dKOKs7EwWRj6QfrM35h0JT2lRjCQcLPYVa23aiBHTrzRazunPPqyQa6z3ve5OXGdTumUIX19rJDm56g0vCtOnKZf36tu_I5s8ODoIb488E-fQoHyTpDdtkimRHkR24DuwukW_sLX6S3HkuiybjXsOEz-6xNESGZkpj5Pa01kcSwd7thC644mQFB">
+</div>
+</header>
+<main class="flex-grow overflow-y-auto px-margin-mobile pt-md pb-32">
+<!-- Order Context Card -->
+<div class="bg-surface-container-lowest rounded-xl p-md mb-md custom-shadow-l1 border border-outline-variant/30">
+<div class="flex items-center justify-between mb-sm">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">Dar El Bahia</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Commande #SG-260803-1842</p>
+</div>
+<div class="h-12 w-12 rounded-lg bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A high-quality food photograph of a traditional Algerian meal from Dar El Bahia restaurant. The dish is beautifully presented with vibrant colors, steam rising from the hot food, and professional lighting that highlights the textures. The setting is modern yet authentic, conveying a premium culinary experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDub2BHbmecBOzGeIDjM42hPqg7Wm5bxW6b0Pwt8qfiUeHApsJSL8C9im40xTQi1U8rkJkQDqcGRD6dbJmLXK2N_DDr5lqN9YclgzhfgyDhIeYqeoNtfAWAEd6lJNltXeFiOqaJ9uEeZPBxgbx35uEeLAwnuBB1eRu_fr5XCqXdAnzwfmlCr9MjjONjlT9ccwQS_hrPM4qV6CNwSIVHukzqeS_G0gNguDz9xNaFnUuQniiYlXBseooS">
+</div>
+</div>
+<div class="flex items-center gap-1 mt-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-2 font-label-lg text-label-lg text-on-surface">Excellent</span>
+</div>
+</div>
+<!-- Review Input Section -->
+<div class="mb-lg">
+<label class="block font-title-md text-title-md text-on-surface mb-sm" for="review-text">Votre expérience</label>
+<div class="relative group">
+<textarea class="w-full p-md bg-surface-container-lowest border border-outline-variant rounded-xl font-body-lg text-body-lg text-on-surface focus:ring-2 focus:ring-primary focus:border-primary transition-all resize-none outline-none" id="review-text" maxlength="500" oninput="updateCharCount(this)" placeholder="Le repas était bien emballé et la livraison rapide." rows="8"></textarea>
+<div class="absolute bottom-3 right-3 font-label-sm text-label-sm text-on-surface-variant" id="char-counter">
+                    0 / 500
+                </div>
+</div>
+</div>
+<!-- Suggestion Chips -->
+<div class="mb-lg">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mb-sm">Suggestions de critères</h3>
+<div class="flex flex-wrap gap-2">
+<button class="px-md py-sm bg-surface-container rounded-full font-label-md text-label-md text-on-surface transition-all active:scale-95 border border-transparent hover:border-outline-variant" onclick="toggleChip(this)">Qualité du repas</button>
+<button class="px-md py-sm bg-surface-container rounded-full font-label-md text-label-md text-on-surface transition-all active:scale-95 border border-transparent hover:border-outline-variant" onclick="toggleChip(this)">Emballage</button>
+<button class="px-md py-sm bg-surface-container rounded-full font-label-md text-label-md text-on-surface transition-all active:scale-95 border border-transparent hover:border-outline-variant" onclick="toggleChip(this)">Livraison</button>
+<button class="px-md py-sm bg-surface-container rounded-full font-label-md text-label-md text-on-surface transition-all active:scale-95 border border-transparent hover:border-outline-variant" onclick="toggleChip(this)">Température</button>
+<button class="px-md py-sm bg-surface-container rounded-full font-label-md text-label-md text-on-surface transition-all active:scale-95 border border-transparent hover:border-outline-variant" onclick="toggleChip(this)">Service client</button>
+</div>
+</div>
+<!-- Privacy Note -->
+<div class="flex gap-3 p-md bg-secondary-container/10 rounded-xl border border-secondary-container/20">
+<span class="material-symbols-outlined text-secondary text-[20px]">security</span>
+<p class="font-body-md text-body-md text-on-secondary-fixed-variant">
+                Pour votre sécurité, ne partagez pas vos coordonnées personnelles (téléphone, adresse exacte) dans votre avis.
+            </p>
+</div>
+</main>
+<!-- Bottom Action Area -->
+<div class="fixed bottom-0 left-0 w-full bg-surface p-margin-mobile safe-area-bottom shadow-[0_-4px_12px_rgba(0,0,0,0.05)] z-50">
+<button class="w-full bg-primary py-4 rounded-xl font-title-md text-title-md text-white flex items-center justify-center gap-2 active:scale-95 transition-transform disabled:opacity-50 disabled:active:scale-100" id="publish-btn">
+<span>Publier l'avis</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<script>
+        function updateCharCount(textarea) {
+            const count = textarea.value.length;
+            const counterDisplay = document.getElementById('char-counter');
+            counterDisplay.innerText = `${count} / 500`;
+            
+            // Visual feedback when approaching limit
+            if (count > 450) {
+                counterDisplay.classList.add('text-error');
+                counterDisplay.classList.remove('text-on-surface-variant');
+            } else {
+                counterDisplay.classList.remove('text-error');
+                counterDisplay.classList.add('text-on-surface-variant');
+            }
+        }
+
+        function toggleChip(button) {
+            const textarea = document.getElementById('review-text');
+            const chipText = button.innerText;
+            
+            if (button.classList.contains('chip-active')) {
+                button.classList.remove('chip-active');
+                button.classList.add('bg-surface-container');
+                // Basic removal logic (could be improved)
+                textarea.value = textarea.value.replace(new RegExp(`\\b${chipText}\\b`, 'g'), '').trim();
+            } else {
+                button.classList.add('chip-active');
+                button.classList.remove('bg-surface-container');
+                
+                // Add text to textarea
+                if (textarea.value.length > 0 && !textarea.value.endsWith(' ')) {
+                    textarea.value += ' ';
+                }
+                textarea.value += chipText;
+            }
+            updateCharCount(textarea);
+        }
+
+        // Mock interaction for the publish button
+        document.getElementById('publish-btn').addEventListener('click', function() {
+            const btn = this;
+            const originalText = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = `<span class="animate-spin material-symbols-outlined">progress_activity</span><span>Envoi en cours...</span>`;
+            
+            setTimeout(() => {
+                btn.innerHTML = `<span class="material-symbols-outlined">check_circle</span><span>Avis publié !</span>`;
+                btn.classList.replace('bg-primary', 'bg-tertiary-container');
+                btn.classList.replace('text-white', 'text-on-tertiary-container');
+                
+                // Optional: Redirect or close after success
+                setTimeout(() => {
+                    // Back logic would go here
+                    console.log('Returning to home...');
+                }, 1500);
+            }, 1200);
+        });
+
+        // Initialize char count
+        window.onload = () => {
+            updateCharCount(document.getElementById('review-text'));
+        };
+    </script>
+</body></html>

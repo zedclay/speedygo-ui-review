@@ -1,0 +1,306 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .haptic-feedback:active {
+            transform: scale(0.96);
+        }
+        .timeline-line {
+            width: 2px;
+            background: #E2E8F0;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 23px;
+            z-index: 0;
+        }
+        .timeline-line-success {
+            background: #b7d15f;
+            z-index: 1;
+        }
+        .step-pulse {
+            box-shadow: 0 0 0 0 rgba(10, 64, 150, 0.4);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(10, 64, 150, 0.4); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(10, 64, 150, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(10, 64, 150, 0); }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#d9e2ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-surface-variant": "#434652",
+                        "on-primary-container": "#c7d5ff",
+                        "inverse-surface": "#273044",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "tertiary": "#3c4b00",
+                        "surface-tint": "#315bb1",
+                        "surface-container-low": "#f1f3ff",
+                        "primary": "#0a4096",
+                        "surface-container": "#e9edff",
+                        "inverse-primary": "#b1c5ff",
+                        "primary-container": "#2f59af",
+                        "secondary-fixed": "#dde1ff",
+                        "on-secondary-container": "#24388b",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-high": "#e1e8ff",
+                        "secondary-container": "#94a6ff",
+                        "surface-variant": "#d9e2fc",
+                        "on-secondary-fixed": "#001257",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-background": "#121b2e",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-dim": "#d1daf4",
+                        "surface": "#f9f9ff",
+                        "secondary": "#4658ac",
+                        "outline": "#747783",
+                        "on-error": "#ffffff",
+                        "on-surface": "#121b2e",
+                        "on-primary-fixed": "#001946",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-container": "#516400",
+                        "background": "#f9f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "gutter-mobile": "12px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "margin-mobile": "16px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface-dim shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-full transition-colors">arrow_back</button>
+<div class="flex flex-col">
+<h1 class="font-title-lg text-title-lg text-primary">Détails de l'état</h1>
+<span class="text-label-sm font-label-sm text-outline">#SG-260803-1842</span>
+</div>
+</div>
+<button class="material-symbols-outlined text-primary hover:bg-surface-container-low p-2 rounded-full transition-colors">notifications</button>
+</div>
+</header>
+<main class="px-margin-mobile pt-lg">
+<!-- Merchant Summary Card -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-sm border border-outline-variant/30 mb-lg flex items-center gap-md">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center overflow-hidden" data-alt="A professional high-end photograph of a modern restaurant kitchen in Algeria, named Dar El Bahia. The scene is illuminated by soft, warm ambient lighting that highlights stainless steel surfaces and fresh ingredients. The atmosphere is bustling yet organized, reflecting a premium delivery service brand identity with clean whites and deep blue accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDC2XDw30VXf4rvVUEeyfAK0HMbnClmYgbW6p2IO8wfC88zNvN68GZZFP_OGtVTiyW3OMa-LVWF3BedSY6a7Y7uMLbF6lm1l2zSfSa7UR_FRtYoRymdhHxm8LdwwehAUCNTohWg6sSkZB3nGfOX4kmopq5UHQi_RIkm9FOBs29OSPKEC3Wyxbj700RJWFyqnYXzAQtr1RkO94ntpr2Q4SEjQf2YyF8p9T6DUtnJab3Q2uLZuAgwaDUE')"></div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">Dar El Bahia</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Burger au poulet grillé et accompagnements</p>
+<div class="flex items-center gap-xs mt-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md font-label-md">4.8</span>
+</div>
+</div>
+</div>
+<!-- Timeline Section -->
+<div class="relative pl-2 mb-xl">
+<h3 class="font-title-lg text-title-lg mb-lg px-2">Suivi de commande</h3>
+<div class="relative space-y-0">
+<!-- Timeline Connecting Line -->
+<div class="timeline-line"></div>
+<div class="timeline-line timeline-line-success" style="height: 120px;"></div>
+<!-- Stage 1: Order Placed -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-tertiary-fixed-dim text-on-tertiary shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-on-surface">Commande passée</h4>
+<p class="text-label-md font-label-md text-on-surface-variant">20:14</p>
+</div>
+</div>
+<!-- Stage 2: Merchant Confirmed -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-tertiary-fixed-dim text-on-tertiary shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">store</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-on-surface">Confirmée par le marchand</h4>
+<p class="text-label-md font-label-md text-on-surface-variant">20:17</p>
+</div>
+</div>
+<!-- Stage 3: Preparing (Current) -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-primary text-on-primary step-pulse shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div class="flex flex-col pt-1">
+<h4 class="font-title-md text-title-md text-primary font-bold">En préparation</h4>
+<p class="text-body-md text-body-md text-on-surface-variant max-w-[240px]">Le restaurant prépare votre Burger au poulet grillé.</p>
+<p class="text-label-md font-label-md text-primary mt-1">20:20</p>
+</div>
+</div>
+<!-- Stage 4: Ready for pickup (Upcoming) -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border-2 border-outline-variant text-outline">
+<span class="material-symbols-outlined">shopping_bag</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-outline">Prête pour récupération</h4>
+<p class="text-label-md font-label-md text-outline-variant">En attente</p>
+</div>
+</div>
+<!-- Stage 5: Driver assigned (Upcoming) -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border-2 border-outline-variant text-outline">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-outline">Livreur assigné</h4>
+<p class="text-label-md font-label-md text-outline-variant">En attente</p>
+</div>
+</div>
+<!-- Stage 6: Picked up (Upcoming) -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border-2 border-outline-variant text-outline">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-outline">Récupérée par le livreur</h4>
+<p class="text-label-md font-label-md text-outline-variant">En attente</p>
+</div>
+</div>
+<!-- Stage 7: In delivery (Upcoming) -->
+<div class="relative flex gap-lg pb-10">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border-2 border-outline-variant text-outline">
+<span class="material-symbols-outlined">directions_bike</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-outline">En cours de livraison</h4>
+<p class="text-label-md font-label-md text-outline-variant">En attente</p>
+</div>
+</div>
+<!-- Stage 8: Delivered (Upcoming) -->
+<div class="relative flex gap-lg">
+<div class="z-10 flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border-2 border-outline-variant text-outline">
+<span class="material-symbols-outlined">home</span>
+</div>
+<div class="flex flex-col justify-center pt-1">
+<h4 class="font-title-md text-title-md text-outline">Livrée</h4>
+<p class="text-label-md font-label-md text-outline-variant">Prévue vers 20:50</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="flex gap-md mb-xl">
+<button class="flex-1 bg-surface-container-high text-primary font-title-md py-3 rounded-xl active:scale-95 transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">support_agent</span>
+                Aide
+            </button>
+<button class="flex-1 bg-primary text-on-primary font-title-md py-3 rounded-xl active:scale-95 transition-transform flex items-center justify-center gap-2 shadow-md">
+<span class="material-symbols-outlined">call</span>
+                Appeler
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container-lowest dark:bg-inverse-surface shadow-lg">
+<div class="flex justify-around items-center w-full py-2 px-4 pb-safe h-16">
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant hover:bg-primary-fixed/10 p-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim font-semibold hover:bg-primary-fixed/10 p-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label-md text-label-md">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant hover:bg-primary-fixed/10 p-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-label-md text-label-md">Wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant hover:bg-primary-fixed/10 p-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-md text-label-md">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-on-surface-variant hover:bg-primary-fixed/10 p-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+</div>
+</nav>
+<script>
+        // Micro-interaction for tactile feedback
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(5);
+                }
+            });
+        });
+    </script>
+</body></html>

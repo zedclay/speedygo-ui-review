@@ -1,0 +1,272 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Mon Véhicule</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-error": "#ffffff",
+                "on-secondary-fixed": "#001257",
+                "on-primary-container": "#c7d5ff",
+                "inverse-on-surface": "#f0f0f8",
+                "outline": "#747783",
+                "inverse-surface": "#2f3036",
+                "primary-fixed": "#d9e2ff",
+                "on-tertiary-container": "#c7e16d",
+                "on-surface-variant": "#434652",
+                "on-primary": "#ffffff",
+                "on-surface": "#1a1b21",
+                "surface": "#faf8ff",
+                "on-primary-fixed": "#001946",
+                "secondary-fixed-dim": "#b9c3ff",
+                "secondary": "#4658ac",
+                "on-background": "#1a1b21",
+                "on-error-container": "#93000a",
+                "surface-bright": "#faf8ff",
+                "outline-variant": "#c3c6d4",
+                "error-container": "#ffdad6",
+                "primary": "#0a4096",
+                "secondary-fixed": "#dde1ff",
+                "surface-dim": "#dad9e1",
+                "surface-container-low": "#f3f3fb",
+                "on-tertiary-fixed": "#171e00",
+                "primary-container": "#2f59af",
+                "on-tertiary-fixed-variant": "#3d4c00",
+                "surface-tint": "#315bb1",
+                "tertiary-fixed": "#d3ee78",
+                "surface-container-lowest": "#ffffff",
+                "secondary-container": "#94a6ff",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed-variant": "#0e4298",
+                "surface-container-high": "#e8e7ef",
+                "surface-container": "#eeedf5",
+                "on-tertiary": "#ffffff",
+                "tertiary": "#3c4b00",
+                "surface-container-highest": "#e2e2ea",
+                "surface-variant": "#e2e2ea",
+                "on-secondary-container": "#24388b",
+                "error": "#ba1a1a",
+                "primary-fixed-dim": "#b1c5ff",
+                "inverse-primary": "#b1c5ff",
+                "tertiary-container": "#516400",
+                "background": "#faf8ff",
+                "tertiary-fixed-dim": "#b7d15f",
+                "on-secondary-fixed-variant": "#2d3f93"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "stack-sm": "8px",
+                "stack-lg": "24px",
+                "touch-target": "48px",
+                "stack-md": "16px",
+                "unit": "4px",
+                "gutter": "12px",
+                "edge-margin": "16px"
+        },
+        "fontFamily": {
+                "headline-lg": [
+                        "Hanken Grotesk"
+                ],
+                "label-md": [
+                        "Hanken Grotesk"
+                ],
+                "body-lg": [
+                        "Hanken Grotesk"
+                ],
+                "body-md": [
+                        "Hanken Grotesk"
+                ],
+                "label-lg": [
+                        "Hanken Grotesk"
+                ],
+                "headline-sm": [
+                        "Hanken Grotesk"
+                ],
+                "price-display": [
+                        "Hanken Grotesk"
+                ],
+                "headline-md": [
+                        "Hanken Grotesk"
+                ]
+        },
+        "fontSize": {
+                "headline-lg": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "26px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-lg": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-sm": [
+                        "18px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "price-display": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "800"
+                        }
+                ],
+                "headline-md": [
+                        "22px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Hanken Grotesk', sans-serif;
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-screen flex flex-col antialiased">
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Top AppBar (Custom implementation based on requirements) -->
+<header class="bg-primary dark:bg-primary-container shadow-md dark:shadow-none docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-edge-margin h-touch-target">
+<button aria-label="Retour" class="text-on-primary flex items-center justify-center w-touch-target h-touch-target -ml-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="text-headline-md font-headline-md font-bold text-on-primary dark:text-on-primary-container truncate">
+                Mon Véhicule
+            </h1>
+<div class="w-touch-target"></div> <!-- Spacer for centering -->
+</div>
+</header>
+<div class="px-edge-margin py-stack-md flex flex-col gap-stack-lg max-w-2xl mx-auto">
+<!-- Vehicle Image Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-4 border border-outline-variant/30 flex flex-col items-center">
+<div class="w-full aspect-video rounded-lg overflow-hidden bg-surface-container-high mb-stack-md relative">
+<img class="w-full h-full object-cover" data-alt="A clean, modern photograph of a silver Renault Symbol parked outdoors on a bright, sunny day. The car is the clear focal point, shot from a slight 3/4 front angle to show its shape. The lighting is harsh and high-contrast, typical of midday Algerian sun. The background is slightly blurred but suggests a well-paved urban road, communicating readiness for delivery work. High resolution, sharp focus, Corporate Modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa8AaTzV5gDdUgfxYyFLCJEOz45tx5Rxsfin1hl5yYS7nw3WZ_qyjZPempF4Qq-KAYB_M2SR8kE8UR4vw18-0h1Nb-1849mM5Otm_ec5pZk35z9XCpQPsKejwSyUgxrusrCzAwvmpCyIo4blly85Lea6lJI6uG6LkF27EIXF4JptRHTIx0WmRIA6d7zx92cui32gIcIvzG4Zy2MdGwPZMhvK24_Pi0a6rqc3_o4jWPuoyu_uwXLtD_">
+</div>
+<div class="text-center w-full">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-unit">Renault Symbol</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant bg-surface-container py-2 px-4 rounded-lg inline-block font-mono tracking-widest border border-outline-variant/50">123456-116-22</p>
+</div>
+</div>
+<!-- Status & Details Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Status Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-stack-md border border-outline-variant/30 flex items-center justify-between">
+<div>
+<p class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-unit">Statut d'approbation</p>
+<p class="text-body-md font-body-md text-on-surface">Validé pour le service</p>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-label-lg font-label-lg font-bold">Approuvé</span>
+</div>
+</div>
+<!-- Driver Info Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-stack-md border border-outline-variant/30 flex items-center gap-stack-md">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-unit">Conducteur Enregistré</p>
+<p class="text-headline-sm font-headline-sm text-on-surface">Yacine Mansouri</p>
+</div>
+</div>
+</div>
+<!-- Call to Action Section -->
+<div class="bg-surface-container-low rounded-xl p-stack-md flex flex-col gap-stack-sm mt-stack-sm border border-outline-variant/20">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Changement de véhicule</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-stack-sm">
+                Toute modification des informations de votre véhicule nécessite un examen administratif pour garantir la conformité.
+            </p>
+<button class="w-full bg-primary text-on-primary text-label-lg font-label-lg rounded-full h-touch-target flex items-center justify-center gap-2 shadow-[0_4px_12px_rgba(10,64,150,0.2)] hover:bg-primary-container hover:text-on-primary-container transition-colors active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">edit_document</span>
+                Demander une modification
+            </button>
+<button class="w-full text-secondary text-label-lg font-label-lg h-touch-target flex items-center justify-center gap-2 mt-2 hover:bg-surface-container-highest rounded-full transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">help</span>
+                Aide &amp; Support
+            </button>
+</div>
+</div>
+</main>
+<!-- Navigation Shell: BottomNavBar (Active state on Profile based on JSON and user intent) -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center bg-surface dark:bg-surface-container-highest py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t border-outline-variant dark:border-outline z-50 md:hidden">
+<!-- Inactive Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl w-16" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping" style="font-variation-settings: 'FILL' 0;">local_shipping</span>
+<span class="text-[10px] font-label-md mt-1">Commandes</span>
+</a>
+<!-- Inactive Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl w-16" href="#">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 0;">history</span>
+<span class="text-[10px] font-label-md mt-1">Historique</span>
+</a>
+<!-- Inactive Item -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl w-16" href="#">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 0;">payments</span>
+<span class="text-[10px] font-label-md mt-1">Gains</span>
+</a>
+<!-- Active Item (Profile, as requested) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-xl px-4 py-1 scale-90 transition-all duration-150 w-16" href="#">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] font-label-md mt-1 font-bold">Profil</span>
+</a>
+</nav>
+
+
+</body></html>

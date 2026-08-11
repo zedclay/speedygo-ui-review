@@ -1,0 +1,180 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Historique - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#315bb1",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1b21",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f0f0f8",
+                        "on-secondary-fixed": "#001257",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e2e2ea",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#94a6ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeedf5",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary-container": "#24388b",
+                        "background": "#faf8ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "primary": "#0a4096",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container-highest": "#e2e2ea",
+                        "secondary-fixed": "#dde1ff",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary": "#3c4b00",
+                        "secondary": "#4658ac",
+                        "on-surface-variant": "#434652",
+                        "on-primary-fixed": "#001946",
+                        "primary-fixed": "#d9e2ff",
+                        "primary-container": "#2f59af",
+                        "outline-variant": "#c3c6d4",
+                        "surface-container-low": "#f3f3fb",
+                        "outline": "#747783",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container-high": "#e8e7ef",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#faf8ff",
+                        "on-background": "#1a1b21",
+                        "tertiary-container": "#516400",
+                        "surface-dim": "#dad9e1",
+                        "inverse-surface": "#2f3036",
+                        "surface-bright": "#faf8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "touch-target": "48px",
+                        "edge-margin": "16px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "unit": "4px",
+                        "gutter": "12px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2px 8px;
+            border-radius: 9999px;
+            font-size: 12px;
+            line-height: 16px;
+            letter-spacing: 0.02em;
+            font-weight: 500;
+        }
+        .status-completed {
+            background-color: #d3ee78; /* tertiary-fixed */
+            color: #171e00; /* on-tertiary-fixed */
+        }
+        .status-failed {
+            background-color: #ffdad6; /* error-container */
+            color: #93000a; /* on-error-container */
+        }
+        .status-cancelled {
+            background-color: #e2e2ea; /* surface-variant */
+            color: #434652; /* on-surface-variant */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased pb-24 max-w-[390px] mx-auto min-h-screen relative shadow-2xl">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container shadow-md dark:shadow-none docked full-width top-0 sticky z-40">
+<div class="flex items-center gap-4">
+<img class="w-8 h-8 rounded-full object-cover border border-on-primary/20" data-alt="A professional headshot of a delivery driver wearing a clean uniform, smiling slightly, outdoors during daytime. Bright and clear lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP4DWHwGjofEhBcSxbcQcCSXzoP5aXMsUfaIyWRVFV4XTIj-xl9y2OHsvH2RFKkiYDrTcpOu04emWxuy5kWOIYBJ6SeBUraTipqDYnsoGtYDpV3yvSkmdf0pgfklp-m0sGbJNF8QDb1A0aiVELVHfOSM6XrdUymVylauzBzoNqR4mtZJwjSXOMWkdIu6M_R5V7ooqtm4rX00QAwzRQFt-BPszCzp5qq3FzUmvaNxXHs1YKhKPc8VsO">
+</div>
+<h1 class="text-headline-sm font-headline-sm font-bold">Historique</h1>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-primary-container/20 rounded-full transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex flex-col gap-stack-lg pt-stack-md">
+<!-- Filters -->
+<section class="flex flex-col gap-stack-sm px-edge-margin">
+<!-- Period Filters -->
+<div class="flex gap-gutter overflow-x-auto no-scrollbar pb-2"><button class="bg-primary text-on-primary px-4 py-2 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0">Aujourd'hui</button><button class="bg-surface-container-highest text-on-surface-variant px-4 py-2 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0 border border-outline-variant">Cette semaine</button><button class="bg-surface-container-highest text-on-surface-variant px-4 py-2 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0 border border-outline-variant">Ce mois</button></div>
+<!-- Status Filters -->
+<div class="flex gap-gutter overflow-x-auto no-scrollbar"><button class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0 flex items-center gap-1 border border-transparent"><span class="material-symbols-outlined text-[16px]">done_all</span>Tout</button><button class="bg-surface-container text-on-surface-variant px-4 py-1.5 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0 flex items-center gap-1 border border-outline-variant">Terminées</button><button class="bg-surface-container text-on-surface-variant px-4 py-1.5 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0 flex items-center gap-1 border border-outline-variant">Annulées</button><button class="bg-surface-container text-on-surface-variant px-4 py-1.5 rounded-full text-label-md font-label-md whitespace-nowrap shrink-0 flex items-center gap-1 border border-outline-variant">Échecs</button></div>
+</section>
+<!-- List Content Grouped by Date -->
+<section class="px-edge-margin flex flex-col gap-stack-lg">
+<!-- Date Group: Aujourd'hui -->
+<div class="flex flex-col gap-stack-md">
+<h2 class="text-label-lg font-label-lg text-on-surface-variant sticky top-14 bg-surface/90 backdrop-blur py-2 z-30 -mx-edge-margin px-edge-margin">Aujourd'hui</h2>
+<!-- Row 1 (Terminé) -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container flex flex-col gap-3"><div class="flex justify-between items-start"><div class="flex flex-col"><span class="text-label-md font-label-md text-outline">Réf: #SG-260803</span><h3 class="text-headline-sm font-headline-sm text-on-surface mt-1">Dar El Benna</h3><p class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1 mt-0.5"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span>Cité El Salem</p></div><div class="flex flex-col items-end gap-1"><span class="text-headline-sm font-headline-sm text-primary font-bold">2 450 DZD</span><span class="status-badge status-completed">Terminée</span></div></div><div class="h-[1px] bg-surface-variant w-full"></div><div class="flex justify-between items-center text-label-md font-label-md text-on-surface-variant"><span class="">14:44 • Espèces encaissées</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">local_mall</span> 3 articles</span></div></article>
+<!-- Row 2 (Échec) -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container flex flex-col gap-3"><div class="flex justify-between items-start"><div class="flex flex-col"><span class="text-label-md font-label-md text-outline">Réf: #SG-260790</span><h3 class="text-headline-sm font-headline-sm text-on-surface mt-1">Pizzeria Napoli</h3><p class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1 mt-0.5"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span>Sidi Bel Abbès</p></div><div class="flex flex-col items-end gap-1"><span class="text-headline-sm font-headline-sm text-on-surface-variant font-bold">Non encaissé</span><span class="status-badge status-failed">Échec</span></div></div><div class="h-[1px] bg-surface-variant w-full"></div><div class="flex justify-between items-center text-label-md font-label-md text-error"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">info</span> Client injoignable</span><span class="">12:10 - 12:45</span></div></article>
+<!-- Row 3 (Annulé) -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container flex flex-col gap-3"><div class="flex justify-between items-start"><div class="flex flex-col"><span class="text-label-md font-label-md text-outline">Réf: #SG-260785</span><h3 class="text-headline-sm font-headline-sm text-on-surface mt-1">Boulangerie Moderne</h3><p class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1 mt-0.5"><span class="material-symbols-outlined text-[16px] text-primary">location_on</span>Centre Ville</p></div><div class="flex flex-col items-end gap-1"><span class="text-headline-sm font-headline-sm text-on-surface-variant font-bold">Non encaissé</span><span class="status-badge status-cancelled">Annulée</span></div></div><div class="h-[1px] bg-surface-variant w-full"></div><div class="flex justify-between items-center text-label-md font-label-md text-on-surface-variant"><span class="">Annulé par le marchand</span><span class="">09:05</span></div></article>
+</div>
+<!-- Summary Card -->
+<div class="bg-primary-container text-on-primary-container rounded-xl p-4 mt-4 flex justify-between items-center"><div class="flex flex-col"><span class="text-label-md font-label-md opacity-80">Espèces encaissées aujourd'hui</span><span class="text-headline-md font-headline-md font-bold">2 450 DZD</span></div><div class="flex gap-4"><div class="flex flex-col items-end"><span class="text-label-md font-label-md opacity-80">Livraisons terminées</span><span class="text-headline-sm font-headline-sm font-bold">1</span></div></div></div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center bg-surface dark:bg-surface-container-highest py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t border-outline-variant dark:border-outline z-50 docked max-w-[390px] mx-auto"><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-all" href="#"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">local_shipping</span><span class="text-label-md-mobile font-label-md-mobile mt-1 text-[10px]">Commandes</span></a><a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-xl px-4 py-1 scale-90 transition-all duration-150" href="#"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history</span><span class="text-label-md-mobile font-label-md-mobile mt-1 text-[10px] font-bold">Historique</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-all" href="#"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">payments</span><span class="text-label-md-mobile font-label-md-mobile mt-1 text-[10px]">Gains</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-all" href="#"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span><span class="text-label-md-mobile font-label-md-mobile mt-1 text-[10px]">Profil</span></a></nav>
+
+
+</body></html>

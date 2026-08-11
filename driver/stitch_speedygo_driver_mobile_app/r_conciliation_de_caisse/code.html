@@ -1,0 +1,211 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Cash Reconciliation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dad9e1",
+                        "error-container": "#ffdad6",
+                        "background": "#faf8ff",
+                        "on-primary-fixed": "#001946",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container-highest": "#e2e2ea",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e8e7ef",
+                        "primary-container": "#2f59af",
+                        "secondary-container": "#94a6ff",
+                        "primary-fixed": "#d9e2ff",
+                        "outline": "#747783",
+                        "primary": "#0a4096",
+                        "on-surface-variant": "#434652",
+                        "surface-container": "#eeedf5",
+                        "secondary": "#4658ac",
+                        "on-background": "#1a1b21",
+                        "outline-variant": "#c3c6d4",
+                        "tertiary-container": "#516400",
+                        "tertiary": "#3c4b00",
+                        "surface-variant": "#e2e2ea",
+                        "secondary-fixed": "#dde1ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#24388b",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-primary-container": "#c7d5ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-bright": "#faf8ff",
+                        "surface": "#faf8ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#001257",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-surface": "#1a1b21",
+                        "surface-container-low": "#f3f3fb",
+                        "inverse-surface": "#2f3036",
+                        "inverse-primary": "#b1c5ff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f0f0f8",
+                        "on-tertiary-fixed": "#171e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "edge-margin": "16px",
+                        "stack-sm": "8px",
+                        "touch-target": "48px",
+                        "unit": "4px",
+                        "stack-lg": "24px",
+                        "gutter": "12px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        body {
+            background-color: #faf8ff;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Mobile Specific Overrides */
+        @media (max-width: 768px) {
+            .text-headline-lg-mobile { font-size: 24px; line-height: 32px; letter-spacing: -0.02em; font-weight: 700; }
+            .font-headline-lg-mobile { font-family: 'Hanken Grotesk', sans-serif; font-weight: 700; }
+            .text-headline-sm-mobile { font-size: 16px; line-height: 22px; font-weight: 600; }
+            .font-headline-sm-mobile { font-family: 'Hanken Grotesk', sans-serif; font-weight: 600; }
+            .text-label-lg-mobile { font-size: 14px; line-height: 20px; letter-spacing: 0.01em; font-weight: 600; }
+            .font-label-lg-mobile { font-family: 'Hanken Grotesk', sans-serif; font-weight: 600; }
+            .text-label-md-mobile { font-size: 12px; line-height: 16px; letter-spacing: 0.02em; font-weight: 500; }
+            .font-label-md-mobile { font-family: 'Hanken Grotesk', sans-serif; font-weight: 500; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface flex flex-col min-h-screen pb-[80px]">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-primary dark:bg-primary-container shadow-md dark:shadow-none docked full-width top-0 z-40 sticky"><div class="flex items-center gap-2"><button aria-label="Retour" class="w-touch-target h-touch-target flex items-center justify-center text-on-primary hover:bg-primary-container/20 rounded-full transition-colors"><span class="material-symbols-outlined">arrow_back</span></button><h1 class="text-headline-sm font-headline-sm font-bold text-on-primary tracking-tight">Rapprochement</h1></div><div class="flex items-center"><button aria-label="Notifications" class="w-touch-target h-touch-target flex items-center justify-center hover:bg-primary-container/20 rounded-full transition-colors relative"><span class="material-symbols-outlined text-on-primary" style="font-variation-settings: 'FILL' 0;">notifications</span><span class="absolute top-3 right-3 w-2.5 h-2.5 bg-error rounded-full border border-primary"></span></button></div></header>
+<main class="flex-1 px-edge-margin pt-stack-md flex flex-col gap-stack-md w-full max-w-[390px] mx-auto overflow-y-auto">
+<!-- Period Selector -->
+<div class="flex justify-between items-center bg-surface-container-low rounded-lg p-unit shadow-sm border border-outline-variant">
+<button class="flex-1 py-2 text-center text-label-lg font-label-lg text-primary bg-primary-fixed rounded-md shadow-sm">
+                Aujourd'hui
+            </button>
+<button class="flex-1 py-2 text-center text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-highest rounded-md transition-colors">
+                Cette Semaine
+            </button>
+<button aria-label="Changer de période" class="w-touch-target h-10 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-highest rounded-md transition-colors">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</button>
+</div>
+<!-- Financial Summary Card (Bento/Glassmorphism influence) -->
+<div class="bg-white rounded-xl p-stack-md flex flex-col gap-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest relative overflow-hidden"><div class="absolute top-[-50px] right-[-50px] w-[150px] h-[150px] bg-primary/5 rounded-full blur-3xl pointer-events-none"></div><h2 class="text-label-lg font-label-lg text-on-surface-variant uppercase tracking-wider">Résumé de Caisse</h2><div class="grid grid-cols-2 gap-stack-sm"><div class="flex flex-col p-stack-sm bg-surface-container-lowest border border-outline-variant rounded-lg"><span class="text-label-md font-label-md text-on-surface-variant">Attendu</span><span class="text-headline-sm font-headline-sm text-on-surface">18 900 DZD</span></div><div class="flex flex-col p-stack-sm bg-surface-container-lowest border border-outline-variant rounded-lg"><span class="text-label-md font-label-md text-on-surface-variant">Soumis</span><span class="text-headline-sm font-headline-sm text-on-surface">15 700 DZD</span></div></div><div class="flex items-center justify-between p-stack-sm bg-tertiary-fixed/20 border border-tertiary-fixed rounded-lg"><div class="flex flex-col"><span class="text-label-md font-label-md text-on-tertiary-fixed-variant">Reçu par l'agence</span><span class="text-headline-sm font-headline-sm text-on-tertiary-fixed-variant">15 700 DZD</span></div><span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span></div><div class="flex items-center justify-between p-stack-sm bg-error-container border border-error rounded-lg"><span class="text-label-lg font-label-lg text-on-surface-variant">Écart restant</span><div class="flex items-center gap-1"><span class="text-headline-sm font-headline-sm text-error">3 200 DZD</span><span class="material-symbols-outlined text-error text-[18px]">pending</span></div></div></div>
+<!-- Primary Actions -->
+<div class="flex gap-stack-sm"><button class="flex-1 bg-primary text-on-primary h-touch-target rounded-full flex items-center justify-center gap-2 shadow-[0_4px_12px_rgba(10,64,150,0.08)] active:scale-95 transition-transform text-label-lg font-label-lg"><span class="material-symbols-outlined text-[20px]">payments</span>Soumettre espèces</button><button class="h-touch-target px-stack-md bg-surface border border-primary text-primary rounded-full flex items-center justify-center gap-2 active:scale-95 transition-transform text-label-lg font-label-lg whitespace-nowrap"><span class="material-symbols-outlined text-[20px]">report_problem</span>Signaler</button></div>
+<!-- Reconciliation Rows -->
+<h3 class="text-headline-sm font-headline-sm text-on-surface mt-unit">Détails des Commandes</h3>
+<div class="flex flex-col gap-stack-sm pb-stack-lg">
+    <!-- Card 1 -->
+    <div class="bg-white p-stack-md rounded-xl border border-surface-container-highest flex items-center justify-between shadow-sm">
+        <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2">
+                <span class="text-label-lg font-label-lg text-on-surface">#SG-260803</span>
+                <span class="px-2 py-0.5 bg-tertiary-fixed/20 text-tertiary text-[10px] font-bold rounded-full uppercase tracking-wider">Rapproché</span>
+            </div>
+            <span class="text-label-md font-label-md text-on-surface-variant">Espèces (COD)</span>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="text-label-lg font-label-lg text-on-surface">2 450 DZD</span>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+        </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="bg-white p-stack-md rounded-xl border border-surface-container-highest flex items-center justify-between shadow-sm">
+        <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2">
+                <span class="text-label-lg font-label-lg text-on-surface">#SG-260804</span>
+                <span class="px-2 py-0.5 bg-error-container text-error text-[10px] font-bold rounded-full uppercase tracking-wider">À remettre</span>
+            </div>
+            <span class="text-label-md font-label-md text-on-surface-variant">Espèces (COD)</span>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="text-label-lg font-label-lg text-on-surface">3 200 DZD</span>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+        </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="bg-white p-stack-md rounded-xl border border-surface-container-highest flex items-center justify-between shadow-sm">
+        <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2">
+                <span class="text-label-lg font-label-lg text-on-surface">#SG-260805</span>
+                <span class="px-2 py-0.5 bg-tertiary-fixed/20 text-tertiary text-[10px] font-bold rounded-full uppercase tracking-wider">Rapproché</span>
+            </div>
+            <span class="text-label-md font-label-md text-on-surface-variant">Espèces (COD)</span>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="text-label-lg font-label-lg text-on-surface">1 850 DZD</span>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+        </div>
+    </div>
+</div><div class="p-stack-md bg-surface-container-low rounded-xl border border-outline-variant flex gap-3 items-start mb-stack-lg"><span class="material-symbols-outlined text-primary text-[20px]">info</span><p class="text-label-md font-label-md text-on-surface-variant">Ce total représente les espèces collectées pour la période sélectionnée. Les gains de livraison sont suivis séparément.</p></div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full flex justify-around items-center bg-surface dark:bg-surface-container-highest py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t-0 z-50"><a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-low" href="#"><span class="material-symbols-outlined text-[24px]">local_shipping</span><span class="text-label-md-mobile font-label-md-mobile mt-1">Commandes</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-low" href="#"><span class="material-symbols-outlined text-[24px]">history</span><span class="text-label-md-mobile font-label-md-mobile mt-1">Historique</span></a><a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1 active:scale-90 transition-all duration-150" href="#"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">payments</span><span class="text-label-md-mobile font-label-md-mobile mt-1 font-bold">Gains</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-low" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="text-label-md-mobile font-label-md-mobile mt-1">Profil</span></a></nav>
+
+
+</body></html>

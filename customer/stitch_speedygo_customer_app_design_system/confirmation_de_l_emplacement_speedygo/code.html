@@ -1,0 +1,241 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d9e2fc",
+                    "surface-bright": "#f9f9ff",
+                    "outline-variant": "#c3c6d4",
+                    "surface-dim": "#d1daf4",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-secondary-fixed": "#001257",
+                    "on-secondary-container": "#24388b",
+                    "tertiary": "#3c4b00",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-surface-variant": "#434652",
+                    "on-error": "#ffffff",
+                    "primary-container": "#2f59af",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#516400",
+                    "outline": "#747783",
+                    "on-tertiary-container": "#c7e16d",
+                    "background": "#f9f9ff",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "secondary-container": "#94a6ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "surface-container": "#e9edff",
+                    "primary-fixed": "#d9e2ff",
+                    "surface-tint": "#315bb1",
+                    "secondary": "#4658ac",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#b1c5ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-variant": "#d9e2fc",
+                    "on-primary-container": "#c7d5ff",
+                    "surface-container-low": "#f1f3ff",
+                    "inverse-surface": "#273044",
+                    "on-primary": "#ffffff",
+                    "on-background": "#121b2e",
+                    "surface": "#f9f9ff",
+                    "primary": "#0a4096",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-surface": "#121b2e",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#dde1ff",
+                    "on-primary-fixed": "#001946",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e1e8ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "lg": "24px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "base": "8px",
+                    "gutter-mobile": "12px",
+                    "md": "16px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-md": ["Inter"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .shadow-elevation-1 { box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04), 0px 1px 2px rgba(0, 0, 0, 0.06); }
+        .shadow-elevation-2 { box-shadow: 0px 4px 12px rgba(10, 64, 150, 0.08); }
+        
+        /* Fixed Center Pin Animation */
+        .pin-bounce {
+            animation: bounce 2s infinite ease-in-out;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        
+        .map-bg {
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAn0GjSXYj7W5ili2WCLMPR2JDwJoff7IfCF6Glm8oR13lRy6CIZl-g_oeYmZZwvFFCdAsyJT13vawb4iRU3la0WFmQ40vltytVeLleQ9FyrcEfGezx8C98Qap2_KSICMMakqnfgHLN530OD20hQwUTMP0v8rnEP234PFzpviwGPr9bUmTd8_hjqZMpJzMXgT59baCqSDSiW6plKlgcl8SORt9WR1cLdVrhUTg3gG9vyQylzXFLRHhq');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface overflow-hidden h-screen w-screen flex flex-col">
+<!-- Background Canvas (Map) -->
+<div class="fixed inset-0 z-0 map-bg" data-location="Sidi Bel Abbès">
+<!-- Overlay for subtle contrast -->
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+<!-- Header (TopAppBar) -->
+<header class="w-full top-0 sticky z-50 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="flex items-center px-margin-mobile h-14 w-full">
+<button aria-label="Retour" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-highest transition-colors active:scale-95 duration-100 mr-2">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-title-md text-title-md text-on-surface">Confirmer l'emplacement</h1>
+</div>
+</header>
+<!-- Main Map Interaction Layer -->
+<main class="flex-grow relative z-10">
+<!-- Central Delivery Pin -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="flex flex-col items-center pin-bounce">
+<div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center shadow-elevation-2 border-2 border-white">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="w-1.5 h-6 bg-primary rounded-full -mt-1 shadow-sm"></div>
+<div class="w-2 h-1 bg-on-background/20 rounded-full blur-[1px] mt-1"></div>
+</div>
+</div>
+<!-- Right Floating Action Buttons -->
+<div class="absolute right-margin-mobile bottom-48 flex flex-col gap-4">
+<button class="w-14 h-14 bg-surface-container-lowest text-primary rounded-xl shadow-elevation-2 flex items-center justify-center hover:bg-surface-container-high active:scale-90 transition-all">
+<span class="material-symbols-outlined">recenter</span>
+</button>
+<button class="w-14 h-14 bg-surface-container-lowest text-primary rounded-xl shadow-elevation-2 flex items-center justify-center hover:bg-surface-container-high active:scale-90 transition-all">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+</div>
+</main>
+<!-- Bottom Sheet -->
+<section class="fixed bottom-0 left-0 w-full z-50 animate-in slide-in-from-bottom duration-500">
+<div class="bg-surface-container-lowest rounded-t-[28px] shadow-lg pb-10 px-6 pt-3 border-t border-outline-variant/10">
+<!-- Handle -->
+<div class="w-12 h-1.5 bg-outline-variant rounded-full mx-auto mb-6"></div>
+<div class="space-y-6">
+<!-- Location Info -->
+<div class="flex items-start gap-4">
+<div class="mt-1 w-10 h-10 flex-shrink-0 bg-primary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container">location_on</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h2 class="font-title-lg text-title-lg text-on-surface">Sidi Djillali, Sidi Bel Abbès</h2>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full font-label-md text-label-md flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+                                Zone éligible
+                            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 leading-relaxed">
+                            Déplacez la carte pour placer l'épingle à l'entrée du bâtiment
+                        </p>
+</div>
+</div>
+<!-- User Context (Amel Benali) -->
+<div class="bg-surface-container rounded-xl p-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of Amel Benali, a young Algerian woman with a friendly smile, professional attire, soft lighting, high-end photography style, corporate but approachable aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrToaI4q7rG_LUPzLQvZThabyEGmOI23BjplH8W0ZMD12Ab1Pn6z7HaoCj-B9IGb19xVyOaZXz_FW6d82Dp1SWaR2I4i50jMVIJLsYtulkiWclK9FnakSi2fOC0vQAg0As8QdZdEcqkXMcQLQzyWxwBST8VBI54vDvKQHjsK4Dsh69DqWkzO1vz8EoTA_uyZbVusINSi6xPkBgheY0PGr8CraHpzRwXOrUDCATqd35vgR11tUbb_fT">
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Client : Amel Benali</p>
+<p class="font-body-md text-body-md text-on-surface">Précision de l'adresse requise</p>
+</div>
+</div>
+<!-- CTA -->
+<div class="pt-2">
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl font-title-md text-title-md shadow-elevation-2 active:scale-95 transition-transform flex items-center justify-center gap-2">
+                        Confirmer la position
+                        <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactions -->
+<script>
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Haptic feedback simulation
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(10);
+                }
+            });
+        });
+
+        // Simple drag simulation logic for visual interest
+        let isDragging = false;
+        const map = document.querySelector('.map-bg');
+        
+        map.addEventListener('mousedown', () => isDragging = true);
+        window.addEventListener('mouseup', () => isDragging = false);
+        
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            // No real map movement here, just illustrative for UI purposes
+        });
+    </script>
+</body></html>

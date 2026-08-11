@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>SpeedyGo - Address Selector</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: '#2F59AF',
+            surface: '#F9F9FF',
+            'surface-container': '#E7EDF8',
+            'surface-container-low': '#F1F3FF',
+            'surface-container-lowest': '#FFFFFF',
+            'on-surface': '#191B24',
+            'on-surface-variant': '#434651',
+            outline: '#747783',
+            'outline-variant': '#C3C6D3',
+            success: '#34A853', // Assuming a standard green
+            'success-container': '#E6F4EA',
+            'on-success-container': '#137333',
+            badge: '#D4E157',
+            'on-badge': '#33691E'
+          },
+          borderRadius: {
+            'xl': '12px',
+            '2xl': '16px',
+            'btn': '14px',
+          },
+          spacing: {
+            'safe-bottom': 'env(safe-area-inset-bottom)',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-styles">
+    body {
+      background-color: theme('colors.surface');
+      -webkit-tap-highlight-color: transparent;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    
+    .radio-custom {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid theme('colors.outline');
+      border-radius: 50%;
+      outline: none;
+      transition: all 0.2s ease-in-out;
+      position: relative;
+    }
+    
+    .radio-custom:checked {
+      border-color: theme('colors.primary');
+    }
+    
+    .radio-custom:checked::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 10px;
+      height: 10px;
+      background-color: theme('colors.primary');
+      border-radius: 50%;
+    }
+    
+    /* Ensure bottom nav is always at bottom */
+    main {
+      flex: 1;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body class="text-on-surface antialiased flex flex-col">
+<!-- BEGIN: Header Section -->
+<header class="bg-surface-container-lowest border-b border-outline-variant px-4 py-3 sticky top-0 z-10 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-3">
+<!-- SpeedyGo Logo Placeholder -->
+<div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-xs font-bold">
+        SG
+      </div>
+<div class="flex flex-col">
+<span class="text-xs text-on-surface-variant font-medium">Livrer à</span>
+<button class="flex items-center gap-1 text-sm font-semibold text-on-surface">
+          Votre adresse...
+          <i class="fa-solid fa-chevron-down text-xs text-primary ml-1"></i>
+</button>
+</div>
+</div>
+<div class="text-primary font-bold text-lg tracking-tight">
+      SpeedyGo
+    </div>
+</header>
+<!-- END: Header Section -->
+<!-- BEGIN: Main Content Area -->
+<main class="px-4 py-5 flex flex-col gap-6 hide-scrollbar relative pb-28">
+<!-- Delivery Banner -->
+<div class="bg-[#F0F7E9] rounded-2xl p-4 flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-[#D4E157]/40 flex items-center justify-center flex-shrink-0 mt-0.5">
+<i class="fa-regular fa-circle-check text-[#33691E] text-lg"></i>
+</div>
+<p class="text-[15px] leading-snug text-on-surface-variant mt-1">
+        Vous êtes dans une zone de livraison desservie.
+      </p>
+</div>
+<!-- Section Title & Action -->
+<div class="flex items-center justify-between">
+<h1 class="text-xl font-bold">Mes adresses</h1>
+<button class="text-primary font-semibold flex items-center gap-1.5 text-sm">
+<i class="fa-solid fa-plus text-xs"></i> Ajouter
+      </button>
+</div>
+<!-- Address Cards Container -->
+<div class="flex flex-col gap-4">
+<!-- Address Card 1 (Domicile) - Unselected -->
+<label class="bg-surface-container-lowest border border-outline-variant/60 rounded-2xl p-4 flex gap-3 cursor-pointer shadow-sm transition-colors duration-200">
+<div class="pt-1">
+<input class="radio-custom" name="address" type="radio"/>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-house-chimney text-outline text-sm"></i>
+<span class="font-bold text-base">Domicile</span>
+<span class="bg-[#D4E157] text-[#33691E] text-[10px] font-bold px-2 py-0.5 rounded-sm tracking-wide">PAR DÉFAUT</span>
+</div>
+<button class="text-outline hover:text-on-surface p-1" type="button">
+<i class="fa-solid fa-pen text-sm"></i>
+</button>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-3">
+            Cité 1500 Logements AADL, Bloc 12, Sidi Djillali, Sidi Bel Abbès
+          </p>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<i class="fa-solid fa-phone text-xs text-outline"></i>
+<span dir="ltr">+213 555 12 34 56</span>
+</div>
+</div>
+</label>
+<!-- Address Card 2 (Travail) - Selected -->
+<label class="bg-surface-container-low border border-primary/20 rounded-2xl p-4 flex gap-3 cursor-pointer shadow-sm transition-colors duration-200">
+<div class="pt-1">
+<input checked="" class="radio-custom" name="address" type="radio"/>
+</div>
+<div class="flex-1 flex flex-col">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<i class="fa-solid fa-briefcase text-primary text-sm"></i>
+<span class="font-bold text-base">Travail</span>
+</div>
+<button class="text-outline hover:text-on-surface p-1" type="button">
+<i class="fa-solid fa-pen text-sm"></i>
+</button>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-3">
+            Centre-ville, Rue Larbi Tebessi, Sidi Bel Abbès
+          </p>
+<div class="flex items-center gap-2 text-sm text-on-surface-variant">
+<i class="fa-solid fa-phone text-xs text-outline"></i>
+<span dir="ltr">+213 555 12 34 56</span>
+</div>
+</div>
+</label>
+</div>
+</main>
+<!-- END: Main Content Area -->
+<!-- BEGIN: Bottom Actions & Navigation -->
+<div class="fixed bottom-0 w-full z-20">
+<!-- Sticky Confirm Button -->
+<div class="px-4 pb-4 bg-gradient-to-t from-surface via-surface to-transparent pt-6">
+<button class="w-full h-[54px] bg-primary text-white rounded-btn font-semibold text-lg shadow-md flex items-center justify-center gap-2 hover:bg-primary/90 active:bg-primary/80 transition-colors">
+        Confirmer l'adresse
+        <i class="fa-solid fa-check ml-1"></i>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-surface-container-lowest border-t border-outline-variant/50 flex justify-around items-center h-[72px] pb-safe-bottom shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<!-- Nav Item: Accueil (Active) -->
+<a class="flex flex-col items-center justify-center w-16 gap-1 text-primary" href="#">
+<div class="h-8 w-12 flex items-center justify-center bg-primary/10 rounded-full">
+<i class="fa-solid fa-house text-[20px]"></i>
+</div>
+<span class="text-[11px] font-semibold">Accueil</span>
+</a>
+<!-- Nav Item: Recherche -->
+<a class="flex flex-col items-center justify-center w-16 gap-1 text-outline hover:text-on-surface transition-colors" href="#">
+<div class="h-8 w-12 flex items-center justify-center">
+<i class="fa-solid fa-magnifying-glass text-[20px]"></i>
+</div>
+<span class="text-[11px] font-medium">Recherche</span>
+</a>
+<!-- Nav Item: Commandes -->
+<a class="flex flex-col items-center justify-center w-16 gap-1 text-outline hover:text-on-surface transition-colors" href="#">
+<div class="h-8 w-12 flex items-center justify-center">
+<i class="fa-solid fa-receipt text-[20px]"></i>
+</div>
+<span class="text-[11px] font-medium">Commandes</span>
+</a>
+<!-- Nav Item: Notifications -->
+<a class="flex flex-col items-center justify-center w-16 gap-1 text-outline hover:text-on-surface transition-colors relative" href="#">
+<div class="h-8 w-12 flex items-center justify-center">
+<i class="fa-regular fa-bell text-[20px]"></i>
+<!-- Optional badge could go here -->
+</div>
+<span class="text-[11px] font-medium">Notifications</span>
+</a>
+<!-- Nav Item: Profil -->
+<a class="flex flex-col items-center justify-center w-16 gap-1 text-outline hover:text-on-surface transition-colors" href="#">
+<div class="h-8 w-12 flex items-center justify-center">
+<i class="fa-regular fa-user text-[20px]"></i>
+</div>
+<span class="text-[11px] font-medium">Profil</span>
+</a>
+</nav>
+</div>
+<!-- END: Bottom Actions & Navigation -->
+</body></html>

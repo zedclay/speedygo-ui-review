@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>SpeedyGo - Panier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            surface: '#f9f9ff',
+            'surface-dim': '#d1daf4',
+            'surface-bright': '#f9f9ff',
+            'surface-container-lowest': '#ffffff',
+            'surface-container-low': '#f1f3ff',
+            'surface-container': '#ebeff',
+            'surface-container-high': '#e6ebff',
+            'surface-container-highest': '#dfe5fb',
+            primary: '#2f59af',
+            'on-primary': '#ffffff',
+            'primary-container': '#dae2ff',
+            'on-primary-container': '#001848',
+            secondary: '#585e71',
+            'on-secondary': '#ffffff',
+            'secondary-container': '#dce2f9',
+            'on-secondary-container': '#151b2c',
+            tertiary: '#735471',
+            'on-tertiary': '#ffffff',
+            'tertiary-container': '#fed7f9',
+            'on-tertiary-container': '#2a122c',
+            error: '#ba1a1a',
+            'on-error': '#ffffff',
+            'error-container': '#ffdad6',
+            'on-error-container': '#410002',
+            background: '#f9f9ff',
+            'on-background': '#1a1b20',
+            outline: '#757780',
+            'outline-variant': '#c5c6d0',
+            shadow: '#000000',
+            scrim: '#000000',
+            inverseSurface: '#2f3036',
+            inverseOnSurface: '#f1f0f7',
+            inversePrimary: '#b2c5ff',
+            promo: '#b7d853',
+            'promo-dark': '#4a5b15',
+          },
+          borderRadius: {
+            'xl': '16px',
+            '2xl': '24px',
+          },
+          boxShadow: {
+            'subtle': '0 2px 8px rgba(0, 0, 0, 0.04)',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-styles">
+    body {
+      background-color: theme('colors.surface');
+      color: theme('colors.on-background');
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    
+    /* Hide scrollbar for clean app look */
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    
+    .clamp-1 {
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col max-w-[390px] mx-auto relative bg-surface shadow-[0_0_20px_rgba(0,0,0,0.1)]">
+<!-- BEGIN: Top App Bar -->
+<header class="sticky top-0 z-50 bg-surface-container-lowest px-4 py-3 flex items-center justify-between shadow-subtle pb-4 pt-safe">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-on-background rounded-full hover:bg-surface-container-low transition-colors">
+<i class="fa-solid fa-arrow-left text-xl"></i>
+</button>
+<h1 class="text-[19px] font-medium tracking-tight text-on-background">Merchant Details</h1>
+</div>
+<div class="w-8 h-8 rounded bg-primary overflow-hidden flex-shrink-0">
+<img alt="SpeedyGo Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYz0sFUVP8Ff7MPu9GwcmrhnhYiO_auDCzTVcC-0HEUyp3miEZe8qP1-F-7epgOh6m4jzQScOPGVm58agW7XFLw-t2yCPy9Qt53zgMBW04n7_oVun7fUlTFmDXIAZQlqZWyGmzocM4pZ7MqOhrK6N3jRG5-cBi8j7Hbhi9a6u2Qt_Rw8O8LGJus21t2XHUEks6th65AP29oluywZIEH3dIgHaeHXzb9RoVE-dckIg3ZLzr1gFNx2DQ"/>
+</div>
+</header>
+<!-- END: Top App Bar -->
+<!-- BEGIN: Main Content -->
+<main class="flex-1 overflow-y-auto px-4 py-4 space-y-6 pb-[120px]">
+<!-- Order Reference & Merchant Info -->
+<div class="space-y-4">
+<div class="inline-flex items-center gap-2 bg-surface-container px-3 py-1.5 rounded-full text-sm font-medium text-on-background">
+<i class="fa-solid fa-receipt text-outline"></i>
+<span>#SG-260803-1842</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-primary-container rounded-[16px] flex items-center justify-center text-primary text-xl">
+<i class="fa-solid fa-utensils"></i>
+</div>
+<div>
+<p class="text-sm text-secondary font-medium">Commande chez</p>
+<h2 class="text-[22px] font-semibold text-on-background tracking-tight">Dar El Bahia</h2>
+</div>
+</div>
+</div>
+<!-- BEGIN: Basket Items -->
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-subtle flex gap-4">
+<img alt="Burger" class="w-[72px] h-[72px] rounded-lg object-cover flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYRtMUVEqTxV-kPGx2wRkHuoVExpL5AyawL-doMLpByyILR_YaY2ptAcFtNNVNZWSOHyC4yRrFcntw81OUr_BOr_sx8-YaC_QzwNmirtRFS_fKwnocWCwz27UuhYCK0PpQweSbnkCIsQphYKO4ktnGq-wLdy5O0vm4STlUggxKQMkHSpFCIsM4ISLTvCNOh6QPx2gXeAB7fJlzh6WPOypIXsrkv3uPcaAVFPUXfB-DZytFiqd6FnAG"/>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-semibold text-on-background text-[15px] leading-tight clamp-1">Burger au poulet...</h3>
+<span class="font-bold text-on-background whitespace-nowrap">1 100 DZD</span>
+</div>
+<p class="text-[13px] text-secondary mt-1">Menu complet</p>
+<p class="text-[13px] text-primary mt-0.5">Supplément: Fromage (+100 DZD)</p>
+</div>
+<div class="flex justify-between items-center mt-3">
+<button class="flex items-center gap-1.5 text-error text-sm font-medium">
+<i class="fa-regular fa-trash-can"></i>
+              Retirer
+            </button>
+<div class="flex items-center gap-3 bg-primary-container/50 rounded-full px-2 py-1">
+<button class="w-7 h-7 flex items-center justify-center text-on-background"><i class="fa-solid fa-minus text-xs"></i></button>
+<span class="font-semibold w-3 text-center text-[15px]">1</span>
+<button class="w-7 h-7 flex items-center justify-center text-primary"><i class="fa-solid fa-plus text-xs"></i></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-subtle flex gap-4">
+<img alt="Tacos" class="w-[72px] h-[72px] rounded-lg object-cover flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi0ebWD6a3BbACEGa6UPCyI3JlydRp70oEBAj0WuZ0PPyvAk9RzcqnoAfr89Y2LgIGX8izzTt1lTBNvl3KyMzFHL1xs-sKAW8cvp_1i9Tz-yhzjSHW_bLVYFFLJIAjpP_TaulG2m5eanu2-W5DwAgzJ4R71G7dTAj3PJJus_WHjCnW5-WU4tC9iaCd06Nz9zUG5qGJ0Rnn61CU7hYcMsfXGjHZHlwokmsJwaeE9TOqjlKYCSNcpmuh"/>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-semibold text-on-background text-[15px] leading-tight clamp-1">Tacos poulet</h3>
+<span class="font-bold text-on-background whitespace-nowrap">1 050 DZD</span>
+</div>
+<p class="text-[13px] text-secondary mt-1">Seul</p>
+</div>
+<div class="flex justify-between items-center mt-3">
+<button class="flex items-center gap-1.5 text-error text-sm font-medium">
+<i class="fa-regular fa-trash-can"></i>
+              Retirer
+            </button>
+<div class="flex items-center gap-3 bg-primary-container/50 rounded-full px-2 py-1">
+<button class="w-7 h-7 flex items-center justify-center text-on-background"><i class="fa-solid fa-minus text-xs"></i></button>
+<span class="font-semibold w-3 text-center text-[15px]">1</span>
+<button class="w-7 h-7 flex items-center justify-center text-primary"><i class="fa-solid fa-plus text-xs"></i></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- END: Basket Items -->
+<!-- Add Item Action -->
+<div class="flex justify-center py-2">
+<button class="flex items-center gap-2 text-primary font-semibold text-[15px]">
+<i class="fa-solid fa-circle-plus text-lg"></i>
+        Ajouter un autre article
+      </button>
+</div>
+<!-- BEGIN: Promotion Banner -->
+<div class="bg-[#c4df6d] rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-[#526610] flex items-center justify-center text-white flex-shrink-0">
+<i class="fa-solid fa-tags"></i>
+</div>
+<div>
+<p class="text-[11px] font-bold text-[#526610] tracking-wider uppercase">Code Appliqué</p>
+<p class="text-base font-bold text-[#526610]">SPEEDY150</p>
+</div>
+</div>
+<button class="w-8 h-8 flex items-center justify-center text-[#526610] opacity-80 hover:opacity-100">
+<i class="fa-solid fa-xmark text-lg"></i>
+</button>
+</div>
+<!-- END: Promotion Banner -->
+<!-- BEGIN: Order Summary -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-subtle space-y-4">
+<h3 class="font-bold text-[19px] text-on-background mb-2">Résumé de la commande</h3>
+<div class="space-y-3 text-[15px]">
+<div class="flex justify-between items-center text-secondary">
+<span>Sous-total</span>
+<span class="font-medium text-on-background">2 150 DZD</span>
+</div>
+<div class="flex justify-between items-center text-secondary">
+<span class="flex items-center gap-1.5">Frais de livraison <i class="fa-solid fa-truck text-primary text-xs"></i></span>
+<span class="font-medium text-on-background">200 DZD</span>
+</div>
+<div class="flex justify-between items-center text-[#526610]">
+<span>Remise <span class="text-xs opacity-80">(SPEEDY150)</span></span>
+<span class="font-medium">-150 DZD</span>
+</div>
+</div>
+<hr class="border-outline-variant/30 my-4"/>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-bold text-base text-on-background">Total</p>
+<p class="text-xs text-secondary mt-0.5">TVA incluse</p>
+</div>
+<div class="text-[22px] font-bold text-primary">
+          2 200 DZD
+        </div>
+</div>
+</div>
+<!-- END: Order Summary -->
+</main>
+<!-- END: Main Content -->
+<!-- BEGIN: Sticky Footer CTA -->
+<div class="fixed bottom-0 w-full max-w-[390px] p-4 bg-surface/90 backdrop-blur-md pb-[calc(1rem+env(safe-area-inset-bottom))]">
+<button class="w-full bg-primary text-on-primary rounded-xl h-14 px-5 flex items-center justify-between shadow-lg active:scale-[0.98] transition-transform">
+<span class="font-semibold text-base">Passer à la caisse</span>
+<div class="flex items-center gap-2 font-bold text-base">
+<span>2 200 DZD</span>
+<i class="fa-solid fa-arrow-right"></i>
+</div>
+</button>
+</div>
+<!-- END: Sticky Footer CTA -->
+</body></html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Profil Magasin</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "primary-fixed-dim": "#b1c5ff",
+                            "surface-dim": "#d1daf4",
+                            "tertiary-fixed-dim": "#b7d15f",
+                            "secondary-container": "#94a6ff",
+                            "primary": "#0a4096",
+                            "on-error-container": "#93000a",
+                            "inverse-surface": "#273044",
+                            "surface-container-lowest": "#ffffff",
+                            "surface-container": "#e9edff",
+                            "on-primary-container": "#c7d5ff",
+                            "on-primary": "#ffffff",
+                            "primary-fixed": "#d9e2ff",
+                            "on-tertiary-fixed-variant": "#3d4c00",
+                            "background": "#f9f9ff",
+                            "secondary-fixed": "#dde1ff",
+                            "primary-container": "#2f59af",
+                            "outline-variant": "#c3c6d4",
+                            "tertiary": "#3c4b00",
+                            "surface-container-highest": "#d9e2fc",
+                            "on-primary-fixed": "#001946",
+                            "surface-container-high": "#e1e8ff",
+                            "on-secondary": "#ffffff",
+                            "inverse-on-surface": "#edf0ff",
+                            "outline": "#747783",
+                            "on-error": "#ffffff",
+                            "surface-variant": "#d9e2fc",
+                            "secondary-fixed-dim": "#b9c3ff",
+                            "on-tertiary": "#ffffff",
+                            "surface-bright": "#f9f9ff",
+                            "on-surface": "#121b2e",
+                            "on-background": "#121b2e",
+                            "on-tertiary-fixed": "#171e00",
+                            "secondary": "#4658ac",
+                            "surface": "#f9f9ff",
+                            "error": "#ba1a1a",
+                            "surface-tint": "#315bb1",
+                            "on-secondary-fixed": "#001257",
+                            "error-container": "#ffdad6",
+                            "tertiary-container": "#516400",
+                            "on-secondary-fixed-variant": "#2d3f93",
+                            "tertiary-fixed": "#d3ee78",
+                            "on-surface-variant": "#434652",
+                            "on-tertiary-container": "#c7e16d",
+                            "inverse-primary": "#b1c5ff",
+                            "on-primary-fixed-variant": "#0e4298",
+                            "surface-container-low": "#f1f3ff",
+                            "on-secondary-container": "#24388b"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "stack-sm": "4px",
+                            "margin-horizontal": "16px",
+                            "gutter": "16px",
+                            "base": "8px",
+                            "inset-squish": "12px 16px",
+                            "stack-md": "12px",
+                            "stack-lg": "24px",
+                            "inset-square": "16px"
+                    },
+                    "fontFamily": {
+                            "title-md": ["Inter"],
+                            "number-xl": ["Inter"],
+                            "body-lg": ["Inter"],
+                            "body-md": ["Inter"],
+                            "label-md": ["Inter"],
+                            "label-lg": ["Inter"],
+                            "title-lg": ["Inter"],
+                            "headline-lg": ["Inter"],
+                            "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                            "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                            "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                            "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+
+        /* Hide scrollbar for clean mobile look */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" data-snapdom="injected-import"></head>
+<body class="antialiased min-h-screen pb-[80px]"> <!-- padding bottom for nav bar -->
+<!-- Header Section (Hero) -->
+<header class="relative w-full">
+<!-- Cover Image Placeholder -->
+<div class="h-48 w-full bg-surface-container-high relative overflow-hidden" data-alt="A professional food photography shot showing traditional North African or Algerian cuisine laid out beautifully on a rustic wooden table. The lighting is warm and inviting, highlighting a steaming bowl of chorba and freshly baked bread. The overall mood is authentic, comforting, and high-quality, fitting perfectly in a modern restaurant app interface with a blue and lime color scheme overlay potential." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAApR1JoSIxoi2UC462wWol4m40-gdEAyYI3Wmg118bkvRvOLVWZ8Do6dZqwSnt3bNEu76aFQtJqW76vedNBXdf0KYhoKKba9Z3MiNKbl0F-SdI5LOr8iYJIkgL96aQYV_Qj91JUgWd54UmCddAJssACLp_oC8lnoxfa2gb-Y9KtVIyOwLFrEFOHHXZp_jgznV8UeU380U6HT6-wa_gSb-lwxaKWW_EXuVBuxuADBtYfxE7lBs686u5')">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<!-- Store Identity Info Overlapping -->
+<div class="px-margin-horizontal -mt-12 relative z-10">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.08)] p-inset-square flex flex-col gap-stack-md relative"><a href="{{DATA:SCREEN:SCREEN_45}}" class="absolute -top-5 -right-2 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors z-20" aria-label="Paramètres"><span class="material-symbols-outlined">settings</span></a>
+<div class="flex items-start justify-between">
+<!-- Logo & Title -->
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 bg-white rounded-lg p-1 border border-outline-variant shadow-sm flex items-center justify-center overflow-hidden">
+<img alt="Dar El Benna Logo" class="w-full h-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLmQqhEXzYc4TmlnesKDaMI9_vuBNBbUpUeeIELLaZ3lXrTHJyKXibNlLVFsz8I_uCyfbULLXet7thKfgBolBnRYP4D8BJWfB72nVe9LnQRvryJK49uHA2L8EnhMe5qHl7baeNNT99S0U2PzQ8rt2OytBWkWKstmqO6nOkkkavA3Sof0cV6_rl68Yj8IPtq3IcHMbEds21t0NfLtBgy9F44VqOpG5zmlLFSxYH1buZkzBA6OfTCHImadMioanlHuyA_w">
+</div>
+<div>
+<div class="flex items-center gap-1">
+<h1 class="font-title-lg text-title-lg text-on-surface">Dar El Benna</h1>
+<span class="material-symbols-outlined fill text-[#1D4ED8] text-[20px]" style="color: #1D4ED8;">check_circle</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Restaurant et Cuisine Traditionnelle</p>
+</div>
+</div>
+<!-- Status Chip -->
+<div class="bg-[#ECFDF5] border border-[#10B981] px-3 py-1 rounded-full flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-[#10B981]"></span>
+<span class="font-label-md text-label-md text-[#065F46]">Actif</span>
+</div>
+</div>
+<!-- Quick Actions / Preview Button -->
+<button class="w-full h-12 flex items-center justify-center gap-2 border border-primary text-primary rounded-lg font-title-md text-title-md hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+                    Aperçu client
+                </button>
+</div>
+</div>
+</header>
+<!-- Main Content List Rows -->
+<main class="px-margin-horizontal mt-stack-lg flex flex-col gap-stack-lg">
+<!-- Settings Group -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] overflow-hidden">
+<ul class="flex flex-col divide-y divide-outline-variant">
+<!-- Informations générales -->
+<li class="">
+<a class="flex items-center justify-between p-inset-square hover:bg-surface-container-low transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Informations générales</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Nom, description, catégories</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+<!-- Médias et Logos -->
+<li class="">
+<a class="flex items-center justify-between p-inset-square hover:bg-surface-container-low transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">image</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Médias et Logos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Photo de couverture, logo du restaurant</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+<!-- Adresse et Emplacement -->
+<li class="">
+<a class="flex items-center justify-between p-inset-square hover:bg-surface-container-low transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Adresse et Emplacement</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Coordonnées GPS, instructions livreur</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+<!-- Horaires d'ouverture -->
+<li class="">
+<a class="flex items-center justify-between p-inset-square hover:bg-surface-container-low transition-colors" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Horaires d'ouverture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Jours d'ouverture, pauses</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+<!-- Paramètres de préparation -->
+<li class="">
+<a class="flex items-center justify-between p-inset-square hover:bg-surface-container-low transition-colors" href="#">
+<div class="flex items-center justify-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Paramètres de préparation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Temps moyen, capacité de commande</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</li>
+</ul>
+</section>
+<!-- Merchant Footer Info -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-inset-square flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant overflow-hidden" data-alt="A clean, professional headshot photo of an Algerian restaurant owner smiling softly. He is wearing a crisp chef's jacket or neat dark shirt, set against a subtle, blurred modern kitchen background. The lighting is natural and flattering, matching a high-quality app profile picture aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8w6UQjBdXdSNj3VZG0zM4vJBtq0WVkGVSZ352PAa8iy5t32xarQOlCuzMPjs-H7KpbeKfUkX7DxQKXRt5zcZr_E3j6lU0LZ-mPca0cCzB9dAoX2eBjnH28zRzWSBe2ei5Hx4h662rmtT6e22u-SWTbh5idbpjbR0m_BF141hNd5YB2ovLJx1rrA7fGqKgN-y_VBLrBKOXZJBw14XnliEhNnCf5PrjFEo8JD0SiCGMelYeFiw2D8k-')">
+<span class="material-symbols-outlined">person</span> <!-- Fallback icon -->
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Propriétaire</p>
+<p class="font-title-md text-title-md text-on-surface">Amine Bensaïd</p>
+</div>
+</div>
+<button class="text-primary p-2 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">call</span>
+</button>
+</section>
+<div class="h-6"></div> <!-- Extra spacing before bottom nav -->
+</main>
+<!-- BottomNavBar (from JSON) -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-2 py-3 bg-surface dark:bg-inverse-surface rounded-t-xl shadow-[0_-2px_10px_rgba(0,0,0,0.05)] md:hidden"><!-- Accueil -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-200 active:scale-90" href="#">
+    <span class="material-symbols-outlined">home</span>
+    <span class="font-label-md text-label-md mt-1">Accueil</span>
+</a>
+<!-- Commandes -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-200 active:scale-90" href="#">
+    <span class="material-symbols-outlined">receipt_long</span>
+    <span class="font-label-md text-label-md mt-1">Commandes</span>
+</a>
+<!-- Catalogue -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-200 active:scale-90" href="#">
+    <span class="material-symbols-outlined">inventory_2</span>
+    <span class="font-label-md text-label-md mt-1">Catalogue</span>
+</a>
+<!-- Rapports -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-transform duration-200 active:scale-90" href="#">
+    <span class="material-symbols-outlined">bar_chart</span>
+    <span class="font-label-md text-label-md mt-1">Rapports</span>
+</a>
+<!-- Profil (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-on-secondary-fixed-variant text-on-secondary-container dark:text-secondary-fixed rounded-full px-5 py-1 transition-transform duration-200 active:scale-90" href="#">
+    <span class="material-symbols-outlined fill">person</span>
+    <span class="font-label-md text-label-md mt-1">Profil</span>
+</a></nav>
+
+
+
+
+
+
+</body></html>

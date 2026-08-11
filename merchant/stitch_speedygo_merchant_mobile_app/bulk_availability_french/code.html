@@ -1,0 +1,323 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Disponibilité groupée - SpeedyGo Merchant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d9e2fc",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "surface": "#f9f9ff",
+                        "on-secondary-container": "#24388b",
+                        "on-surface-variant": "#434652",
+                        "on-secondary-fixed": "#001257",
+                        "tertiary-container": "#516400",
+                        "secondary": "#4658ac",
+                        "primary-fixed": "#d9e2ff",
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary-fixed": "#001946",
+                        "primary-container": "#2f59af",
+                        "primary": "#0a4096",
+                        "outline": "#747783",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#d9e2fc",
+                        "error-container": "#ffdad6",
+                        "on-background": "#121b2e",
+                        "background": "#f9f9ff",
+                        "inverse-surface": "#273044",
+                        "surface-dim": "#d1daf4",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container": "#e9edff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "outline-variant": "#c3c6d4",
+                        "on-primary-container": "#c7d5ff",
+                        "secondary-container": "#94a6ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f1f3ff",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#121b2e",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "tertiary": "#3c4b00",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "inverse-on-surface": "#edf0ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "inverse-primary": "#b1c5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-horizontal": "16px",
+                        "inset-squish": "12px 16px",
+                        "stack-md": "12px",
+                        "base": "8px",
+                        "inset-square": "16px",
+                        "gutter": "16px",
+                        "stack-sm": "4px",
+                        "stack-lg": "24px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "number-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-checkbox:checked + div {
+            background-color: var(--tw-colors-primary-container);
+            border-color: var(--tw-colors-primary-container);
+        }
+        .custom-checkbox:checked + div .check-icon {
+            opacity: 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim shadow-sm w-full top-0 sticky z-50 flex justify-between items-center px-margin-horizontal h-14">
+<button aria-label="Fermer" class="flex items-center justify-center p-2 rounded-full hover:bg-surface-container-high transition-colors text-primary dark:text-primary-fixed active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">close</span>
+</button>
+<div class="font-title-lg text-title-lg font-bold text-primary dark:text-primary-fixed flex-1 text-center">
+            Disponibilité groupée
+        </div>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="flex-1 flex flex-col w-full max-w-3xl mx-auto px-margin-horizontal py-stack-md pb-32">
+<!-- Impact Banner -->
+<div class="bg-primary-fixed/30 border border-primary-fixed-dim rounded-lg p-inset-squish mb-stack-lg flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="text-body-md text-on-surface-variant">Les modifications s'appliqueront immédiatement sur l'application client. Elles n'affecteront pas les commandes en cours comme #SG-260803-1842.</p>
+</div>
+<!-- Bulk Action Bar -->
+<div class="bg-surface-container-lowest shadow-[0_2px_8px_rgba(0,0,0,0.04)] rounded-xl p-inset-square mb-stack-lg sticky top-[72px] z-40 border border-surface-variant">
+<h2 class="font-title-md text-title-md text-on-surface mb-stack-sm flex justify-between items-center">
+<span class="">Sélection multiple</span>
+<span class="bg-primary text-on-primary text-label-md px-2 py-0.5 rounded-full">0 produit sélectionné</span>
+</h2>
+<div class="mt-stack-md">
+<label class="block text-label-lg text-on-surface-variant mb-1">Nouveau statut</label>
+<div class="relative">
+<select class="block w-full rounded-lg border-surface-variant bg-surface-bright text-on-surface focus:border-primary focus:ring-primary h-12 px-4 appearance-none shadow-sm font-body-md" id="status-select">
+<option value="available">Disponible</option>
+<option value="out_of_stock">Rupture de stock</option>
+<option value="temporary_unavailable">Indisponible temporairement</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-on-surface-variant">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Conditional Time Picker (Simulated as open for "Indisponible temporairement") -->
+<div class="mt-stack-md hidden" id="time-picker-presets">
+<label class="block text-label-lg text-on-surface-variant mb-1">Jusqu'à quand ?</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-surface-variant text-body-md text-on-surface hover:bg-surface-container-low transition-colors">1 Heure</button>
+<button class="px-4 py-2 rounded-full border border-primary text-primary bg-primary-fixed/20 text-body-md font-medium transition-colors">18:00</button>
+<button class="px-4 py-2 rounded-full border border-surface-variant text-body-md text-on-surface hover:bg-surface-container-low transition-colors">Demain</button>
+</div>
+</div>
+</div>
+<!-- Product List -->
+<div class="space-y-stack-lg">
+<!-- Category 1 -->
+<section>
+<div class="flex items-center justify-between border-b border-surface-variant pb-2 mb-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface">Plats traditionnels</h3>
+<label class="flex items-center gap-2 cursor-pointer group">
+<span class="text-label-md text-on-surface-variant group-hover:text-primary transition-colors">Tout sélectionner</span>
+<div class="relative flex items-center">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-5 h-5 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[16px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+</label>
+</div>
+<ul class="space-y-2">
+<!-- Item 1 -->
+<li class="bg-surface-container-lowest rounded-lg p-3 border border-surface-variant flex items-center gap-4 hover:shadow-sm transition-shadow">
+<label class="relative flex items-center cursor-pointer">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-6 h-6 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[20px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</label>
+<div class="w-12 h-12 bg-surface-variant rounded-md overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A beautifully plated traditional Moroccan Couscous Royal, rich with vegetables and meat, served in a decorated clay dish. Top-down view, warm appetizing lighting, vibrant colors on a clean white restaurant table. Food photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrY73eU-OMJ4ajg53Ojm7er1q6nd8LNODwEDk9nr5UVO7lpjaZ3TILquM_aCxlKLcvpEIUUEY09miiQV8yb183P-MuokSEiYInh9yMLcFn-MN8Z9wO_QmCF7dWq3OxSysaWZBQ_Dfwa3NyQHGPzfY5Fhju-Z_S1MCvV7_hhNdF3LzcLUxFyAW1eEkABa5H2E1QJTcktiRmzNumCHLYBZ3fk-k49MBRqW4d6ufP05EkMwg2yeQM1L2R">
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start"><div class="font-title-md text-title-md text-on-surface">Couscous Royal</div><div class="text-title-md font-bold text-primary">1 500 DZD</div></div>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-label-md text-on-surface-variant">Disponible</span>
+</div>
+</div>
+</li>
+<!-- Item 2 -->
+<li class="bg-surface-container-lowest rounded-lg p-3 border border-surface-variant flex items-center gap-4 hover:shadow-sm transition-shadow">
+<label class="relative flex items-center cursor-pointer">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-6 h-6 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[20px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</label>
+<div class="w-12 h-12 bg-surface-variant rounded-md overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A steaming bowl of traditional Algerian Chorba Frik, a rich tomato-based soup with cracked wheat and herbs, served in an authentic ceramic bowl. Warm, comforting lighting, rustic wooden table background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuOuh5o53ASHEVMKA8OFdkjCbjwpl33ydbXyXmrs5GOax-xSfUbJ1sI5s2DAnUr6xPJPAPG6ZMPz_ERO5s95z1rW9fSny3ahSxEpvnm2hkAmB-0GIdmA_ltaZq020oOQR95HxhPHr2robdcLi-acXti7KQthW3fhmTdRncpq7NGPAIsPYtpYgcD5M32DXj4rFRWCA_SSYHKKoAUNT-lzm06y9BYrUxfWKvuvDFi1uZ3TxgFOAAQXXf">
+</div>
+<div class="flex-1">
+<div class="font-title-md text-title-md text-on-surface">Chorba Frik</div>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="text-label-md text-error">Rupture de stock</span>
+</div>
+</div>
+</li>
+<!-- Item 3 -->
+<li class="bg-surface-container-lowest rounded-lg p-3 border border-surface-variant flex items-center gap-4 hover:shadow-sm transition-shadow">
+<label class="relative flex items-center cursor-pointer">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-6 h-6 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[20px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</label>
+<div class="w-12 h-12 bg-surface-variant rounded-md overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A delicious Tajine Zitoun featuring tender chicken, green olives, and carrots in a rich yellow saffron sauce, presented in a traditional conical tajine pot. Bright, appetizing lighting, high-quality culinary photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc-taKI6pKZjOk7BCSsq7LcFtS16lzE_-PBQ1_mXorCceTqjF3bRGgusNujhEzRwg4X-VDysvWm7rxyVT-oWe8JgT6Shqdk4ViVOLSDAhrwOPxIhvyfbYB444t7AGNX8XXUHPue9RxZVCAg-Dbnzpylsp8YtJWivYtmVGvcswaivdBXfj0Pp_qhvss9QtL755XoeSy-iHw1h8Gobjm5z1U42bfD7RQ1L5QeC5_fD0epjnY0QzgeQh7">
+</div>
+<div class="flex-1">
+<div class="font-title-md text-title-md text-on-surface">Tajine Zitoun</div>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-label-md text-on-surface-variant">Disponible</span>
+</div>
+</div>
+</li>
+</ul>
+</section>
+<!-- Category 2 -->
+<section>
+<div class="flex items-center justify-between border-b border-surface-variant pb-2 mb-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface">Boissons &amp; Desserts</h3>
+<label class="flex items-center gap-2 cursor-pointer group">
+<span class="text-label-md text-on-surface-variant group-hover:text-primary transition-colors">Tout sélectionner</span>
+<div class="relative flex items-center">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-5 h-5 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[16px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+</label>
+</div>
+<ul class="space-y-2">
+<!-- Item 4 -->
+<li class="bg-surface-container-lowest rounded-lg p-3 border border-surface-variant flex items-center gap-4 hover:shadow-sm transition-shadow">
+<label class="relative flex items-center cursor-pointer">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-6 h-6 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[20px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</label>
+<div class="w-12 h-12 bg-surface-variant rounded-md overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Pieces of rich, golden Baklawa pastry filled with nuts and dripping with honey, arranged elegantly on a small decorative plate. Macro shot, focused lighting highlighting the flaky texture and syrupy shine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcwa5Hn7BUZobW9moFUwyzPj8ANM5380cQELWbZ3bWQjM1zg74dyQQVWx0v2-kfRN6x84LVuCOR-KqymMmS3wz8m8Dtur9zhrzw8hwkpHAbFPkS07LxouvmnLdoDaFVIOcHjesUz3hyCM7QxRuf-8xMRzt_NjnJo-SCHkV8_hcYQV8-pNnZmaLevj9o1iMKzTagfxOSuZlRcEiawDjkbc6Ps5mgdqdKfDjZePJ-Czj9DIx7udSjEvU">
+</div>
+<div class="flex-1">
+<div class="font-title-md text-title-md text-on-surface">Baklawa (2 pcs)</div>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-label-md text-on-surface-variant">Disponible</span>
+</div>
+</div>
+</li>
+<!-- Item 5 -->
+<li class="bg-surface-container-lowest rounded-lg p-3 border border-surface-variant flex items-center gap-4 hover:shadow-sm transition-shadow">
+<label class="relative flex items-center cursor-pointer">
+<input class="custom-checkbox sr-only" type="checkbox">
+<div class="w-6 h-6 border-2 border-outline rounded flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[20px] check-icon opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</label>
+<div class="w-12 h-12 bg-surface-variant rounded-md overflow-hidden flex-shrink-0">
+<div class="w-full h-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">local_drink</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="font-title-md text-title-md text-on-surface">Selecto 1L</div>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-label-md text-on-surface-variant">Disponible</span>
+</div>
+</div>
+</li>
+</ul>
+</section>
+</div>
+</main>
+<!-- Sticky Bottom Action -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-surface-variant p-4 pb-safe z-50 shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<div class="max-w-3xl mx-auto flex items-center gap-4">
+<button class="w-12 h-12 rounded-lg border-2 border-surface-variant flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">deselect</span>
+</button>
+<button class="flex-1 h-12 bg-primary text-on-primary font-title-md rounded-lg flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-colors active:scale-95 shadow-sm opacity-50 pointer-events-none" disabled="true"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">update</span>Appliquer</button>
+</div>
+</div>
+<script>
+        // Simple script to toggle time picker visibility based on status selection
+        document.getElementById('status-select').addEventListener('change', function(e) {
+            const timePicker = document.getElementById('time-picker-presets');
+            if (e.target.value === 'temporary_unavailable') {
+                timePicker.classList.remove('hidden');
+            } else {
+                timePicker.classList.add('hidden');
+            }
+        });
+    </script>
+
+
+</body></html>

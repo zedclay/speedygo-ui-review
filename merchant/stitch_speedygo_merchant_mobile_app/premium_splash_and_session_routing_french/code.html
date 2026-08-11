@@ -1,0 +1,313 @@
+<!DOCTYPE html><html class="h-full bg-background" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=390, height=844, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo Merchant Splash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f9f9ff",
+                    "surface-container-low": "#f1f3ff",
+                    "primary-container": "#2f59af",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#001946",
+                    "surface": "#f9f9ff",
+                    "secondary-fixed": "#dde1ff",
+                    "outline-variant": "#c3c6d4",
+                    "on-tertiary-container": "#c7e16d",
+                    "inverse-primary": "#b1c5ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "surface-container-highest": "#d9e2fc",
+                    "tertiary-container": "#516400",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "secondary": "#4658ac",
+                    "on-primary-container": "#c7d5ff",
+                    "primary-fixed": "#d9e2ff",
+                    "surface-variant": "#d9e2fc",
+                    "primary": "#0a4096",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "surface-container-high": "#e1e8ff",
+                    "on-secondary-fixed": "#001257",
+                    "on-background": "#121b2e",
+                    "inverse-surface": "#273044",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#24388b",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "tertiary-fixed": "#d3ee78",
+                    "surface-container": "#e9edff",
+                    "inverse-on-surface": "#edf0ff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#121b2e",
+                    "surface-tint": "#315bb1",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "outline": "#747783",
+                    "secondary-container": "#94a6ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary": "#3c4b00",
+                    "surface-dim": "#d1daf4",
+                    "on-surface-variant": "#434652",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "deep-blue-start": "#162B7F",
+                    "deep-blue-end": "#2F59AF"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "16px",
+                    "stack-md": "12px",
+                    "inset-squish": "12px 16px",
+                    "stack-sm": "4px",
+                    "inset-square": "16px",
+                    "base": "8px",
+                    "stack-lg": "24px",
+                    "margin-horizontal": "16px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "number-xl": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow: hidden;
+            background-color: #162B7F;
+        }
+
+        @keyframes entrance {
+            from {
+                opacity: 0;
+                transform: scale(0.96);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .animate-entrance {
+            animation: entrance 400ms ease-out forwards;
+        }
+
+        .spinner-ring {
+            animation: rotate 1.4s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .spinner-path {
+            stroke-dasharray: 80, 200;
+            stroke-dashoffset: 0;
+            animation: dash 1.5s ease-in-out infinite;
+        }
+
+        @keyframes dash {
+            0% { stroke-dasharray: 1, 200; stroke-dashoffset: 0; }
+            50% { stroke-dasharray: 89, 200; stroke-dashoffset: -35; }
+            100% { stroke-dasharray: 89, 200; stroke-dashoffset: -124; }
+        }
+    </style>
+</head>
+<body class="flex flex-col h-[844px] w-[390px] mx-auto relative shadow-2xl overflow-hidden">
+<!-- Background Shader -->
+<!-- STITCH_SHADER_START:ANIMATION_29 class="absolute inset-0 w-full h-full" -->
+<div class="absolute inset-0 w-full h-full" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_29" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_29');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+
+varying vec2 v_texCoord;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Base gradient colors extracted from project requirements
+    vec3 deepBlue = vec3(0.086, 0.169, 0.498); // #162B7F
+    vec3 primaryBlue = vec3(0.184, 0.349, 0.686); // #2F59AF
+    
+    // Create a smooth vertical gradient
+    vec3 color = mix(deepBlue, primaryBlue, uv.y);
+    
+    // Subtle mobility motif: Thin curved lines representing routes
+    float line = 0.0;
+    
+    // Route 1
+    float curve1 = 0.5 + 0.2 * sin(uv.x * 3.0 + u_time * 0.2);
+    line += smoothstep(0.002, 0.0, abs(uv.y - curve1)) * 0.05;
+    
+    // Route 2
+    float curve2 = 0.3 + 0.1 * cos(uv.x * 5.0 - u_time * 0.15);
+    line += smoothstep(0.002, 0.0, abs(uv.y - curve2)) * 0.03;
+    
+    // Abstract nodes (dots) at line intersections or points
+    float node = 0.0;
+    vec2 nodePos1 = vec2(0.2, 0.5 + 0.2 * sin(0.2 * 3.0 + u_time * 0.2));
+    node += smoothstep(0.01, 0.005, distance(uv, nodePos1)) * 0.1;
+    
+    // Lime green accent on one route endpoint (#BBD562)
+    vec3 limeGreen = vec3(0.733, 0.835, 0.384);
+    vec2 nodePos2 = vec2(0.8, 0.3 + 0.1 * cos(0.8 * 5.0 - u_time * 0.15));
+    float limeNode = smoothstep(0.012, 0.006, distance(uv, nodePos2));
+    
+    color += line;
+    color += node;
+    color = mix(color, limeGreen, limeNode * 0.4);
+    
+    gl_FragColor = vec4(color, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_29 -->
+<div class="relative z-10 flex flex-col h-full w-full">
+<!-- Central Brand Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-gutter text-center">
+<div class="animate-entrance">
+<div class="mb-stack-lg flex justify-center">
+<img alt="SpeedyGo Merchant Logo" class="w-[100px] h-auto object-contain drop-shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe1X1OxXMdLoH7eQ7mKfhF-SM1_xmUuNuHeXAiJFscIc5F4j31IKY9A5n69S5QisNEWWkBFsiKc4wcUucRKHnyuvcjsR3N-IYJY-nU82odcjcDgjXXVirrNQEuvpVo4IiupFT6TG5Neu__Sf1u8tekZ5eQc3okUaFkXaFN3ZO2xqJZCHlpVF_a3A7LSJUrErriq_p0rdwPdi84c24UqlwP-nLAwWBcpUJzoj2yuwreGuobMnnEk-NYIO5UutafK7GIiA">
+</div>
+<h1 class="text-white font-headline-lg text-[28px] leading-tight mb-2 tracking-tight">
+                SpeedyGo Merchant
+            </h1>
+<p class="text-white opacity-80 font-body-lg">
+                Gérez votre activité, simplement.
+            </p>
+</div>
+</div>
+<!-- Loading Area -->
+<div class="h-1/3 flex flex-col items-center justify-start pt-base">
+<div class="relative w-12 h-12 mb-stack-md">
+<!-- Material 3 Styled Circular Progress -->
+<svg class="spinner-ring w-full h-full" viewBox="22 22 44 44">
+<circle class="spinner-path" cx="44" cy="44" fill="none" r="20" stroke="#c7e16d" stroke-linecap="round" stroke-width="4"></circle>
+</svg>
+</div>
+<span class="text-white opacity-75 font-label-lg" id="loading-text">
+            Vérification de votre espace marchand...
+        </span>
+</div>
+<!-- Footer Trust Statement -->
+<footer class="pb-10 flex flex-col items-center">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-[14px] text-white opacity-60">verified_user</span>
+<p class="text-white opacity-60 font-label-md">
+                Conçu pour les commerçants en Algérie
+            </p>
+</div>
+<!-- Safe Area Spacer -->
+<div class="h-2"></div>
+</footer>
+</div>
+</body></html>

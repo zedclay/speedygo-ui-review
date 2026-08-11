@@ -1,0 +1,295 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Détails de la demande - SpeedyGo</title>
+<!-- Google Fonts: Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed": "#dde1ff",
+                        "inverse-primary": "#b1c5ff",
+                        "on-primary": "#ffffff",
+                        "outline": "#747783",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-primary-fixed": "#001946",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-container": "#c7d5ff",
+                        "surface": "#faf8ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eeedf5",
+                        "primary-container": "#2f59af",
+                        "tertiary": "#3c4b00",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-secondary-container": "#24388b",
+                        "surface-bright": "#faf8ff",
+                        "primary": "#0a4096",
+                        "on-secondary-fixed": "#001257",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "secondary": "#4658ac",
+                        "tertiary-container": "#516400",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-surface-variant": "#434652",
+                        "background": "#faf8ff",
+                        "surface-tint": "#315bb1",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-background": "#1a1b21",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#94a6ff",
+                        "on-surface": "#1a1b21",
+                        "inverse-on-surface": "#f0f0f8",
+                        "surface-container-low": "#f3f3fb",
+                        "outline-variant": "#c3c6d4",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2f3036",
+                        "surface-dim": "#dad9e1",
+                        "surface-variant": "#e2e2ea",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-container-highest": "#e2e2ea",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-high": "#e8e7ef"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "touch-target": "48px",
+                        "stack-md": "16px",
+                        "edge-margin": "16px",
+                        "gutter": "12px",
+                        "unit": "4px",
+                        "stack-lg": "24px",
+                        "stack-sm": "8px"
+                    },
+                    fontFamily: {
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    fontSize: {
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar { width: 0px; background: transparent; }
+        
+        /* Progress bar animation */
+        @keyframes drain {
+            from { width: 100%; }
+            to { width: 0%; }
+        }
+        .animate-drain {
+            animation: drain 22s linear forwards;
+        }
+
+        /* Ambient map overlay gradient */
+        .map-gradient {
+            background: linear-gradient(to top, rgba(250, 248, 255, 1) 0%, rgba(250, 248, 255, 0) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-[#dbdbdb] flex justify-center items-center min-h-screen">
+<!-- Mobile Device Simulator Container -->
+<div class="relative w-full max-w-[390px] h-[884px] sm:h-[844px] bg-surface overflow-hidden flex flex-col shadow-2xl sm:rounded-[40px] sm:border-[8px] border-inverse-surface">
+<!-- Status Bar Placeholder (Visual only) -->
+<div class="h-12 w-full flex justify-between items-center px-6 text-on-surface text-sm font-medium z-50 bg-surface/80 backdrop-blur-sm">
+<span class="">09:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-symbols-outlined text-[16px] !font-bold" style="font-variation-settings: 'FILL' 1;">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-[16px] !font-bold" style="font-variation-settings: 'FILL' 1;">wifi</span>
+<span class="material-symbols-outlined text-[16px] !font-bold" style="font-variation-settings: 'FILL' 1;">battery_full</span>
+</div>
+</div>
+<!-- Header / Nav (TopAppBar variant) -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target shrink-0 z-40 bg-surface">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high active:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-headline-sm-mobile font-headline-sm text-on-surface">Détails de la course</h1>
+<div class="w-10 h-10 flex justify-end items-center">
+<!-- Empty space for symmetry -->
+</div>
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 overflow-y-auto pb-[100px] relative">
+<!-- Map Context Area -->
+<div class="relative w-full h-[220px] bg-surface-container -mt-2" data-alt="A stylized, high-contrast digital map showing a delivery route in an urban area. The map uses a light-mode aesthetic with clean white and light grey roads, punctuated by a vibrant primary blue route line and lime green destination marker. The design is modern, tactical, and highly legible, suitable for a professional logistics application, rendered with a slight isometric depth." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOp8glTg8hh7wNgT3RqU7-Y53_l8Ekw7fXEI1BYMp3hNOuY82wHgtTXOifBGOoo5l3oZMFgz3FPX1QJ6ojdTKhZoBOvOqD-2-GaAtRZgd0fr87KnVxhBuL7EmzET0TqHoVzXnTWQfI8rgIQ3B8r5NUAZl1pvpYPvfporzVPvnkC7JTcw1iz5CRcFNkB5e5Gpq_hoZ8P-cK9SXpUzw9gj7XoNFHnM_xuC5nOHxCS4hIQw5tFBaNy7Yf')">
+<!-- Fade to content gradient -->
+<div class="absolute bottom-0 left-0 right-0 h-24 map-gradient z-10"></div>
+</div>
+<!-- Content Container (Pulled up over map) -->
+<div class="relative z-20 -mt-16 px-edge-margin flex flex-col gap-4">
+<!-- Countdown Banner (Urgency) -->
+<div class="rounded-2xl p-4 flex flex-col items-center justify-center border shadow-lg relative overflow-hidden bg-surface-container-high"><div class="absolute inset-0 bg-primary/5 animate-pulse"></div><span class="text-label-md font-label-md text-primary uppercase tracking-[0.1em] z-10 relative">Temps pour répondre</span><div class="flex items-center gap-2 mt-1 z-10 relative"><span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">timer</span><span class="text-price-display font-price-display text-primary font-extrabold tracking-tight" id="countdown-timer">00:45</span></div><div class="absolute bottom-0 left-0 h-1.5 bg-primary animate-drain" style="animation-duration: 45s;"></div></div>
+<!-- Route Stepper (Level 1 Card) -->
+<div class="bg-surface-container-lowest rounded-[20px] p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-surface-container">
+<div class="flex justify-between items-end mb-6">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Itinéraire</h2>
+<div class="bg-surface-container-high px-2.5 py-1 rounded-lg flex items-center gap-1.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">route</span>
+<span class="text-label-md font-label-md text-on-surface-variant font-bold">7.2 km total</span>
+</div>
+</div>
+<div class="relative pl-7">
+<!-- Vertical Dashed Line -->
+<div class="absolute left-2.5 top-5 bottom-10 w-0.5 border-l-2 border-dashed border-outline-variant/60"></div>
+<!-- Pickup Node -->
+<div class="mb-7 relative">
+<!-- Node Icon -->
+<div class="absolute -left-7 top-0.5 w-[22px] h-[22px] rounded-full bg-primary flex items-center justify-center shadow-sm z-10">
+<div class="w-2 h-2 rounded-full bg-on-primary"></div>
+</div>
+<div class="flex justify-between items-start gap-2">
+<div class="flex-1">
+<span class="text-label-md font-label-md text-primary font-bold uppercase tracking-wider block mb-0.5">Retrait</span>
+<h3 class="text-body-lg font-body-lg font-bold text-on-surface leading-tight">Dar El Benna</h3>
+<p class="text-label-md font-label-md text-on-surface-variant mt-1 leading-snug">Boulevard Larbi Tebessi, Sidi Bel Abbès</p>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<div class="bg-primary/10 text-primary px-2.5 py-1 rounded-md text-label-lg font-label-lg">8 min</div>
+<span class="text-label-md font-label-md text-on-surface-variant mt-1">Retrait</span>
+</div>
+</div>
+</div>
+<!-- Dropoff Node -->
+<div class="relative">
+<!-- Node Icon -->
+<div class="absolute -left-7 top-0.5 w-[22px] h-[22px] rounded-full bg-tertiary-fixed flex items-center justify-center shadow-sm z-10">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-[14px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex justify-between items-start gap-2">
+<div class="flex-1">
+<span class="text-label-md font-label-md text-tertiary-container font-bold uppercase tracking-wider block mb-0.5">Livraison</span>
+<h3 class="text-body-lg font-body-lg font-bold text-on-surface leading-tight">Zone Cité El Salem</h3>
+<div class="flex items-center gap-1 mt-1 bg-surface-container-high w-fit px-2 py-0.5 rounded text-on-surface-variant">
+<span class="material-symbols-outlined text-[12px]">visibility_off</span>
+<p class="text-[11px] font-label-md uppercase tracking-wider font-semibold">Adresse exacte affichée après acceptation</p>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<div class="bg-tertiary-fixed/60 text-on-tertiary-fixed-variant px-2.5 py-1 rounded-md text-label-lg font-label-lg">14 min</div>
+<span class="text-label-md font-label-md text-on-surface-variant mt-1">4.8 km</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Constraints & Details (Bento Grid) -->
+<div class="grid grid-cols-2 gap-3 mb-6">
+<!-- Cash Collection (Hero Card) -->
+<div class="col-span-2 bg-[#F2F8EE] border border-[#d2eabf] rounded-[20px] p-4 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-[#E5F3DB] flex items-center justify-center text-[#2e5d12]">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div>
+<span class="text-label-md font-label-md text-[#4a6b33] block mb-0.5 font-bold">À encaisser (Espèces / Paiement à la livraison)</span>
+<span class="text-headline-md font-headline-md text-[#1d3d0a] font-extrabold">2,450 DZD</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[#89b968]">info</span>
+</div>
+<!-- Order ID -->
+<div class="bg-surface-container-lowest border border-surface-container rounded-2xl p-4 flex flex-col justify-between min-h-[96px] shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<div>
+<span class="text-[11px] font-label-md text-on-surface-variant uppercase tracking-wider block">Commande</span>
+<span class="text-label-lg font-label-lg text-on-surface font-bold">#SG-260803</span>
+</div>
+</div>
+<!-- Prep Time -->
+<div class="bg-surface-container-lowest border border-surface-container rounded-2xl p-4 flex flex-col justify-between min-h-[96px] shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-[18px]">restaurant</span>
+</div>
+<div>
+<span class="text-[11px] font-label-md text-on-surface-variant uppercase tracking-wider block">Préparation</span>
+<span class="text-label-lg font-label-lg text-on-surface font-bold">~ 10 min rest.</span>
+</div>
+</div>
+</div>
+<!-- Bottom spacing element for scroll clearance -->
+<div class="h-6"></div>
+</div>
+</main>
+<!-- Sticky Actions (Decision Footer) -->
+<div class="absolute bottom-0 left-0 right-0 bg-surface/95 backdrop-blur-xl border-t border-surface-container px-edge-margin py-4 pb-8 sm:pb-6 shadow-[0_-8px_30px_rgba(0,0,0,0.06)] z-50 flex gap-3">
+<button class="h-[64px] shrink-0 border-2 border-outline-variant text-on-surface-variant rounded-[16px] flex items-center justify-center active:bg-surface-container-highest active:scale-95 transition-all focus:outline-none focus:ring-2 focus:ring-primary/50 px-6"><span class="text-label-lg font-bold">Refuser</span></button>
+<button class="flex-1 h-[64px] bg-primary text-on-primary rounded-[16px] flex items-center justify-center gap-2 active:scale-[0.98] transition-all shadow-[0_8px_20px_rgba(10,64,150,0.3)] hover:bg-primary/90 focus:outline-none focus:ring-4 focus:ring-primary-container/50 overflow-hidden relative group">
+<!-- Subtle highlight sweep -->
+<div class="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite]"></div>
+<span class="text-headline-sm font-headline-sm font-bold z-10">Accepter la course</span>
+<span class="material-symbols-outlined text-[24px] z-10" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</button>
+</div>
+</div>
+<!-- Minimal JS for countdown visual effect (simulation) -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const timerElement = document.getElementById('countdown-timer');
+            let secondsLeft = 22;
+
+            const interval = setInterval(() => {
+                secondsLeft--;
+                if (secondsLeft < 0) {
+                    clearInterval(interval);
+                    timerElement.textContent = "00:00";
+                    // Here you would typically trigger a timeout state
+                } else {
+                    const formattedSeconds = secondsLeft < 10 ? `0${secondsLeft}` : secondsLeft;
+                    timerElement.textContent = `00:${formattedSeconds}`;
+                }
+            }, 1000);
+        });
+    </script>
+<style>
+        @keyframes shimmer {
+            100% { transform: translateX(100%); }
+        }
+    </style>
+
+
+</body></html>

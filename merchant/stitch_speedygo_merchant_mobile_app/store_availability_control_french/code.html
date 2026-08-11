@@ -1,0 +1,313 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - État du magasin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#edf0ff",
+                    "on-secondary-container": "#24388b",
+                    "outline-variant": "#c3c6d4",
+                    "inverse-surface": "#273044",
+                    "tertiary-container": "#516400",
+                    "surface-tint": "#315bb1",
+                    "secondary": "#4658ac",
+                    "primary-container": "#2f59af",
+                    "surface-container-low": "#f1f3ff",
+                    "surface-bright": "#f9f9ff",
+                    "surface-container-highest": "#d9e2fc",
+                    "secondary-fixed": "#dde1ff",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-tertiary-fixed": "#171e00",
+                    "surface": "#f9f9ff",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-surface-variant": "#434652",
+                    "error-container": "#ffdad6",
+                    "primary": "#0a4096",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#d9e2fc",
+                    "on-background": "#121b2e",
+                    "surface-dim": "#d1daf4",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "background": "#f9f9ff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#b1c5ff",
+                    "surface-container": "#e9edff",
+                    "tertiary-fixed": "#d3ee78",
+                    "tertiary": "#3c4b00",
+                    "on-primary-fixed": "#001946",
+                    "surface-container-high": "#e1e8ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "secondary-container": "#94a6ff",
+                    "on-secondary-fixed": "#001257",
+                    "outline": "#747783",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "on-surface": "#121b2e",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#c7d5ff",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "24px",
+                    "margin-horizontal": "16px",
+                    "gutter": "16px",
+                    "inset-square": "16px",
+                    "base": "8px",
+                    "stack-sm": "4px",
+                    "stack-md": "12px",
+                    "inset-squish": "12px 16px"
+            },
+            "fontFamily": {
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "number-xl": ["Inter"],
+                    "title-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            user-select: none;
+        }
+        body {
+            background-color: #F7F9FC;
+            font-family: 'Inter', sans-serif;
+        }
+        .status-switch-container {
+            position: relative;
+            background: #E2E8F0;
+            border-radius: 9999px;
+            padding: 4px;
+            display: flex;
+            width: 100%;
+        }
+        .status-switch-btn {
+            flex: 1;
+            padding: 12px 0;
+            text-align: center;
+            z-index: 10;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 700;
+        }
+        .status-switch-active-bg {
+            position: absolute;
+            top: 4px;
+            bottom: 4px;
+            width: calc(50% - 4px);
+            border-radius: 9999px;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .active-open .status-switch-active-bg {
+            transform: translateX(0);
+            background: #d3ee78; /* tertiary-fixed */
+        }
+        .active-closed .status-switch-active-bg {
+            transform: translateX(100%);
+            background: #ba1a1a; /* error */
+        }
+        .active-open .btn-open { color: #171e00; }
+        .active-open .btn-closed { color: #434652; }
+        .active-closed .btn-open { color: #434652; }
+        .active-closed .btn-closed { color: #ffffff; }
+
+        /* Elevation utility from style guidance */
+        .card-elevation {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface pb-32">
+<!-- Top App Bar -->
+<header class="bg-surface shadow-sm w-full top-0 sticky z-50 flex justify-between items-center px-margin-horizontal h-14">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform p-1">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary font-bold">État du magasin</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">FR</span>
+<span class="material-symbols-outlined text-on-surface-variant">language</span>
+</div>
+</header>
+<main class="max-w-md mx-auto px-margin-horizontal pt-stack-lg space-y-stack-lg">
+<!-- Store Info & Identity -->
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-md text-label-md text-outline tracking-wider uppercase">Établissement</p>
+<h2 class="font-headline-md text-headline-md text-on-surface">Dar El Benna</h2>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-primary text-[18px]">account_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Propriétaire: Amine Bensaïd</span>
+</div>
+</div>
+<div class="w-16 h-16 rounded-xl bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-[32px]">storefront</span>
+</div>
+</div>
+<!-- Status Header - Large Segmented Control -->
+<section class="space-y-stack-md">
+<div class="status-switch-container active-open" id="mainStatusToggle">
+<div class="status-switch-active-bg"></div>
+<button class="status-switch-btn btn-open font-label-lg text-label-lg relative z-20" onclick="toggleStatus('open')">OUVERT</button>
+<button class="status-switch-btn btn-closed font-label-lg text-label-lg relative z-20" onclick="toggleStatus('closed')">FERMÉ</button>
+</div>
+<!-- Impact Summary Banner -->
+<div class="bg-tertiary-fixed/30 border border-tertiary-fixed-dim rounded-xl p-4 flex gap-3 animate-in fade-in slide-in-from-top-1" id="statusBanner">
+<span class="material-symbols-outlined text-tertiary" id="bannerIcon">check_circle</span>
+<div>
+<p class="font-title-md text-title-md text-tertiary" id="bannerTitle">Magasin en ligne</p>
+<p class="font-body-md text-body-md text-on-tertiary-fixed-variant" id="bannerDesc">Les clients peuvent passer commande et voir votre menu normalement.</p>
+</div>
+</div>
+</section>
+<!-- Active Orders Warning Card -->
+<section class="bg-surface-container-lowest rounded-xl p-4 card-elevation border border-outline-variant/30 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant">list_alt</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">6 commandes en cours</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">ID Session: #SG-260803-1842</p>
+</div>
+</div>
+<button class="bg-surface-container-high p-2 rounded-full active:scale-90 transition-all">
+<span class="material-symbols-outlined text-primary">chevron_right</span>
+</button>
+</section>
+<!-- Current Hours & Temporary Closure Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Today's Schedule -->
+<div class="bg-surface-container rounded-xl p-4 flex flex-col justify-between min-h-[120px]">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">schedule</span>
+<p class="font-label-lg text-label-lg text-on-surface-variant uppercase">Aujourd'hui</p>
+</div>
+<p class="font-headline-md text-headline-md text-primary">08:00 - 22:00</p>
+</div>
+<button class="text-primary font-label-lg text-label-lg flex items-center gap-1 mt-2">
+                    Modifier <span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+<!-- Temporary Closure Tool -->
+<div class="bg-surface-container-highest rounded-xl p-4 flex flex-col justify-between min-h-[120px]">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">pause_circle</span>
+<p class="font-label-lg text-label-lg text-on-surface-variant uppercase">Pause rapide</p>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Fermer temporairement pour un rush en cuisine.</p>
+</div>
+<div class="flex gap-2 mt-3">
+<button class="flex-1 bg-surface-container-lowest py-2 rounded-lg font-label-md text-label-md border border-outline-variant active:scale-95 transition-all">30 MIN</button>
+<button class="flex-1 bg-surface-container-lowest py-2 rounded-lg font-label-md text-label-md border border-outline-variant active:scale-95 transition-all">1 HEURE</button>
+</div>
+</div>
+</section>
+<!-- Warning Section for Closing -->
+<div class="hidden bg-error-container/20 border-l-4 border-error p-4 rounded-r-xl" id="closeWarning">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-error">warning</span>
+<div>
+<p class="font-label-lg text-label-lg text-error font-bold uppercase">Attention : Fermeture immédiate</p>
+<p class="font-body-md text-body-md text-on-error-container">Toutes les nouvelles commandes seront rejetées. Vous devez toujours traiter les 6 commandes actives.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest px-4 py-4 shadow-[0_-4px_12px_rgba(0,0,0,0.05)] z-50">
+<div class="max-w-md mx-auto">
+<button class="w-full h-14 bg-primary text-white rounded-xl font-title-md text-title-md font-bold active:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">save</span>
+                Enregistrer les modifications
+            </button>
+<p class="text-center font-label-md text-label-md text-outline mt-3">Dernière mise à jour: Il y a 5 min</p>
+</div>
+</div>
+<!-- Navigation Shell Placeholder (Suppressed on Task-Focused Screens as per Rule) -->
+<!-- Not rendering BottomNavBar here because this is a specific management task screen with a back button and sticky save. -->
+<script>
+        function toggleStatus(status) {
+            const toggle = document.getElementById('mainStatusToggle');
+            const banner = document.getElementById('statusBanner');
+            const bannerIcon = document.getElementById('bannerIcon');
+            const bannerTitle = document.getElementById('bannerTitle');
+            const bannerDesc = document.getElementById('bannerDesc');
+            const closeWarning = document.getElementById('closeWarning');
+
+            if (status === 'open') {
+                toggle.classList.remove('active-closed');
+                toggle.classList.add('active-open');
+                
+                banner.className = "bg-tertiary-fixed/30 border border-tertiary-fixed-dim rounded-xl p-4 flex gap-3";
+                bannerIcon.innerText = "check_circle";
+                bannerIcon.className = "material-symbols-outlined text-tertiary";
+                bannerTitle.innerText = "Magasin en ligne";
+                bannerTitle.className = "font-title-md text-title-md text-tertiary";
+                bannerDesc.innerText = "Les clients peuvent passer commande et voir votre menu normalement.";
+                bannerDesc.className = "font-body-md text-body-md text-on-tertiary-fixed-variant";
+                
+                closeWarning.classList.add('hidden');
+            } else {
+                toggle.classList.remove('active-open');
+                toggle.classList.add('active-closed');
+                
+                banner.className = "bg-error-container/30 border border-error-container rounded-xl p-4 flex gap-3";
+                bannerIcon.innerText = "do_not_disturb_on";
+                bannerIcon.className = "material-symbols-outlined text-error";
+                bannerTitle.innerText = "Magasin hors ligne";
+                bannerTitle.className = "font-title-md text-title-md text-error";
+                bannerDesc.innerText = "Votre magasin n'apparaîtra plus sur l'application SpeedyGo pour le moment.";
+                bannerDesc.className = "font-body-md text-body-md text-on-error-container";
+                
+                closeWarning.classList.remove('hidden');
+            }
+        }
+    </script>
+</body></html>

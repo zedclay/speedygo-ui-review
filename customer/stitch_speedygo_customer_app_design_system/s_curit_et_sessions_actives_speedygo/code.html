@@ -1,0 +1,258 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Sécurité</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .safe-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#001257",
+                        "on-background": "#121b2e",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-bright": "#f9f9ff",
+                        "outline-variant": "#c3c6d4",
+                        "on-primary-container": "#c7d5ff",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-dim": "#d1daf4",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface-variant": "#434652",
+                        "primary-container": "#2f59af",
+                        "on-primary-fixed": "#001946",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container": "#e9edff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#24388b",
+                        "background": "#f9f9ff",
+                        "secondary-fixed": "#dde1ff",
+                        "surface-container-high": "#e1e8ff",
+                        "tertiary": "#3c4b00",
+                        "secondary-container": "#94a6ff",
+                        "tertiary-container": "#516400",
+                        "primary-fixed": "#d9e2ff",
+                        "on-surface": "#121b2e",
+                        "outline": "#747783",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-container-low": "#f1f3ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-variant": "#d9e2fc",
+                        "surface": "#f9f9ff",
+                        "secondary": "#4658ac",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#273044",
+                        "on-secondary": "#ffffff",
+                        "primary": "#0a4096"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter-mobile": "12px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "base": "8px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "margin-mobile": "16px",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top App Bar -->
+<header class="bg-surface dark:bg-surface-dim transition-shadow duration-300 shadow-sm w-full top-0 sticky z-50">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform hover:bg-surface-container-low p-2 rounded-full text-on-surface">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">Sécurité</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A close-up studio portrait of a professional-looking Algerian man in his 30s with a friendly smile, clean-cut beard, wearing a modern blue polo shirt. The lighting is soft and high-key, reflecting a premium corporate light-mode aesthetic. High resolution, professional photography style with a blurred minimalist office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLQUyxFnPigFvOYy89Yd9_ZCGfYU_ksaDw2Z5l3-UmswlBqiRd-DoZWMrSjHj-NHrydr4-icIIYbc7T3qVinOsZ1-KNwtFM_J7RAl1-zg0glWgsCUqVLFcT15K7UOKcvWpXPieRH3swEg6rUC3o8ACeF5ge8TwD1Src_4TeNwwNcMENS3B68Mt2gU9BZEDRb-RBXMwWyVz5m-kd0FZCJ61S7oXMX7vqekL0V96-oi0yGlkBn0hJKn_">
+</div>
+</div>
+</header>
+<main class="px-margin-mobile pt-lg space-y-lg max-w-2xl mx-auto pb-safe">
+<!-- Security Guidance Card -->
+<section class="relative overflow-hidden rounded-xl bg-primary-container p-lg text-on-primary-container shadow-lg group" style="transform: scale(1);">
+
+<div class="relative z-10">
+<div class="flex items-center gap-sm mb-sm">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h2 class="font-title-md text-title-md">Conseils de sécurité</h2>
+</div>
+<p class="font-body-md text-body-md opacity-90 leading-relaxed">
+                    Protégez votre compte SpeedyGo en activant la double authentification et en ne partageant jamais vos codes de validation reçus par SMS.
+                </p>
+<button class="mt-md flex items-center gap-xs font-label-lg text-label-lg text-on-primary-container hover:underline">
+                    En savoir plus
+                    <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Account Information Section -->
+<section>
+<h3 class="font-label-lg text-label-lg text-outline uppercase tracking-wider mb-md">Informations de compte</h3>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex items-center justify-between shadow-sm" style="transform: scale(1);">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">smartphone</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Numéro vérifié</p>
+<p class="font-title-md text-title-md text-on-surface">+213 555 12 34 56</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</section>
+<!-- Active Sessions Section -->
+<section class="space-y-md">
+<h3 class="font-label-lg text-label-lg text-outline uppercase tracking-wider">Sessions actives</h3>
+<div class="space-y-sm">
+<!-- Current Device -->
+<div class="bg-surface-container-lowest rounded-xl border-2 border-primary-container p-md flex flex-col gap-sm shadow-sm relative overflow-hidden" style="transform: scale(1);">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">phone_android</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Cet appareil (Android)</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Sidi Bel Abbès — Actif maintenant</p>
+</div>
+</div>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full">COURANT</span>
+</div>
+</div>
+<!-- Another Device -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex items-center justify-between shadow-sm" style="transform: scale(1);">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-outline">laptop_mac</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Samsung Galaxy S21</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Alger — Il y a 2 jours</p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors p-2">
+<span class="material-symbols-outlined">logout</span>
+</button>
+</div>
+</div>
+<!-- Secondary Action -->
+<button class="w-full mt-base flex items-center justify-center gap-sm p-4 rounded-xl border border-primary text-primary font-title-md text-title-md hover:bg-surface-container-low transition-colors active:scale-[0.98]" style="transform: scale(1);">
+<span class="material-symbols-outlined">no_accounts</span>
+                Se déconnecter des autres sessions
+            </button>
+</section>
+<!-- Help Link -->
+<div class="pt-md text-center">
+<a class="inline-flex items-center gap-sm font-label-lg text-label-lg text-error hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[20px]">report_problem</span>
+                Signaler une activité suspecte
+            </a>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+
+<script>
+        // Simple micro-interaction for active session cards
+        document.querySelectorAll('button, .rounded-xl').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                if(el.classList.contains('active:scale-95') || el.classList.contains('active:scale-90')) return;
+                el.style.transform = 'scale(0.99)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+
+        // Sticky header shadow logic
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('shadow-sm');
+            }
+        });
+    </script>
+
+
+</body></html>

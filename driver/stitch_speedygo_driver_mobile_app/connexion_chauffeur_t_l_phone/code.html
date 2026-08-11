@@ -1,0 +1,235 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Login</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "secondary-container": "#94a6ff",
+                        "primary": "#0a4096",
+                        "surface-bright": "#faf8ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001946",
+                        "surface-container-high": "#e8e7ef",
+                        "surface-variant": "#e2e2ea",
+                        "on-secondary-container": "#24388b",
+                        "inverse-on-surface": "#f0f0f8",
+                        "secondary": "#4658ac",
+                        "secondary-fixed": "#dde1ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f3f3fb",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface-variant": "#434652",
+                        "primary-fixed": "#d9e2ff",
+                        "background": "#faf8ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "primary-container": "#2f59af",
+                        "on-error": "#ffffff",
+                        "surface": "#faf8ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-dim": "#dad9e1",
+                        "tertiary-container": "#516400",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "surface-tint": "#315bb1",
+                        "surface-container-highest": "#e2e2ea",
+                        "on-primary-container": "#c7d5ff",
+                        "error-container": "#ffdad6",
+                        "outline": "#747783",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container": "#eeedf5",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "inverse-surface": "#2f3036",
+                        "tertiary": "#3c4b00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1a1b21",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1a1b21",
+                        "on-secondary-fixed": "#001257",
+                        "brand-deep-blue": "#162B7F" // Added custom color from prompt
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "edge-margin": "16px",
+                        "unit": "4px",
+                        "touch-target": "48px",
+                        "gutter": "12px",
+                        "stack-lg": "24px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        
+                        // Mobile Variants
+                        "headline-md-mobile": ["20px", { "lineHeight": "26px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm-mobile": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+                        "label-lg-mobile": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-md-mobile": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for a cleaner app feel */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+        body {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Custom input focus ring to match brand */
+        .phone-input:focus-within {
+            border-color: #2F59AF;
+            box-shadow: 0 0 0 1px #2F59AF;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface h-screen w-full flex flex-col font-body-md md:w-[390px] md:mx-auto md:border-x md:border-outline-variant relative overflow-hidden">
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col px-edge-margin pt-12 pb-6 relative z-10">
+<!-- Top Section: Logo & Header -->
+<div class="flex flex-col items-center text-center mt-8 mb-12">
+<!-- Logo -->
+<div class="w-48 h-auto mb-stack-lg flex justify-center items-center">
+<img alt="SpeedyGo Logo" class="w-full h-full object-contain drop-shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH3dbHYkW1kTwnHoS27bPEX27zNAlrql8m6G5hKbTuYjaC_h9LPaQkayLtDEcxwZ3PnWdNxJtqCTlvI--gBiSdK9H2w6LDmBBfSjY80N5k763fWcE6ujiPos2bsouw_pVv4zgkJQZ6PiKY11uAmLjIvJH4CKvJKRp9nusfIEO4CaMivm3QSuozVEZ687TTnf4pXr5XwhUWK9onkNWnowy4HRnYwC3CmrWil5Vs2u3gApIMjLw11oaOBW4B0Guf4k-Hqw">
+</div>
+<!-- Titles -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-brand-deep-blue mb-stack-sm">Bienvenue chez SpeedyGo Livreur</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[280px]">
+                Entrez votre numéro de téléphone pour continuer
+            </p>
+</div>
+<!-- Input Section -->
+<div class="flex flex-col w-full max-w-sm mx-auto flex-1">
+<label class="font-label-lg-mobile text-label-lg-mobile md:font-label-lg md:text-label-lg text-on-surface mb-unit block" for="phone-input">
+                Numéro de téléphone
+            </label>
+<!-- Phone Input Field Container -->
+<div class="phone-input flex items-center bg-surface-container-lowest border-1.5 border-outline-variant rounded-lg h-[56px] px-4 transition-all duration-200">
+<!-- Country Code (Fixed) -->
+<div class="flex items-center space-x-2 border-r border-outline-variant pr-3 mr-3 select-none">
+<span class="text-xl">🇩🇿</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">+213</span>
+</div>
+<!-- Number Input -->
+<input autocomplete="tel-local" class="flex-1 bg-transparent border-none p-0 font-body-lg text-body-lg text-on-surface placeholder:text-outline focus:ring-0 focus:outline-none" id="phone-input" inputmode="numeric" pattern="[0-9]*" placeholder="555 31 84 26" type="tel" value="555 31 84 26">
+</div>
+<!-- Spacer to push button and text to bottom -->
+<div class="flex-1"></div>
+<!-- Bottom Section: Privacy & Button -->
+<div class="flex flex-col gap-stack-md mt-auto pt-4">
+<!-- Privacy Disclaimer -->
+<p class="font-label-md-mobile text-label-md-mobile md:font-label-md md:text-label-md text-center text-outline px-4">
+                    En continuant, vous acceptez nos <a class="text-primary underline decoration-primary/30 underline-offset-2" href="#">conditions d'utilisation</a>.
+                </p>
+<!-- Primary Action Button -->
+<button class="w-full h-touch-target bg-primary-container text-on-primary-container rounded-lg flex items-center justify-center gap-2 active:scale-[0.98] transition-transform duration-150 shadow-md disabled:opacity-50 disabled:cursor-not-allowed opacity-50 pointer-events-none" id="next-button" type="button">
+<span class="font-label-lg-mobile text-label-lg-mobile md:font-label-lg md:text-label-lg font-bold">Suivant</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Subtle Background Elements for depth (Brand colors) -->
+<div class="absolute top-[-10%] left-[-20%] w-[150%] h-[50%] bg-gradient-to-b from-primary-fixed/20 to-transparent rounded-full blur-[80px] -z-10 pointer-events-none"></div>
+<script>
+        // Simple interaction for the button and input validation
+        document.addEventListener('DOMContentLoaded', () => {
+            const phoneInput = document.getElementById('phone-input');
+            const nextBtn = document.getElementById('next-button');
+            
+            // Format input loosely as they type (just adding spaces for readability)
+            phoneInput.addEventListener('input', function(e) {
+                // Strip non-numeric
+                let val = this.value.replace(/\D/g, '');
+                
+                // Limit to typical Algerian mobile length (9 digits after +213)
+                if (val.length > 9) {
+                    val = val.substring(0, 9);
+                }
+                
+                // Basic formatting (e.g., 555 31 84 26)
+                let formatted = val;
+                if (val.length > 3) {
+                    formatted = val.substring(0, 3) + ' ' + val.substring(3);
+                }
+                if (val.length > 5) {
+                    formatted = formatted.substring(0, 6) + ' ' + formatted.substring(6);
+                }
+                if (val.length > 7) {
+                    formatted = formatted.substring(0, 9) + ' ' + formatted.substring(9);
+                }
+                
+                this.value = formatted;
+                
+                // Enable button only if length seems somewhat correct (e.g., 9 digits)
+                if (val.length >= 9) {
+                    nextBtn.classList.remove('opacity-50');
+                } else {
+                    nextBtn.classList.add('opacity-50');
+                }
+            });
+
+            // Button click effect (simulated transition)
+            nextBtn.addEventListener('click', function() {
+                if(phoneInput.value.replace(/\D/g, '').length >= 9) {
+                    // Add loading state visually
+                    const originalText = this.innerHTML;
+                    this.innerHTML = `<span class="material-symbols-outlined animate-spin" style="font-variation-settings: 'FILL' 1;">progress_activity</span>`;
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        // normally navigation happens here
+                    }, 1000);
+                }
+            });
+        });
+    </script>
+
+
+</body></html>

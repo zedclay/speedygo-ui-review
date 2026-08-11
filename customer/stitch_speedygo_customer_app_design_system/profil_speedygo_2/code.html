@@ -1,0 +1,201 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Configuration du Profil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "background": "#f9f9ff",
+                    "surface-bright": "#f9f9ff",
+                    "inverse-surface": "#273044",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#516400",
+                    "secondary": "#4658ac",
+                    "on-primary": "#ffffff",
+                    "primary": "#0a4096",
+                    "primary-container": "#2f59af",
+                    "on-surface": "#121b2e",
+                    "on-background": "#121b2e",
+                    "surface-container": "#e9edff",
+                    "surface-container-low": "#f1f3ff",
+                    "surface-container-high": "#e1e8ff",
+                    "secondary-fixed": "#dde1ff",
+                    "surface-variant": "#d9e2fc",
+                    "outline": "#747783",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#434652"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "base": "8px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "xs": "4px",
+                    "margin-mobile": "16px",
+                    "gutter-mobile": "12px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .safe-area-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        /* Glassmorphism for profile accent */
+        .profile-glow {
+            background: radial-gradient(circle at center, rgba(10, 64, 150, 0.08) 0%, transparent 70%);
+        }
+        /* MD3 Ripple-like active state */
+        .active-scale:active {
+            transform: scale(0.96);
+            transition: transform 0.1s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col">
+<!-- TopAppBar Section -->
+<header class="bg-surface sticky top-0 z-50 flex justify-between items-center px-margin-mobile h-16 w-full">
+<button aria-label="Retour" class="active-scale p-2 -ml-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="font-title-md text-title-md text-on-surface">Profil</h1>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Étape 2 sur 2</span>
+</div>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="flex-1 px-margin-mobile pt-8 pb-32">
+<!-- Profile Avatar Section -->
+<section class="flex flex-col items-center mb-10 relative">
+<div class="profile-glow absolute inset-0 -z-10 scale-150"></div>
+<div class="relative group">
+<div class="w-24 h-24 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-sm border-4 border-white">
+<span class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter">AB</span>
+</div>
+<button class="absolute bottom-0 right-0 bg-primary text-on-primary w-8 h-8 rounded-full flex items-center justify-center shadow-lg border-2 border-white active-scale">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</button>
+</div>
+<p class="mt-4 font-label-lg text-label-lg text-primary">Ajouter une photo</p>
+</section>
+<!-- Form Section -->
+<form class="space-y-6" id="profile-form">
+<!-- Full Name Input -->
+<div class="space-y-1.5">
+<label class="font-label-lg text-label-lg text-on-surface-variant ml-1" for="full_name">
+                    Nom complet <span class="text-error">*</span>
+</label>
+<div class="relative group">
+<input class="w-full h-14 px-4 rounded-xl border border-outline-variant bg-white text-on-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all outline-none font-body-lg text-body-lg" id="full_name" placeholder="Ex: Amel Benali" required="" type="text" value="Amel Benali">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary">person</span>
+</div>
+</div>
+<!-- Email Input -->
+<div class="space-y-1.5">
+<label class="font-label-lg text-label-lg text-on-surface-variant ml-1" for="email">
+                    E-mail (facultatif)
+                </label>
+<div class="relative group">
+<input class="w-full h-14 px-4 rounded-xl border border-outline-variant bg-white text-on-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all outline-none font-body-lg text-body-lg" id="email" placeholder="nom@exemple.dz" type="email" value="amel.benali@example.dz">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary">mail</span>
+</div>
+<p class="text-label-sm text-outline px-1">Pour recevoir vos reçus de livraison SpeedyGo en DZD.</p>
+</div>
+<!-- Consent Section -->
+<section class="pt-4 px-1">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                    En continuant, vous acceptez nos 
+                    <a class="text-primary font-semibold hover:underline decoration-2 underline-offset-2" href="#">Conditions Générales</a> 
+                    et confirmez avoir lu notre 
+                    <a class="text-primary font-semibold hover:underline decoration-2 underline-offset-2" href="#">Politique de Confidentialité</a>.
+                </p>
+</section>
+</form>
+</main>
+<!-- Bottom Action Button Area -->
+<footer class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-md p-4 safe-area-bottom shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="max-w-md mx-auto">
+<button class="w-full h-14 bg-primary text-on-primary font-title-md text-title-md rounded-xl shadow-lg shadow-primary/20 active-scale transition-all hover:bg-primary-container flex items-center justify-center gap-2" onclick="handleContinue()">
+                Continuer
+                <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</footer>
+<script>
+        // Micro-interaction for input focus
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('shadow-md');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.classList.remove('shadow-md');
+            });
+        });
+
+        // Basic button handler
+        function handleContinue() {
+            const btn = document.querySelector('button[onclick="handleContinue()"]');
+            const originalContent = btn.innerHTML;
+            
+            // Show loading state simulation
+            btn.disabled = true;
+            btn.innerHTML = `
+                <svg class="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                <span>Traitement...</span>
+            `;
+            
+            setTimeout(() => {
+                btn.innerHTML = `
+                    <span class="material-symbols-outlined">check_circle</span>
+                    <span>Profil Enregistré</span>
+                `;
+                btn.classList.remove('bg-primary');
+                btn.classList.add('bg-tertiary-container', 'text-on-tertiary-container');
+            }, 1200);
+        }
+    </script>
+</body></html>

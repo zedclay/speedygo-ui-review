@@ -1,0 +1,255 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#121b2e",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "primary": "#0a4096",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "inverse-surface": "#273044",
+                        "on-background": "#121b2e",
+                        "on-surface-variant": "#434652",
+                        "primary-container": "#2f59af",
+                        "on-secondary-container": "#24388b",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed": "#001946",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-container": "#e9edff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "tertiary-container": "#516400",
+                        "secondary-fixed": "#dde1ff",
+                        "outline": "#747783",
+                        "tertiary": "#3c4b00",
+                        "surface": "#f9f9ff",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#94a6ff",
+                        "outline-variant": "#c3c6d4",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-dim": "#d1daf4",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary": "#4658ac",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#001257",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "background": "#f9f9ff",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e1e8ff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-tint": "#315bb1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "gutter-mobile": "12px",
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .haptic-feedback:active { transform: scale(0.97); transition: transform 0.1s ease-in-out; }
+        .bg-mesh-gradient {
+            background: radial-gradient(at 0% 0%, #d9e2ff 0%, transparent 50%),
+                        radial-gradient(at 100% 100%, #dde1ff 0%, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex justify-center bg-surface-container">
+<!-- Mobile Container (390x844px approximation) -->
+<main class="w-[390px] min-h-screen bg-surface flex flex-col relative overflow-hidden shadow-2xl">
+<!-- TopAppBar (Based on JSON definition) -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface-dim shadow-sm flex items-center justify-between px-margin-mobile h-16 w-full">
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 transition-transform duration-100">
+                arrow_back
+            </button>
+<div class="flex flex-col items-center">
+<h1 class="font-title-lg text-title-lg text-primary dark:text-primary-fixed-dim">Code de livraison</h1>
+<span class="font-label-sm text-label-sm text-on-surface-variant">#SG-260803-1842</span>
+</div>
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 transition-transform duration-100">
+                help_outline
+            </button>
+</header>
+<!-- Screen Content Scroll Area -->
+<div class="flex-1 overflow-y-auto pb-24 px-margin-mobile pt-8 space-y-lg">
+<!-- Delivery Code Section (The Anchor) -->
+<section class="space-y-md">
+<div class="relative bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 overflow-hidden text-center py-10 px-md">
+<!-- Subtle pattern background for the card -->
+<div class="absolute inset-0 opacity-5 pointer-events-none bg-mesh-gradient"></div>
+<h2 class="font-label-lg text-label-lg text-on-surface-variant mb-4 uppercase tracking-widest">Votre code de sécurité</h2>
+<div class="flex justify-center items-center gap-2 mb-4">
+<span class="font-display-lg text-display-lg text-primary tracking-[0.2em] font-extrabold select-all">5827</span>
+</div>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-tertiary-fixed text-tertiary rounded-full">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-label-md text-label-md">Actif</span>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-secondary-container/20 p-4 rounded-xl">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="font-body-md text-body-md text-on-surface">Donnez ce code uniquement après avoir reçu votre commande en main propre.</p>
+</div>
+</section>
+<!-- Driver Verification Row -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 p-md flex items-center gap-md">
+<div class="w-14 h-14 rounded-full border-2 border-primary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional and friendly portrait of an Algerian delivery driver named Riad, wearing a clean navy blue uniform. The photo has warm, natural lighting and a slightly blurred urban background, reflecting a professional and reliable brand persona for a delivery service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk2RKqdApSFqJsxQg2zwwkevgCNwQFLoJ8inHCcet3ZbS3iVBv62fvcZh0sIWHtmLAA3w35lv89Pdjngm5rucbeAFn0qeW79_d-F05I5s_2Bp4I04ExtzREjcxLNS4h9UZAHy-j2WJ-IRkA6YiOgym0hJcsI1b4qXIquZ0QpKEO64mVv5Y8buFjxCYNkV_AycgrgSuVxPAEBNvrWsdeefZDceasVEvS9BLQe8UjiJtc4UDasgiunvD">
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Riad Mansouri</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">Scooter blanc • 16-123-22</p>
+</div>
+<div class="flex items-center gap-1 bg-tertiary-fixed text-tertiary px-2 py-0.5 rounded-lg">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.9</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-primary-container text-white flex items-center justify-center haptic-feedback shadow-sm">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+</section>
+<!-- Cash Reminder Card -->
+<section class="bg-white rounded-xl shadow-[0_4px_12px_rgba(10,64,150,0.08)] border border-primary/10 p-md flex items-center justify-between border-l-4 border-l-primary">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Montant à payer</p>
+<h4 class="font-title-lg text-title-lg text-primary">2 200 DZD</h4>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-md text-label-md text-on-surface-variant">Espèces</span>
+</div>
+</section>
+<!-- Map Context / Quick Info -->
+<section class="space-y-sm">
+<h5 class="font-label-lg text-label-lg text-on-surface">Progression de la livraison</h5>
+<div class="relative h-24 w-full rounded-xl overflow-hidden shadow-inner border border-outline-variant/30">
+<div class="absolute inset-0 bg-cover bg-center" data-location="Algiers, Algeria" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGaVRnPfUqNcAknKNvBfpFg_a2ZQgP5MwT-Rhfv1Gd_49aC6vo1tb8VgTjcpBx9ttRH0Q65CD77gMkE1V69Djf1d8eYkGBDlpqv9zUlqxRaGwx_HMG6gKhW_ugUGpOaBiQyCwfyDoyxN59IkfX2KKF3_m35FMLyNcj7_wiJi6vPPKzv7ztVt9wfWlodnBuKInvkYXgooieDDZB2Dh7CczlNC5aV4X27x_cthEYjglosnfeXlQHTKrD')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+<div class="absolute top-2 right-2 bg-white px-2 py-1 rounded-lg shadow-md flex items-center gap-1">
+<span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface">À 200m</span>
+</div>
+</div>
+</section>
+<!-- Support Action -->
+<button class="w-full flex items-center justify-center gap-2 py-4 text-on-surface-variant hover:text-primary transition-colors haptic-feedback">
+<span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span>
+<span class="font-label-lg text-label-lg underline underline-offset-4">Un problème ? Contactez le support</span>
+</button>
+</div>
+<!-- FAB Suppression as per "Task" and "Shared Components Logic" rules: 
+             "You MUST suppress the FAB on Settings, Profile, Details, and Transactional screens." 
+             This is a Task-Focused/Transactional screen. -->
+<!-- Bottom Navigation Shell (Filter: Hide on task-focused sub-pages) -->
+<!-- Suppressed as it's a specific sub-screen of an order. -->
+<!-- Bottom Sheet Action (Sticky) -->
+<div class="fixed bottom-0 left-0 w-full p-margin-mobile bg-gradient-to-t from-surface via-surface to-transparent pt-8 flex gap-3">
+<!-- Interactive Feedback for user to know what to do next -->
+<div class="w-full bg-primary text-on-primary py-4 rounded-xl flex items-center justify-center gap-3 shadow-lg haptic-feedback cursor-pointer">
+<span class="font-title-md text-title-md">En attente du livreur</span>
+<div class="flex gap-1">
+<span class="w-1.5 h-1.5 bg-on-primary rounded-full animate-bounce" style="animation-delay: 0s"></span>
+<span class="w-1.5 h-1.5 bg-on-primary rounded-full animate-bounce" style="animation-delay: 0.2s"></span>
+<span class="w-1.5 h-1.5 bg-on-primary rounded-full animate-bounce" style="animation-delay: 0.4s"></span>
+</div>
+</div>
+</div>
+</main>
+<script>
+        // Haptic feedback simulation
+        document.querySelectorAll('.haptic-feedback').forEach(button => {
+            button.addEventListener('click', () => {
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(10);
+                }
+            });
+        });
+
+        // Simple scroll behavior for header shadow
+        const mainContent = document.querySelector('.overflow-y-auto');
+        const header = document.querySelector('header');
+        mainContent.addEventListener('scroll', () => {
+            if (mainContent.scrollTop > 10) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.add('shadow-sm');
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>

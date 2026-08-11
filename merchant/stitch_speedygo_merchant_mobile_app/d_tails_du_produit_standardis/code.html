@@ -1,0 +1,266 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Détails du Produit - SpeedyGo Merchant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "secondary": "#4658ac",
+                        "on-primary-fixed": "#001946",
+                        "background": "#f9f9ff",
+                        "on-primary-container": "#c7d5ff",
+                        "outline": "#747783",
+                        "surface-container-high": "#e1e8ff",
+                        "inverse-surface": "#273044",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#171e00",
+                        "tertiary-container": "#516400",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-secondary-container": "#24388b",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-background": "#121b2e",
+                        "surface-container-low": "#f1f3ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary": "#3c4b00",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#d9e2fc",
+                        "primary-container": "#2f59af",
+                        "on-secondary-fixed": "#001257",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-surface": "#121b2e",
+                        "outline-variant": "#c3c6d4",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface": "#f9f9ff",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#dde1ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-surface-variant": "#434652",
+                        "surface-dim": "#d1daf4",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#e9edff",
+                        "primary": "#0a4096",
+                        "secondary-container": "#94a6ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-variant": "#d9e2fc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "inset-squish": "12px 16px",
+                        "gutter": "16px",
+                        "stack-md": "12px",
+                        "stack-lg": "24px",
+                        "base": "8px",
+                        "inset-square": "16px",
+                        "margin-horizontal": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col relative pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface dark:bg-surface-dim shadow-sm dark:shadow-none transition-colors duration-200">
+<div class="flex items-center gap-4">
+<button aria-label="Retour" class="p-2 -ml-2 rounded-full hover:bg-surface-container active:scale-95 transition-all text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim truncate">Détails du Produit</h1>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20 px-margin-horizontal pb-8 max-w-4xl mx-auto w-full space-y-stack-lg">
+<!-- Header Card -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-inset-square flex items-start gap-gutter">
+<div class="w-24 h-24 rounded-lg overflow-hidden shrink-0 bg-surface-container-low border border-outline-variant relative">
+<img class="w-full h-full object-cover" data-alt="A close-up, highly detailed shot of a traditional Couscous Royal dish, presented in an ornate North African ceramic bowl. The couscous is fluffy and golden, topped with tender cuts of lamb, merguez sausages, and slow-cooked vegetables like carrots, zucchini, and chickpeas. The lighting is warm and inviting, typical of a bustling, high-end traditional restaurant kitchen, highlighting the textures and rich colors of the spices and ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaepH-NO-XjCSVDohfud9nn97kA2xZydBCmsT4db6fwdAk36fhE_figNO5Gr_8l14VNS7oG8FQcOTKChYMgSkDUuxxWEpqlEHo3ZIlu3j8LwV5IQoi_3R2cztN1X_9sAy9a4oww1_2cbLM-YoBztmh4-HT5G6rw3E0C__U2-UXmegYQ8kfSoce-Lae7YioiZnnTYjnXtukKd6g-6VpJ4qOhAOWDQk5gdJgnDskDhA62gU3fiaijtNy">
+</div>
+<div class="flex-grow flex flex-col justify-between h-24">
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-1">Couscous Royal / كسكس ملكي</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">ID: PRD-4928A</p>
+</div>
+<div class="flex items-center gap-2 mt-auto">
+<span class="inline-flex items-center gap-1 bg-tertiary-container/10 text-tertiary-container font-label-md text-label-md px-2 py-1 rounded-full border border-tertiary-container/20">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                        En stock
+                    </span>
+<span class="font-label-md text-label-md text-on-surface-variant px-2 py-1 bg-surface-container-low rounded-full">Plats Traditionnels</span>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<!-- Details Column -->
+<div class="space-y-stack-md">
+<!-- Bilingual Details -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-inset-square">
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">translate</span>
+                        Informations Bilingues
+                    </h3>
+<div class="space-y-4">
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-1">Nom (Français)</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-lg p-2 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" readonly="" type="text" value="Couscous Royal">
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface-variant mb-1">Description (Français)</label>
+<textarea class="bg-surface-container-low border border-outline-variant rounded-lg p-2 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none h-20" readonly="">Semoule fine, agneau, poulet, merguez, légumes de saison variés et bouillon parfumé.</textarea>
+</div>
+<div class="h-px bg-outline-variant mx-4 my-2"></div>
+<div class="flex flex-col" dir="rtl">
+<label class="font-label-md text-label-md text-on-surface-variant mb-1 block text-right">الاسم (عربي)</label>
+<input class="bg-surface-container-low border border-outline-variant rounded-lg p-2 font-body-md text-body-md text-on-surface text-right focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" readonly="" type="text" value="كسكس ملكي">
+</div>
+<div class="flex flex-col" dir="rtl">
+<label class="font-label-md text-label-md text-on-surface-variant mb-1 block text-right">الوصف (عربي)</label>
+<textarea class="bg-surface-container-low border border-outline-variant rounded-lg p-2 font-body-md text-body-md text-on-surface text-right focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none h-20" readonly="">سميد رقيق، لحم ضأن، دجاج، مرقاز، خضروات موسمية متنوعة ومرق معطر.</textarea>
+</div>
+</div>
+</section>
+<!-- Pricing & Logistics -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-inset-square">
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">storefront</span>
+                        Tarification &amp; Logistique
+                    </h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant">
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Prix de Base</p>
+<p class="font-title-md text-title-md text-on-surface">1 500 DZD</p>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant">
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Unité</p>
+<p class="font-title-md text-title-md text-on-surface">Plat</p>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg border border-outline-variant col-span-2 flex items-center justify-between">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Temps de Préparation</p>
+<p class="font-title-md text-title-md text-on-surface">25 min</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">timer</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Configuration & Preview Column -->
+<div class="space-y-stack-md">
+<!-- Configuration -->
+<section class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-inset-square"><h3 class="font-title-md text-title-md text-on-surface mb-stack-md flex items-center gap-2"><span class="material-symbols-outlined text-primary">tune</span>Configuration</h3><div class="mb-6"><div class="flex justify-between items-end mb-2"><p class="font-label-lg text-label-lg text-on-surface">Portion</p><span class="text-label-md text-primary">Obligatoire · Sélection unique</span></div><ul class="space-y-2"><li class="flex items-center justify-between bg-surface-container-lowest border border-outline-variant p-3 rounded-lg"><span class="font-body-md text-body-md text-on-surface">Individuel</span><span class="font-title-md text-title-md text-on-surface">+0 DZD</span></li><li class="flex items-center justify-between bg-surface-container-lowest border border-outline-variant p-3 rounded-lg"><span class="font-body-md text-body-md text-on-surface">Familial</span><span class="font-title-md text-title-md text-on-surface">+700 DZD</span></li></ul></div><div><div class="flex justify-between items-end mb-2"><p class="font-label-lg text-label-lg text-on-surface">Suppléments viande</p><span class="text-label-md text-on-surface-variant">Facultatif · Maximum 3</span></div><ul class="space-y-2"><li class="flex items-center justify-between bg-surface-container-lowest border border-outline-variant p-3 rounded-lg"><span class="font-body-md text-body-md text-on-surface">Agneau supplémentaire</span><span class="font-title-md text-title-md text-on-surface">+350 DZD</span></li><li class="flex items-center justify-between bg-surface-container-lowest border border-outline-variant p-3 rounded-lg"><span class="font-body-md text-body-md text-on-surface">Poulet supplémentaire</span><span class="font-title-md text-title-md text-on-surface">+250 DZD</span></li></ul></div></section>
+<!-- Customer Preview -->
+<section class="bg-surface-container rounded-xl shadow-inner p-inset-square border border-outline-variant/50 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-on-primary font-label-md text-label-md px-3 py-1 rounded-bl-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">visibility</span>
+                        Aperçu Client
+                    </div>
+<h3 class="font-title-md text-title-md text-on-surface mb-4 mt-2">Apparence sur l'application</h3>
+<div class="bg-white rounded-xl shadow-sm p-4 w-64 mx-auto border border-outline-variant/30 flex flex-col gap-3">
+<div class="w-full h-32 rounded-lg bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A stylized, appetizing preview image of Couscous Royal, composed for a mobile food delivery app interface. The dish is centrally framed in a clean, modern white bowl against a neutral grey background to make the vibrant colors of the food pop. The lighting is bright and even, ensuring high visibility of the individual ingredients like the grilled merguez and tender lamb chunks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL-iqdnEtRIhz3yj0RQgvBpCuOEn4Inqflx2NCRPTZRHDvtG5bv2ts2DufRtdKeLRG_q756cXn0eEK3vfEc6x7Y2yS7jywlgemd5YiW9QyoqSB40r9_7uZnOPs5Eu7ozOmJFGT2QMYqvT-gdOSd6f_Chb7hDNwA9kHYqjeHTyjqKftfK7hccreK4gRMitBcv_czIqrWRQXEEjEAmVSO44JrhBGCY0ZzsjdWcLvY0Z1UC5sQfUXA4Uo">
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface leading-tight">Couscous Royal</p>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-1 text-[13px]">Semoule fine, agneau, poulet, merguez, légumes de saison variés et bouillon parfumé.</p>
+</div>
+<div class="flex justify-between items-center mt-2">
+<p class="font-title-md text-title-md text-on-surface">1 500 DZD</p>
+<button class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Sticky Actions -->
+<div class="fixed bottom-0 left-0 w-full bg-white border-t border-outline-variant p-inset-square flex items-center justify-between gap-gutter z-40 pb-safe pb-6">
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-12 h-6 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-tertiary-container appearance-none cursor-pointer right-0 z-10 transition-transform duration-200 ease-in-out" id="availability-toggle" name="toggle" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-tertiary-container cursor-pointer" for="availability-toggle"></label>
+</div>
+<label class="font-label-lg text-label-lg text-on-surface cursor-pointer select-none" for="availability-toggle">Produit Disponible</label>
+</div>
+<button class="bg-primary text-on-primary font-title-md text-title-md h-12 px-6 rounded-lg shadow-sm hover:bg-on-primary-fixed-variant transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">edit</span>
+            Modifier le produit
+        </button>
+</div>
+<!-- 
+        NOTE: Bottom Navigation is intentionally suppressed here as per the "Task-Focused" rule in the logic guidelines. 
+        This is a sub-page (detail view) with a "Back" action implying a temporary departure from the main flow. 
+        The sticky action bar replaces the bottom nav.
+    -->
+<style>
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #516400; /* tertiary-container */
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #516400; /* tertiary-container */
+        }
+        .toggle-checkbox {
+            right: 24px;
+            border-color: #c3c6d4; /* outline-variant */
+        }
+        .toggle-label {
+            background-color: #c3c6d4; /* outline-variant */
+        }
+    </style>
+</body></html>

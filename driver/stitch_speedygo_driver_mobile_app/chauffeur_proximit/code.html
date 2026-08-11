@@ -1,0 +1,254 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Driver Nearby</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#747783",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-container-low": "#f3f3fb",
+                        "on-primary-container": "#c7d5ff",
+                        "background": "#faf8ff",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-surface": "#1a1b21",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-surface-variant": "#434652",
+                        "error-container": "#ffdad6",
+                        "surface": "#faf8ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-highest": "#e2e2ea",
+                        "surface-bright": "#faf8ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "secondary-fixed": "#dde1ff",
+                        "inverse-on-surface": "#f0f0f8",
+                        "tertiary": "#3c4b00",
+                        "inverse-surface": "#2f3036",
+                        "surface-tint": "#315bb1",
+                        "outline-variant": "#c3c6d4",
+                        "surface-variant": "#e2e2ea",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dad9e1",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-container": "#516400",
+                        "on-secondary-fixed": "#001257",
+                        "secondary": "#4658ac",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e8e7ef",
+                        "primary-container": "#2f59af",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container": "#eeedf5",
+                        "on-background": "#1a1b21",
+                        "primary": "#0a4096",
+                        "on-secondary-container": "#24388b",
+                        "on-primary-fixed": "#001946",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "touch-target": "48px",
+                        "stack-lg": "24px",
+                        "gutter": "12px",
+                        "edge-margin": "16px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-md-mobile": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-md-mobile": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm-mobile": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "price-display-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                        "label-lg-mobile": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-lg-mobile": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "headline-md-mobile": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "price-display": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill-1 {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Mobile strict sizing */
+        body {
+            max-width: 390px;
+            margin: 0 auto;
+            min-height: 844px;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            background-color: #faf8ff;
+        }
+        
+        /* Map container styles */
+        .map-container {
+            position: relative;
+            height: 240px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .pulse-marker {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(211, 238, 120, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(211, 238, 120, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(211, 238, 120, 0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased font-sans">
+<!-- TopAppBar - Active Task State -->
+<header class="bg-primary flex justify-between items-center w-full px-edge-margin h-touch-target shadow-md z-50 flex-shrink-0">
+<div class="flex items-center gap-2">
+<button aria-label="Retour" class="w-touch-target h-touch-target flex items-center justify-center text-on-primary rounded-full hover:bg-primary-container/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<span class="text-on-primary text-label-lg-mobile font-label-lg-mobile font-bold">#SG-260803</span>
+<span class="text-on-primary/80 text-label-md-mobile font-label-md-mobile">En cours de livraison</span>
+</div>
+</div>
+<button aria-label="Support" class="w-touch-target h-touch-target flex items-center justify-center text-on-primary rounded-full hover:bg-primary-container/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">support_agent</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-edge-margin py-stack-md flex flex-col gap-stack-md pb-32">
+<!-- Status Announcement -->
+<div class="flex flex-col items-center justify-center text-center py-stack-sm">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mb-4 shadow-sm pulse-marker">
+<span class="material-symbols-outlined icon-fill-1 text-on-tertiary-fixed text-4xl">location_on</span>
+</div>
+<h1 class="text-headline-lg-mobile font-headline-lg-mobile text-primary font-bold">Vous êtes à proximité</h1>
+<p class="text-body-md-mobile font-body-md-mobile text-on-surface-variant mt-2 max-w-xs">
+                Le client sera informé de votre arrivée prochaine.
+            </p>
+</div>
+<!-- Map Snippet -->
+<div class="map-container shadow-md border border-outline-variant/30">
+<!-- Simulated Map Image -->
+<img class="w-full h-full object-cover grayscale-[20%] sepia-[10%] opacity-90" data-alt="A clean, minimalist 3D mobile map interface showing a short route between two points in Cité El Salem, Sidi Bel Abbès. The map uses a light mode aesthetic with soft whites, pale blues, and subtle road lines. A lime green marker indicates the driver, and a blue marker indicates the destination. Soft ambient lighting." data-location="Cité El Salem, Sidi Bel Abbès, Algeria" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDM-AfFMW39ghm32RXKx1T-q9DgrcXsG-gL8IabnSsTbHuLv7tozoNeOSWKWJKsHPS9vM_cIzaxqxzrq0PuuuJoOfEj0RIGWl9wsLuB1EmrOrQ_Z5PJWmhqz9mJJ_Da9Ad8V6IZzxtVMrHPCUzUunUnKt5wzljBMciboiJQ88Beh3nByfAaJvaB6nsx94B2kNrO050_PzZaxZeUzSQyurO9Etk2HzdRup90GyvCkWeKwYnMnXuOrbum">
+<!-- Floating Map Actions -->
+<div class="absolute bottom-4 right-4 flex flex-col gap-2">
+<button class="w-10 h-10 bg-surface rounded-full shadow-lg flex items-center justify-center text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+</div>
+<!-- ETA Overlay -->
+<div class="absolute top-4 left-4 bg-surface/95 backdrop-blur-sm rounded-lg px-3 py-2 shadow-sm border border-outline-variant/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span class="text-label-lg-mobile font-label-lg-mobile font-bold text-on-surface">2 min</span>
+</div>
+</div>
+</div>
+<!-- Order Data Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex flex-col gap-4">
+<div class="flex justify-between items-center border-b border-surface-variant pb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-lg-mobile font-label-lg-mobile font-bold text-on-surface">Sara Belkacem</span>
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Client(e)</span>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined icon-fill-1">call</span>
+</button>
+</div>
+<div class="flex justify-between items-center pt-1">
+<div class="flex flex-col">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant mb-1">Montant à encaisser</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-lg">payments</span>
+<span class="text-headline-sm-mobile font-headline-sm-mobile font-bold text-primary">2,450 DZD</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant mb-1">Mode de paiement</span>
+<span class="text-label-lg-mobile font-label-lg-mobile font-semibold text-on-surface">Espèces</span>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-low p-3 rounded-lg mt-2">
+<span class="material-symbols-outlined text-outline text-xl mt-0.5">place</span>
+<p class="text-body-md-mobile font-body-md-mobile text-on-surface flex-1">
+                    Cité El Salem, Sidi Bel Abbès<br>
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Bâtiment B, 3ème étage</span>
+</p>
+</div>
+</div>
+</main>
+<!-- Action Bar (Fixed Bottom) -->
+<div class="fixed bottom-0 w-full bg-surface-container-lowest px-edge-margin py-stack-md shadow-[0_-4px_12px_rgba(0,0,0,0.08)] border-t border-surface-variant flex flex-col gap-3 z-50">
+<div class="flex gap-3">
+<button class="flex-1 h-12 rounded-lg border border-outline text-on-surface-variant font-label-lg-mobile text-label-lg-mobile font-semibold flex items-center justify-center gap-2 hover:bg-surface-container-low active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg">navigation</span>
+<span>Continuer nav.</span>
+</button>
+<button class="flex-1 h-12 rounded-lg border border-outline text-on-surface-variant font-label-lg-mobile text-label-lg-mobile font-semibold flex items-center justify-center gap-2 hover:bg-surface-container-low active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg">chat</span>
+<span>Contacter</span>
+</button>
+</div>
+<button class="w-full h-[60px] rounded-xl bg-primary text-on-primary font-headline-sm-mobile text-headline-sm-mobile font-bold flex items-center justify-center gap-2 shadow-md hover:bg-primary/90 active:scale-95 transition-all">
+<span class="material-symbols-outlined icon-fill-1 text-2xl text-tertiary-fixed">notifications_active</span>
+<span>Prévenir le client</span>
+</button>
+</div>
+</body></html>

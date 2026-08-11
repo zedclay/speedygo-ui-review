@@ -1,0 +1,285 @@
+<!DOCTYPE html><html lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Favoris</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "tertiary-fixed": "#d3ee78",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "secondary-container": "#94a6ff",
+                    "surface-container-low": "#f1f3ff",
+                    "surface-container-highest": "#d9e2fc",
+                    "on-background": "#121b2e",
+                    "surface-variant": "#d9e2fc",
+                    "on-primary-container": "#c7d5ff",
+                    "surface-bright": "#f9f9ff",
+                    "on-surface-variant": "#434652",
+                    "surface-container-high": "#e1e8ff",
+                    "outline-variant": "#c3c6d4",
+                    "surface-container": "#e9edff",
+                    "surface": "#f9f9ff",
+                    "outline": "#747783",
+                    "primary-container": "#2f59af",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "surface-tint": "#315bb1",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "tertiary": "#3c4b00",
+                    "on-tertiary-fixed": "#171e00",
+                    "surface-dim": "#d1daf4",
+                    "inverse-primary": "#b1c5ff",
+                    "primary-fixed": "#d9e2ff",
+                    "tertiary-container": "#516400",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "secondary": "#4658ac",
+                    "on-secondary-container": "#24388b",
+                    "secondary-fixed": "#dde1ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#edf0ff",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#273044",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-primary-fixed": "#001946",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#121b2e",
+                    "primary": "#0a4096",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f9f9ff",
+                    "on-secondary-fixed": "#001257"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "sm": "8px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "md": "16px",
+                    "gutter-mobile": "12px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-surface dark:bg-on-surface flex justify-between items-center px-margin-mobile h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 -ml-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed">Favoris</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+</header>
+<!-- Tabs -->
+<nav class="fixed top-16 left-0 right-0 z-30 bg-surface border-b border-outline-variant/30 px-margin-mobile flex gap-8 h-12">
+<button class="relative h-full flex items-center px-2 font-title-md text-title-md text-primary border-b-2 border-primary">
+            Commerçants
+        </button>
+<button class="h-full flex items-center px-2 font-title-md text-title-md text-on-surface-variant/60">
+            Produits
+        </button>
+</nav>
+<!-- Content Area -->
+<main class="pt-32 pb-48 px-margin-mobile space-y-6">
+<!-- Active Merchant Card: Dar El Bahia -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/20 group active:scale-[0.98] transition-transform">
+<div class="relative h-44 w-full">
+<img class="w-full h-full object-cover" data-alt="A high-quality wide photograph of a premium traditional Algerian restaurant entrance named Dar El Bahia, featuring intricate tile work and warm outdoor lighting. The scene is shot during a clear sunset in Algiers, casting a soft golden glow. The brand's signature primary blue and white colors are subtly integrated into the architectural details, conveying a professional and high-end delivery service aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKRcaqQ-DVFy2Hqm_vytINLzA7_nRbIliwR1tCF8yBj9dyeIikyAu5VdZ5GLyCGTvg7VWK79KfCoweRNZ864p7c6NxMyzBIsvwpp5Q0mPPgEgzPMarlr5Dqjuya7f8OfvcBmdvlB8himIFJ8BaZVr5MP6DZSnknm9wk3XfLnJ2gbu7j7egB4aMIgxMn8XJ1wFsQn8v4DEt2FMg0v8iRGZA7N6-dkeglk5hpggGlwn5oxjWV_s-bGZB">
+<button class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm p-2 rounded-full text-error shadow-sm">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full font-label-md text-label-md shadow-sm">
+                    Premium
+                </div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-title-lg text-title-lg text-on-surface">Dar El Bahia</h3>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-lg">
+<span class="material-symbols-outlined text-[18px] text-primary fill-icon" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg">4.7</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-label-md text-label-md">25–35 min</span>
+</div>
+<div class="w-1 h-1 bg-outline-variant rounded-full"></div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">delivery_dining</span>
+<span class="font-label-md text-label-md">200 DZD</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Closed Merchant Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/20 opacity-80 grayscale-[0.3]">
+<div class="relative h-44 w-full">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of an artisanal bakery in Algeria, focusing on fresh traditional breads and pastries on display behind a clean glass window. The lighting is bright and natural, emphasizing textures and quality. The overall color palette uses soft creams and warm browns, aligned with the SpeedyGo premium modern delivery app style. The atmosphere is professional and inviting, despite being for a currently closed listing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb5BuKyxoKUhEajd46k4mruNm9qmdANCfVwkuh22jmLSbdYUkwzFQXsKSPVAelq7rE4w2EpeN2Yr4CTBgVe8jV7rC_c3e-LJ0d7MIQniwfkA1ujUgPcBtMTFUOWFffdXHXnBlFhW04VFL32cPkJkllk5CefMlI9y_WVEqVsumuO0DimFgbjHXPb3CuzrUTWXrgSHShvSX99sljYi_Wglh9YCVdVVwBfJKrZD73L-OHHs30cIXn5sqB">
+<div class="absolute inset-0 bg-on-surface/40 flex items-center justify-center">
+<div class="bg-surface-container-lowest px-4 py-2 rounded-xl font-title-md text-title-md text-on-surface shadow-lg">
+                        Fermé • Ouvre à 18:00
+                    </div>
+</div>
+<button class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm p-2 rounded-full text-error shadow-sm">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-title-lg text-title-lg text-on-surface">Boulangerie L'Artisan</h3>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-lg">
+<span class="material-symbols-outlined text-[18px] text-primary fill-icon" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-label-lg">4.5</span>
+</div>
+</div>
+<p class="font-label-md text-label-md text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">info</span>
+                    Hors zone de livraison actuelle
+                </p>
+</div>
+</div>
+<!-- Empty State Section (Demonstration) -->
+<div class="pt-8 flex flex-col items-center text-center">
+<div class="w-24 h-24 bg-surface-container-high rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[48px] text-primary-container">favorite_border</span>
+</div>
+<h4 class="font-title-lg text-title-lg text-on-surface mb-2">Plus de favoris ?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[260px] mb-6">
+                Explorez les meilleurs commerçants d'Alger et enregistrez vos préférés.
+            </p>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-title-md text-title-md shadow-md active:scale-95 transition-transform">
+                Découvrir des commerçants
+            </button>
+</div>
+</main>
+<!-- Floating Active Order Card -->
+<div class="fixed bottom-24 left-margin-mobile right-margin-mobile z-40 animate-bounce-subtle">
+<div class="bg-primary-container text-on-primary-container p-4 rounded-xl shadow-lg flex items-center justify-between border border-white/10 backdrop-blur-sm bg-opacity-95">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined animate-pulse">delivery_dining</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-white/80">Commande en cours • #SG-260803-1842</p>
+<p class="font-title-md text-title-md font-bold">Arrivée dans 12 min</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-white">chevron_right</span>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<footer class="fixed bottom-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-safe bg-surface-container-lowest dark:bg-on-surface shadow-[0_-2px_8px_rgba(0,0,0,0.04)] rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-outline hover:bg-surface-container dark:hover:bg-on-surface-variant scale-95 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-outline hover:bg-surface-container dark:hover:bg-on-surface-variant scale-95 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-md text-label-md">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-outline hover:bg-surface-container dark:hover:bg-on-surface-variant scale-95 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-md text-label-md">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 dark:text-outline hover:bg-surface-container dark:hover:bg-on-surface-variant scale-95 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-label-md text-label-md">Alerts</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-semibold hover:bg-surface-container dark:hover:bg-on-surface-variant scale-95 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined fill-icon" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</footer>
+<style>
+        @keyframes bounce-subtle {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-bounce-subtle {
+            animation: bounce-subtle 3s ease-in-out infinite;
+        }
+    </style>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.classList.add('opacity-80');
+                setTimeout(() => this.classList.remove('opacity-80'), 150);
+            });
+        });
+
+        // Simple Tab Switching (Visual Only)
+        const tabs = document.querySelectorAll('nav button');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('text-primary', 'border-b-2', 'border-primary');
+                    t.classList.add('text-on-surface-variant/60');
+                });
+                tab.classList.add('text-primary', 'border-b-2', 'border-primary');
+                tab.classList.remove('text-on-surface-variant/60');
+            });
+        });
+    </script>
+</body></html>

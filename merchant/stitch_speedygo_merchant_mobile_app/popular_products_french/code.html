@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Produits les plus vendus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#c7e16d",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "tertiary": "#3c4b00",
+                        "surface-container-high": "#e1e8ff",
+                        "tertiary-container": "#516400",
+                        "surface-container-highest": "#d9e2fc",
+                        "secondary-fixed": "#dde1ff",
+                        "surface-tint": "#315bb1",
+                        "on-background": "#121b2e",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary-container": "#c7d5ff",
+                        "on-surface-variant": "#434652",
+                        "surface-container-low": "#f1f3ff",
+                        "on-surface": "#121b2e",
+                        "primary-container": "#2f59af",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#d9e2fc",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container": "#e9edff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "secondary": "#4658ac",
+                        "surface-dim": "#d1daf4",
+                        "outline-variant": "#c3c6d4",
+                        "background": "#f9f9ff",
+                        "on-secondary-container": "#24388b",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary-container": "#94a6ff",
+                        "on-primary-fixed": "#001946",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f9f9ff",
+                        "inverse-surface": "#273044",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary": "#0a4096",
+                        "outline": "#747783",
+                        "secondary-fixed-dim": "#b9c3ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "title-md": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md">
+<!-- Header Section -->
+<header class="bg-surface sticky top-0 z-10 border-b border-outline-variant">
+<div class="flex items-center p-4 gap-4">
+<div class="text-on-surface flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined" style="font-size: 24px;">arrow_back</span>
+</div>
+<div class="flex-1">
+<h1 class="text-title-lg font-bold">Produits les plus vendus</h1>
+<p class="text-label-md text-outline">Dar El Benna • Amine Bensaïd</p>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined" style="font-size: 24px;">search</span>
+</button>
+</div>
+<!-- Period Selector -->
+<div class="flex gap-2 p-4 overflow-x-auto whitespace-nowrap">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary text-label-lg">Aujourd'hui</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant text-label-lg">Hier</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant text-label-lg">Cette semaine</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant text-label-lg">Ce mois</button>
+</div>
+<!-- Metric Toggle -->
+<div class="px-4 pb-4">
+<div class="flex bg-surface-container-low p-1 rounded-lg">
+<button class="flex-1 py-2 text-label-lg font-semibold rounded-lg bg-surface-container-highest text-primary shadow-sm">Commandes</button>
+<button class="flex-1 py-2 text-label-lg font-semibold rounded-lg text-outline">Chiffre d'affaires</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 p-4 flex flex-col gap-4 overflow-y-auto">
+<div class="flex items-center justify-between">
+<h2 class="text-title-md text-on-surface-variant">Top des ventes</h2>
+<span class="text-label-md text-outline">Total: 4 articles</span>
+</div>
+<!-- Rank #1 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-4 relative overflow-hidden transition-all active:scale-[0.98]">
+<div class="absolute top-0 left-0 bg-primary text-on-primary px-3 py-1 rounded-br-lg text-label-md font-bold z-10 shadow-md">
+                N°1
+            </div>
+<div class="size-20 rounded-lg overflow-hidden bg-surface-container-high flex-shrink-0 mt-4 sm:mt-0">
+<img class="w-full h-full object-cover" data-alt="A delicious, authentic Moroccan Royal Couscous served in a traditional clay tagine, topped with steaming vegetables, chickpeas, and tender meat. The scene is lit with warm, ambient restaurant lighting on a clean, light surface, creating a high-end food photography aesthetic consistent with a premium food delivery app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnoigygcrtbz25-C2GYr71KG3LyOewbii7s3hOy-T2AqWEhr7HiDrkkmtyhbLovPbw6lnaqYpET0j8JtmTvUey_4QXXkr3NsxV5izt1rz9gm8AQEG5eY3htPNkZi8cYoOsno32RB_Y_K2CYXYmP16jmx7YLPouFX4XAde3xRJYmo1B0a1Mswty6xAuHd7BLu6Jo9bnxICMbLZTKZkCDl2C0fUTKSXoAETCWW_TOZSFpGou58fPwz6F">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-title-md font-bold truncate">Couscous Royal</h3>
+<div class="flex flex-col gap-1 mt-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 16px;">shopping_bag</span>
+<p class="text-body-md font-semibold">12 commandes</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" style="font-size: 16px;">payments</span>
+<p class="text-body-md font-bold text-primary">18,000 DZD</p>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<!-- Rank #2 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-4 transition-all active:scale-[0.98]">
+<div class="size-14 rounded-lg flex items-center justify-center bg-surface-container text-primary-container font-bold text-lg border border-outline-variant shrink-0">
+                2
+            </div>
+<div class="size-14 rounded-lg overflow-hidden bg-surface-container-high shrink-0">
+<img class="w-full h-full object-cover" data-alt="A bowl of rich, hearty Chorba Frik soup, steam rising from the bowl, garnished with fresh cilantro and lemon. The background is a minimalist, brightly lit Algerian kitchen environment, emphasizing traditional culinary craftsmanship with a modern, clean UI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuColQ7Ztcg3LykYs57V-muFcx6PhH9XlwZX74xhWjldZKRxXrLqZNgZ1sk8ELrwQdNXT-lLxc3SFERlAQ4xbwkJiwSPrJzcZje8pPxcFlIA6PGdFGnmSSgnkxyvYU-iAl33mqOq5QgnPeNJNg6K3B2xlw9waYg8nRzOYgWLxw_IELiaS1_GsxXB096yDzOi_L_S9IV0st1x7NJRme364_9Q678GxV_hpPNAv302RhVVdeHRELMp5t5Z">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-title-md font-semibold truncate">Chorba Frik</h3>
+<p class="text-body-md text-on-surface-variant">9 commandes • <span class="text-primary font-medium">3,150 DZD</span></p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<!-- Rank #3 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-4 transition-all active:scale-[0.98]">
+<div class="size-14 rounded-lg flex items-center justify-center bg-surface-container text-primary-container font-bold text-lg border border-outline-variant shrink-0">
+                3
+            </div>
+<div class="size-14 rounded-lg overflow-hidden bg-surface-container-high shrink-0">
+<img class="w-full h-full object-cover" data-alt="A cold bottle of Selecto, the classic Algerian caramel-flavored soda, sweating with condensation in a bright, energetic light-mode environment. The lighting is crisp and refreshing, highlighting the bubbles and the iconic brand colors, fitting for a modern digital storefront." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEezXpYvv6EoQH5AZbn8YxDVvtC_uBNQ_vyx4_p-lQQ_GwoE02ctz-EGZFUJRjmTSGr2H535ASI0F5331efbEKOy5y6Iy3CZN2b5xFCKqqwcPzpCufhbPgvwCrQRemny7GUQwxv5aPoj-KP-Vp0lPFbaFJjMbsSFWiJOs9DO902lHTQhlU031KRkO0YvTRdXWikJ4NxNuLGuErhHulxBwCmiWN4IZj92mUw_RVblXyiUAJpZ1PiwIq">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-title-md font-semibold truncate">Boisson Sélecto</h3>
+<p class="text-body-md text-on-surface-variant">8 commandes • <span class="text-primary font-medium">1,200 DZD</span></p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<!-- Rank #4 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-3 flex items-center gap-4 transition-all active:scale-[0.98]">
+<div class="size-14 rounded-lg flex items-center justify-center bg-surface-container text-primary-container font-bold text-lg border border-outline-variant shrink-0">
+                4
+            </div>
+<div class="size-14 rounded-lg overflow-hidden bg-surface-container-high shrink-0">
+<img class="w-full h-full object-cover" data-alt="Freshly baked traditional Algerian Pain Maison bread, golden-brown crust with sesame seeds on top, placed on a rustic but clean cloth. Soft morning sunlight streams into a modern bakery, casting gentle shadows and highlighting the texture of the bread, maintaining a high-quality light-mode UI feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkyHt7zd0_-IyREys1T3ye8bpvLaKTRMENnqdMZjnB6w65bP4WgTrjgiWwbsFJhAvNlu9KfNWxYhYBfY3WtBpM_sl8SMeEaNzZunmpKYAJcsWthXlFB3boSbafCwzftQGYSU-aGxsWlbRHZ34pFxkEgqZxja-B1cIRsuePHOKWvWZhaj4FHcE3Rprrq_v4YUmOuP7F70Q3yDuvpl67Tj-V8QfJcFb2RMQfP2qRDgHn0CRn_9jUuk3M">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-title-md font-semibold truncate">Pain Maison</h3>
+<p class="text-body-md text-on-surface-variant">7 commandes • <span class="text-primary font-medium">350 DZD</span></p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+<!-- Status Banner -->
+<div class="flex items-center justify-center gap-2 py-6">
+<span class="material-symbols-outlined text-outline" style="font-size: 14px;">sync</span>
+<p class="text-label-md text-outline">Synchronisé à 13:00</p>
+</div>
+</main>
+<!-- Shared Component: BottomNavBar -->
+
+<script>
+        // Simple micro-interaction for metric toggle
+        const toggleButtons = document.querySelectorAll('.bg-surface-container-low button');
+        toggleButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                toggleButtons.forEach(b => {
+                    b.classList.remove('bg-surface-container-highest', 'text-primary', 'shadow-sm');
+                    b.classList.add('text-outline');
+                });
+                btn.classList.add('bg-surface-container-highest', 'text-primary', 'shadow-sm');
+                btn.classList.remove('text-outline');
+            });
+        });
+
+        // Simple micro-interaction for period selector
+        const periodButtons = document.querySelectorAll('.overflow-x-auto button');
+        periodButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                periodButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-on-primary');
+                    b.classList.add('bg-surface-container', 'text-on-surface-variant');
+                });
+                btn.classList.add('bg-primary', 'text-on-primary');
+                btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+            });
+        });
+    </script>
+
+
+</body></html>

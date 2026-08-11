@@ -1,0 +1,292 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Catalogue - SpeedyGo Merchant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#e9edff",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#94a6ff",
+                        "primary-container": "#2f59af",
+                        "inverse-primary": "#b1c5ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-primary-fixed": "#001946",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "primary": "#0a4096",
+                        "inverse-surface": "#273044",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary": "#4658ac",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#516400",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-variant": "#d9e2fc",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed": "#001257",
+                        "outline-variant": "#c3c6d4",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "background": "#f9f9ff",
+                        "surface": "#f9f9ff",
+                        "surface-container-high": "#e1e8ff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-surface-variant": "#434652",
+                        "on-surface": "#121b2e",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary": "#3c4b00",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-primary-container": "#c7d5ff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "outline": "#747783",
+                        "on-secondary-container": "#24388b",
+                        "surface-dim": "#d1daf4",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "surface-container-low": "#f1f3ff",
+                        "on-background": "#121b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "inset-squish": "12px 16px",
+                        "inset-square": "16px",
+                        "stack-lg": "24px",
+                        "base": "8px",
+                        "margin-horizontal": "16px",
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+        /* Switch styling */
+        .toggle-checkbox:checked { right: 0; border-color: #c7e16d; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #c7e16d; }
+        .toggle-checkbox:checked + .toggle-label:before { transform: translateX(100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface flex flex-col h-screen overflow-hidden">
+<!-- Top App Bar -->
+<header class="w-full sticky top-0 z-50 bg-surface border-b border-outline-variant flex flex-col px-gutter pt-2 pb-3 shadow-sm">
+<div class="flex justify-between items-center min-h-[48px]">
+<div class="flex items-center gap-4">
+<button aria-label="Menu" class="p-2 -ml-2 text-primary hover:bg-surface-container-low rounded-full active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary font-bold tracking-tight">Catalogue</h1>
+</div>
+<div class="flex items-center gap-1">
+<a class="text-primary font-label-lg hover:bg-surface-container-low px-3 py-2 rounded-lg active:scale-95 transition-colors" href="{{DATA:SCREEN:SCREEN_70}}">
+    Réorganiser
+</a>
+<button aria-label="Notifications" class="p-2 text-primary hover:bg-surface-container-low rounded-full active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<!-- Segmented Control -->
+<div class="mt-2 w-full max-w-sm mx-auto flex p-1 bg-surface-container rounded-lg">
+<a class="flex-1 py-1.5 text-center text-on-surface-variant font-label-md rounded-md hover:bg-surface-container-high transition-colors" href="{{DATA:SCREEN:SCREEN_69}}">
+    Produits
+</a>
+<button class="flex-1 py-1.5 text-center bg-surface text-on-surface font-label-md rounded-md shadow-sm border border-outline-variant">
+    Catégories
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-margin-horizontal pt-stack-md pb-24 space-y-stack-lg">
+<!-- Search and Actions -->
+<section class="flex gap-2">
+<div class="relative flex-1">
+<div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="block w-full h-[48px] pl-10 pr-3 py-2 border border-outline-variant rounded bg-surface-container-lowest text-on-surface font-body-md text-body-md focus:ring-primary focus:border-primary placeholder:text-outline-variant" placeholder="Rechercher une catégorie..." type="text">
+</div>
+<button aria-label="Filter" class="h-[48px] px-4 border border-outline-variant rounded bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-container-low active:scale-95 transition-transform">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<!-- Primary Action Button (Desktop priority, visible on mobile too for direct access) -->
+
+</section>
+<!-- Category List -->
+<section class="space-y-stack-md">
+<!-- Category Card 1 (Visible) -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-4 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<div class="flex-1 min-w-0 pl-2">
+<div class="flex flex-col"><span class="font-title-md text-on-surface">Plats traditionnels</span><span class="text-label-md text-on-surface-variant" dir="rtl">أطباق تقليدية</span></div>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+                        12 articles
+                    </p>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<div class="flex flex-col items-center mr-2">
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer min-h-[48px] min-w-[48px] justify-center">
+<input checked="" class="sr-only peer toggle-checkbox" type="checkbox" value="">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[14px] after:left-[6px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all toggle-label"></div>
+</label>
+<span class="font-label-md text-[10px] text-tertiary-container mt-[-8px]">Visible</span>
+</div>
+<button aria-label="More options" class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full min-h-[48px] min-w-[48px] flex justify-center items-center active:scale-95">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Category Card 2 (Visible) -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-4 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<div class="flex-1 min-w-0 pl-2">
+<div class="flex flex-col"><span class="font-title-md text-on-surface">Soupes</span><span class="text-label-md text-on-surface-variant" dir="rtl">شوربات</span></div>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+                        5 articles
+                    </p>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<div class="flex flex-col items-center mr-2">
+<label class="relative inline-flex items-center cursor-pointer min-h-[48px] min-w-[48px] justify-center">
+<input checked="" class="sr-only peer toggle-checkbox" type="checkbox" value="">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[14px] after:left-[6px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all toggle-label"></div>
+</label>
+<span class="font-label-md text-[10px] text-tertiary-container mt-[-8px]">Visible</span>
+</div>
+<button aria-label="More options" class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full min-h-[48px] min-w-[48px] flex justify-center items-center active:scale-95">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Category Card 3 (Visible) -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-4 flex items-center gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<div class="flex-1 min-w-0 pl-2">
+<div class="flex flex-col"><span class="font-title-md text-on-surface">Boissons</span><span class="text-label-md text-on-surface-variant" dir="rtl">مشروبات</span></div>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+                        8 articles
+                    </p>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<div class="flex flex-col items-center mr-2">
+<label class="relative inline-flex items-center cursor-pointer min-h-[48px] min-w-[48px] justify-center">
+<input checked="" class="sr-only peer toggle-checkbox" type="checkbox" value="">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[14px] after:left-[6px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all toggle-label"></div>
+</label>
+<span class="font-label-md text-[10px] text-tertiary-container mt-[-8px]">Visible</span>
+</div>
+<button aria-label="More options" class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full min-h-[48px] min-w-[48px] flex justify-center items-center active:scale-95">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Category Card 4 (Hidden) -->
+<div class="bg-surface-container rounded border border-outline-variant p-4 flex items-center gap-3 opacity-80">
+<div class="flex-1 min-w-0 pl-2">
+<div class="flex flex-col"><span class="font-title-md text-on-surface-variant line-through decoration-outline">Entrées</span><span class="text-label-md text-on-surface-variant" dir="rtl">مقبلات</span></div>
+<div class="flex items-center gap-2 mt-1">
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+                            0 articles
+                        </p>
+<span class="bg-surface-variant text-on-surface-variant font-label-md text-[10px] px-2 py-0.5 rounded border border-outline-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">visibility_off</span> Masqué
+                        </span>
+</div>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0">
+<div class="flex flex-col items-center mr-2">
+<label class="relative inline-flex items-center cursor-pointer min-h-[48px] min-w-[48px] justify-center">
+<input class="sr-only peer toggle-checkbox" type="checkbox" value="">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[14px] after:left-[4px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all toggle-label"></div>
+</label>
+<span class="font-label-md text-[10px] text-outline mt-[-8px]">Masqué</span>
+</div>
+<button aria-label="More options" class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full min-h-[48px] min-w-[48px] flex justify-center items-center active:scale-95">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</section>
+</main><button class="fixed bottom-[100px] right-4 bg-primary text-on-primary h-[48px] px-6 rounded-full shadow-lg flex items-center gap-2 hover:bg-primary-container active:scale-95 transition-transform z-40 font-label-lg"><span class="material-symbols-outlined">add</span><span class="">Ajouter une catégorie</span></button>
+<!-- Floating Action Button (Mobile Primary Action Fallback) -->
+
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 bg-surface shadow-sm md:hidden flex justify-around items-center h-20 px-2 pb-safe border-t border-outline-variant"><!-- Accueil -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-md text-label-md">Accueil</span>
+</a>
+<!-- Commandes -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">receipt_long</span>
+<span class="font-label-md text-label-md">Commandes</span>
+</a>
+<!-- Catalogue (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-3 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined icon-fill mb-1">inventory_2</span>
+<span class="font-label-md text-label-md">Catalogue</span>
+</a>
+<!-- Rapports -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">analytics</span>
+<span class="font-label-md text-label-md">Rapports</span>
+</a>
+<!-- Profil -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-md text-label-md">Profil</span>
+</a></nav>
+
+
+</body></html>

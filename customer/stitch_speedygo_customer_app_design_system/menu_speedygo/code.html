@@ -1,0 +1,254 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Dar El Bahia - Menu SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "outline": "#747783",
+                        "surface-variant": "#d9e2fc",
+                        "secondary-fixed": "#dde1ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary-container": "#516400",
+                        "background": "#f9f9ff",
+                        "primary-container": "#2f59af",
+                        "surface-container-low": "#f1f3ff",
+                        "secondary": "#4658ac",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "primary": "#0a4096",
+                        "surface": "#f9f9ff",
+                        "on-background": "#121b2e",
+                        "on-surface": "#121b2e",
+                        "surface-container": "#e9edff",
+                        "on-secondary-container": "#24388b",
+                        "on-surface-variant": "#434652",
+                        "secondary-container": "#94a6ff",
+                        "tertiary": "#3c4b00",
+                        "on-tertiary-container": "#c7e16d",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "8px",
+                        "xl": "12px",
+                        "2xl": "16px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "gutter-mobile": "12px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "md": "16px"
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 glass-effect border-b border-outline-variant/10">
+<div class="flex items-center justify-between px-margin-mobile h-16">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container active:scale-95 transition-all">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-title-lg text-title-lg text-on-surface">Dar El Bahia</h1>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-md font-label-md text-on-surface-variant">4.8 (120+) • Gastronomie Algérienne</span>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined text-primary">search</span>
+</button>
+</div>
+<!-- Category Tabs -->
+<nav class="flex overflow-x-auto no-scrollbar gap-2 px-margin-mobile pb-3 mt-1 scroll-smooth">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-transform">Populaires</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-high">Entrées</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-high">Plats</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-high">Grillades</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-high">Boissons</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface-variant font-label-lg text-label-lg whitespace-nowrap active:scale-95 transition-transform hover:bg-surface-container-high">Desserts</button>
+</nav>
+</header>
+<main class="mt-4 space-y-8">
+<!-- Hero Section/Promo -->
+<section class="px-margin-mobile">
+<div class="relative w-full h-48 rounded-2xl overflow-hidden shadow-lg group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A luxurious interior shot of a modern Algerian restaurant 'Dar El Bahia', showing elegant traditional decor mixed with sleek contemporary furniture. Warm ambient lighting glows over white-clothed tables, with hints of copper ornaments and vibrant Mediterranean plants. The atmosphere is upscale, clean, and inviting, perfectly capturing a premium dining experience in light mode." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD47o3H1jI8WD259MLFlIHQw6zJQjEm-WEX97muQbPFVbj-IXPSGbjNBeYXL3ZTpiHMLGVpt4gAjvXE4vG8FQpoAH3F4kPBmu6hQ6AgsCq9-0IT8mb301CnZgG2s33bWa5LhZGHHgtGUxgRdUXHv77ewBhnR9jt8BJ1ZeX-6CCaw8PszeYhyMYQ-TKZBjL_s-MGKTVn-dh2t_xfkURrWiWrVQJlb_WBqj6mYWB-I0aJle_bK44CEzJf">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container text-label-sm font-label-sm px-2 py-1 rounded mb-2 inline-block">OUVERT</span>
+<p class="text-white font-title-md text-title-md">Livraison gratuite dès 2500 DZD</p>
+</div>
+</div>
+</section>
+<!-- Populaires Section -->
+<section class="px-margin-mobile space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Populaires</h2>
+<span class="material-symbols-outlined text-primary">local_fire_department</span>
+</div>
+<!-- Product Card 1: Burger -->
+<div class="flex gap-4 p-4 bg-surface-container-lowest rounded-2xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/10 active:scale-[0.98] transition-transform">
+<div class="flex-1 space-y-2">
+<div class="flex items-center gap-2">
+<span class="bg-tertiary text-on-tertiary text-[10px] font-bold px-1.5 py-0.5 rounded-sm uppercase tracking-wider">Bestseller</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Burger au poulet grillé</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Filet de poulet mariné, épices algériennes, sauce maison, salade croquante.</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-title-md text-title-md text-primary">850 DZD</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-xl bg-primary text-on-primary shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+<div class="w-24 h-24 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A gourmet chicken burger presented on a rustic wooden board. The chicken is perfectly charred with Algerian spices visible, topped with melting cheese and fresh greens. The lighting is bright and professional, highlighting the textures of the brioche bun and juicy meat. High-end food photography style with soft bokeh background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADlqHSfyg0pT78dmOrVwjqDPJYCzzXrs8orjtLqTajIKCocYgLpohlDDIVh4_LAdyXCmG7niGXZfoNMlqrUMJEnPhV71jWfPJhH5Dd3mNrnRuI2Yd-p-9sgt6QJieC02RBAJ8-3NHY0JrRKdFR2pl5MagL0C58bnBTswFa5BVoLdp5DW0du6Doxd0Y16rKIsdjET1gYiojhwxy3a2DaNE_4Oi_hZoKr43r_1iUusRVBDM7MeZTLkQq">
+</div>
+</div>
+<!-- Product Card 2: Couscous -->
+<div class="flex gap-4 p-4 bg-surface-container-lowest rounded-2xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/10 active:scale-[0.98] transition-transform">
+<div class="flex-1 space-y-2">
+<h3 class="font-title-md text-title-md text-on-surface">Couscous Royal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Semoule fine, légumes frais, agneau tendre, merguez, pois chiches et bouillon savoureux.</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-title-md text-title-md text-primary">1,450 DZD</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-xl bg-primary text-on-primary shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+<div class="w-24 h-24 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A traditional Algerian Couscous Royal served in a classic terracotta dish. Generous portions of tender lamb, grilled merguez, and colorful vegetables rest atop a fluffy bed of fine semoule. Steam gently rises from the dish, set against a clean, bright Mediterranean background. Professional food styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjHcmC8oKe7CHoNAvMq17H8-qGDKFAbd1r8zz1QilV1Kdty-F2IXznvjB6YSKU80FDuVN5Ybj47dbyXqcLvvfvp5Y0GMBR8um9geIO62iHIwVGWou7GoK2s8_kxL9bjKv-VSkm8lJhVGDKK9_jO4yiiIIN6cwUSzYogYDX9NkYmBhS-42_98uD1P5tCYc2syRTHte5bqZcsKxRRzPM6FMFchi2NIgOV3heWUMmBOVzHStjd-K9SedH">
+</div>
+</div>
+</section>
+<!-- Plats Section -->
+<section class="px-margin-mobile space-y-4">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Plats Principaux</h2>
+<!-- Product Card 3: Tajine -->
+<div class="flex gap-4 p-4 bg-surface-container-lowest rounded-2xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/10 active:scale-[0.98] transition-transform">
+<div class="flex-1 space-y-2">
+<h3 class="font-title-md text-title-md text-on-surface">Tajine Zitoun</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Poulet mijoté aux olives vertes, carottes et sauce safranée traditionnelle.</p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-title-md text-title-md text-primary">950 DZD</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-xl bg-primary text-on-primary shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+<div class="w-24 h-24 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A close-up of Tajine Zitoun, featuring golden-brown chicken pieces smothered in a rich yellow sauce with vibrant green olives and sliced carrots. The dish is presented in a modern white ceramic plate with fresh parsley garnish. Bright, clean lighting showcasing the culinary textures of the Algerian cuisine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKsAkPVO38RpIDkSrqCk8Mu_WoXCfXiQcB8FsC1exI2SsHR4jKCcTlapp_bHx73pERC8WKkZ1oQJB88zdN1lWVmbMc2LUJrJ8X_owG1cEFrFR9YvA-LfbMh6XDvLMwPB8La4uxM3NMQeLhWxfI9yjFlm4Rg4KWweABaPWzsbh2bbBTgjGq5k1t4cXFHe7-KPacMvtni1ONaATP8yLMP5f2CFoa67VqZ77Wa5iH1H2qu9N7LkNbluTX">
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Basket & Order Status Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-[60] px-margin-mobile pb-safe bg-gradient-to-t from-background via-background/90 to-transparent">
+<!-- Order Progress Context -->
+<div class="mb-4 bg-on-surface text-surface-container-lowest p-3 rounded-2xl shadow-xl flex items-center justify-between animate-bounce-subtle">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">delivery_dining</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] opacity-70 uppercase font-bold tracking-widest">En cours • #SG-260803-1842</span>
+<span class="text-label-md font-semibold">Arrivée dans 12 min</span>
+</div>
+</div>
+<div class="flex -space-x-2">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<div class="w-2 h-2 rounded-full bg-tertiary/40 ml-1"></div>
+<div class="w-2 h-2 rounded-full bg-tertiary/20 ml-1"></div>
+</div>
+</div>
+<!-- Main CTA Basket -->
+<button class="w-full bg-primary h-14 rounded-2xl flex items-center justify-between px-6 mb-4 shadow-2xl shadow-primary/40 active:scale-[0.97] transition-all">
+<div class="flex items-center gap-3">
+<div class="relative">
+<span class="material-symbols-outlined text-on-primary">shopping_bag</span>
+<span class="absolute -top-2 -right-2 bg-tertiary text-on-tertiary text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold border-2 border-primary">2</span>
+</div>
+<span class="text-on-primary font-title-md text-title-md">Voir le panier</span>
+</div>
+<span class="text-on-primary font-title-md text-title-md">2,300 DZD</span>
+</button>
+</div>
+<script>
+        // Micro-interactions for tabs
+        const tabs = document.querySelectorAll('nav button');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('bg-primary', 'text-on-primary');
+                    t.classList.add('bg-surface-container', 'text-on-surface-variant');
+                });
+                tab.classList.add('bg-primary', 'text-on-primary');
+                tab.classList.remove('bg-surface-container', 'text-on-surface-variant');
+            });
+        });
+
+        // Header shadow on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+<style>
+        @keyframes bounce-subtle {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-4px); }
+        }
+        .animate-bounce-subtle {
+            animation: bounce-subtle 3s ease-in-out infinite;
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 16px);
+        }
+    </style>
+</body></html>

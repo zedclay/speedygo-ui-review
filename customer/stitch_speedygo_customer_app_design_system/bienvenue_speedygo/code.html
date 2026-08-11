@@ -1,0 +1,252 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>SpeedyGo - Bienvenue</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#273044",
+                        "on-secondary-fixed": "#001257",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-secondary-container": "#24388b",
+                        "tertiary": "#3c4b00",
+                        "surface": "#f9f9ff",
+                        "surface-variant": "#d9e2fc",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-tint": "#315bb1",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-primary-container": "#c7d5ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed": "#001946",
+                        "secondary-container": "#94a6ff",
+                        "on-surface-variant": "#434652",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "primary": "#0a4096",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "primary-container": "#2f59af",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-surface": "#121b2e",
+                        "tertiary-container": "#516400",
+                        "surface-container": "#e9edff",
+                        "secondary-fixed": "#dde1ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c3c6d4",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9ff",
+                        "on-background": "#121b2e",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e1e8ff",
+                        "surface-dim": "#d1daf4",
+                        "primary-fixed": "#d9e2ff",
+                        "outline": "#747783",
+                        "secondary": "#4658ac",
+                        "inverse-primary": "#b1c5ff",
+                        "on-secondary": "#ffffff",
+                        "brand-green": "#BBD562"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin-mobile": "16px",
+                        "gutter-mobile": "12px",
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .onboarding-dot {
+            transition: all 0.3s ease;
+        }
+        .dot-active {
+            width: 24px;
+            background-color: #0a4096;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-hidden h-screen flex flex-col">
+<!-- TopAppBar (Suppressed default nav for onboarding) -->
+<header class="flex justify-between items-center px-margin-mobile h-16 w-full z-10">
+
+<button class="text-primary font-label-lg text-label-lg hover:bg-surface-container transition-colors px-4 py-2 rounded-xl">
+            Passer
+        </button>
+</header>
+<!-- Main Content Area: Horizontal Pager -->
+<main class="flex-grow flex flex-col relative overflow-hidden">
+<div class="flex flex-1 overflow-x-auto snap-x snap-mandatory hide-scrollbar" id="pager">
+<!-- Slide 1: Découvrez -->
+<section class="min-w-full h-full snap-start flex flex-col px-margin-mobile pt-4">
+<div class="relative w-full aspect-square rounded-3xl overflow-hidden shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="High-end professional photography of a modern Algerian bakery counter filled with fresh traditional bread and pastries. The lighting is warm and inviting, highlighting textures of golden crusts against a clean, minimalist interior design. The style is premium and cinematic, emphasizing local authenticity and quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMeosuo9p_HQm7u_tqaXNkYDnHp25RNhtd8VfIQ92zJ24lhN-v3qCL3t-sSjGGIc39Cmibcv_tzwz6UmJNH08n3kjXxPBUgd-JaeydCi3YDnNuIx8F1r-n0OyboNQmm8Gf3r_FDlx1Ta0lKj4RDcCS2tqTIuN7p53GxDwayxHo7bza0aiDfuGUJbCFb5qHHkclnaIVO2kPcyuwKrpjgU2jLRV_Iql33pVLUeT1DGB3vPhMGO2Uie7H">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="mt-8">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-3">Découvrez</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Explorez les meilleurs restaurants et commerces de votre quartier. Boulangeries, pharmacies et plus encore, à portée de main.
+                    </p>
+</div>
+</section>
+<!-- Slide 2: Commandez -->
+<section class="min-w-full h-full snap-start flex flex-col px-margin-mobile pt-4">
+<div class="relative w-full aspect-square rounded-3xl overflow-hidden shadow-sm border border-outline-variant/10">
+<img class="w-full h-full object-cover" data-alt="A premium close-up shot of an Algerian CIB card and a smartphone displaying a secure payment confirmation interface. The background shows a blurry, elegant cafe setting in Algiers. The lighting is soft and professional, with cool blue accents reflecting the SpeedyGo brand identity and local financial trust." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBtKzeRJVYVCV9G74cBEszHSqaHvs3uNFspp2KlyykTdU7pg7EI5uk5P9MhPd_RtwgGrsBHOAA8wjsfRoiRL2NWytKE6GngN2x6adE0d8HAt2JSQzGFYD22rQy9F5rPQkQfSIhRMJXX2lkyArS_YVRB2GxXlr6MIXEyytJFQ1zM6xS3IqR9SKIl9AsWhni__TnaMYaSaAHT8e0JJmUZJ0qINv1LkC4CnP-g8SMvf6Xn2_S5ri7eOMO">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+<div class="mt-8">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-3">Commandez</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Des prix transparents, des frais de livraison réduits et un paiement sécurisé. Payez en espèces ou par CIB/EDAHABIA.
+                    </p>
+</div>
+</section>
+<!-- Slide 3: Suivez -->
+<section class="min-w-full h-full snap-start flex flex-col px-margin-mobile pt-4">
+<div class="relative w-full aspect-square rounded-3xl overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="absolute inset-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A stylized 3D rendered map of an Algerian city district showing a delivery bike icon moving along a route. The map uses a clean, high-contrast modern UI style with soft shadows. Glowing indicators represent real-time tracking, set against a background of high-end logistics aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQyO0uqRKOHgBwTNhWfM3fLewf7qMFIIMs156Gl0aegfjmFVtNMy3gaZA8jj4Rn67FTTqU1mIuuRLRTKtWFr8f9R21g1KuBBUo73DQDMMTzJVVhqlLBwNu2L8bknWoSQZI0KBbRbUXELaG2otc9m2sD0Vg5OQu9CHuOWddEWgMagllVjjLtjrOj1FT5SXIY9oW50FfQ3sQiVjJ9-Ib4UeEfz7-GTYWlcCqkxyX7zQyI93HLnRu4IBV">
+</div>
+<!-- Live Tracking Overlay Mockup -->
+<div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-primary/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-brand-green flex items-center justify-center text-on-tertiary">
+<span class="material-symbols-outlined text-on-tertiary" style="font-variation-settings: 'FILL' 1;">directions_bike</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-primary">Le livreur arrive</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Arrivée prévue dans 8 min</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-3">Suivez</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Suivez votre commande en temps réel, de la préparation en cuisine jusqu'à votre porte avec notre suivi en direct sur carte.
+                    </p>
+</div>
+</section>
+</div>
+</main>
+<!-- Bottom Actions -->
+<footer class="px-margin-mobile pb-safe pt-4 mb-8 bg-background">
+<div class="flex flex-col items-center gap-8">
+<!-- Progress Dots -->
+<div class="flex gap-2" id="dots-container">
+<div class="onboarding-dot h-2 w-2 rounded-full dot-active"></div>
+<div class="onboarding-dot h-2 w-2 rounded-full bg-outline-variant"></div>
+<div class="onboarding-dot h-2 w-2 rounded-full bg-outline-variant"></div>
+</div>
+<!-- Sticky Primary Button -->
+<button class="w-full h-14 text-on-primary font-title-md text-title-md rounded-xl shadow-md transition-all active:scale-[0.98] hover:bg-primary-container bg-primary" id="next-btn">Suivant</button>
+</div>
+</footer>
+<script>
+        const pager = document.getElementById('pager');
+        const dots = document.querySelectorAll('.onboarding-dot');
+        const nextBtn = document.getElementById('next-btn');
+        let currentIndex = 0;
+
+        pager.addEventListener('scroll', () => {
+            const index = Math.round(pager.scrollLeft / pager.clientWidth);
+            if (index !== currentIndex) {
+                currentIndex = index;
+                updateDots(currentIndex);
+                updateButton(currentIndex);
+            }
+        });
+
+        nextBtn.addEventListener('click', () => {
+            if (currentIndex < 2) {
+                pager.scrollTo({
+                    left: (currentIndex + 1) * pager.clientWidth,
+                    behavior: 'smooth'
+                });
+            } else {
+                // Navigate to Login/Home or Success
+                alert('Bienvenue sur SpeedyGo!');
+            }
+        });
+
+        function updateDots(index) {
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.classList.add('dot-active');
+                    dot.classList.remove('bg-outline-variant');
+                } else {
+                    dot.classList.remove('dot-active');
+                    dot.classList.add('bg-outline-variant');
+                }
+            });
+        }
+
+        function updateButton(index) {
+            if (index === 2) {
+                nextBtn.textContent = 'Commencer';
+                nextBtn.classList.add('bg-brand-green', 'text-on-tertiary-fixed');
+                nextBtn.classList.remove('bg-primary');
+            } else {
+                nextBtn.textContent = 'Suivant';
+                nextBtn.classList.remove('bg-brand-green', 'text-on-tertiary-fixed');
+                nextBtn.classList.add('bg-primary');
+            }
+        }
+    </script>
+
+
+</body></html>

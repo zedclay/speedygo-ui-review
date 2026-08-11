@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SpeedyGo - Verification Resubmission</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-highest": "#e2e2ea",
+                        "surface-variant": "#e2e2ea",
+                        "surface-container-high": "#e8e7ef",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eeedf5",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-dim": "#dad9e1",
+                        "inverse-surface": "#2f3036",
+                        "tertiary": "#3c4b00",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#24388b",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-background": "#1a1b21",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f3f3fb",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "inverse-primary": "#b1c5ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-container": "#94a6ff",
+                        "secondary": "#4658ac",
+                        "on-primary-fixed": "#001946",
+                        "surface-tint": "#315bb1",
+                        "on-tertiary-fixed": "#171e00",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface": "#faf8ff",
+                        "secondary-fixed": "#dde1ff",
+                        "background": "#faf8ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface-variant": "#434652",
+                        "inverse-on-surface": "#f0f0f8",
+                        "tertiary-container": "#516400",
+                        "outline-variant": "#c3c6d4",
+                        "primary-container": "#2f59af",
+                        "primary": "#0a4096",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "outline": "#747783",
+                        "on-surface": "#1a1b21",
+                        "surface-bright": "#faf8ff"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    spacing: {
+                        "stack-lg": "24px",
+                        "touch-target": "48px",
+                        "gutter": "12px",
+                        "stack-md": "16px",
+                        "edge-margin": "16px",
+                        "unit": "4px",
+                        "stack-sm": "8px"
+                    },
+                    fontFamily: {
+                        "price-display": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    fontSize: {
+                        "price-display": ["32px", { lineHeight: "40px", fontWeight: "800" }],
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }],
+                        "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }],
+                        "headline-md": ["22px", { lineHeight: "28px", fontWeight: "700" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "headline-sm": ["18px", { lineHeight: "24px", fontWeight: "600" }],
+                        "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "body-lg": ["18px", { lineHeight: "26px", fontWeight: "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen max-w-[390px] mx-auto overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="bg-surface-container-lowest text-on-surface shadow-sm flex items-center w-full px-edge-margin h-[72px] sticky top-0 z-50">
+<button aria-label="Go back" class="w-touch-target h-touch-target flex items-center justify-center -ml-3 mr-2">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="text-headline-sm font-headline-sm">Corrections requises</h1>
+<span class="text-label-md font-label-md text-on-surface-variant">Yacine Mansouri · Dossier #DRV-260803</span>
+</div>
+</header>
+<main class="flex-1 pb-[140px] px-edge-margin pt-stack-md flex flex-col gap-stack-lg">
+<!-- Status Summary -->
+<div class="bg-error-container text-on-error-container p-stack-md rounded-lg flex items-start gap-gutter border border-error-container/20">
+<span class="material-symbols-outlined mt-0.5 text-error" style="font-variation-settings: 'FILL' 1;">error</span>
+<div class="flex flex-col gap-unit">
+<h2 class="text-label-lg font-label-lg font-bold">1 correction requise</h2>
+<p class="text-body-md font-body-md leading-tight">
+                Corrigez l’élément ci-dessous pour poursuivre la vérification de votre compte.
+            </p>
+</div>
+</div>
+<div class="flex flex-col gap-stack-md">
+<!-- Correction Card -->
+<div class="bg-surface-container-lowest rounded-lg p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex flex-col gap-stack-md">
+<div class="flex justify-between items-center">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Permis de conduire</h3>
+<span class="bg-error-container text-error px-2 py-1 rounded-full text-label-md font-label-md uppercase tracking-wide">À CORRIGER</span>
+</div>
+<div class="flex gap-gutter items-start">
+<div class="w-16 h-12 bg-surface-container rounded border border-outline-variant flex items-center justify-center shrink-0 overflow-hidden">
+<span class="material-symbols-outlined text-outline-variant">image</span>
+</div>
+<div class="flex flex-col gap-unit">
+<p class="text-label-lg font-label-lg text-error">Raison : Photo du recto floue ou illisible.</p>
+<p class="text-body-md font-body-md text-on-surface-variant">Instruction : Reprenez une photo nette, bien éclairée, avec tous les textes visibles.</p>
+</div>
+</div>
+<button class="w-full h-touch-target bg-surface-container-low text-primary border border-primary/30 border-dashed rounded-lg flex items-center justify-center gap-stack-sm hover:bg-surface-container transition-colors focus:ring-2 focus:ring-primary focus:outline-none">
+<span class="material-symbols-outlined text-primary">photo_camera</span>
+<span class="text-label-lg font-label-lg">Remplacer la photo</span>
+</button>
+</div>
+</div>
+<!-- Approved Information -->
+<div class="flex flex-col gap-stack-md">
+<details class="group bg-surface-container-lowest rounded-lg shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant overflow-hidden">
+<summary class="flex items-center justify-between p-stack-md cursor-pointer list-none focus:outline-none focus:bg-surface-container-low transition-colors">
+<h2 class="text-label-lg font-label-lg text-on-surface font-semibold">Éléments déjà validés (2)</h2>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200 group-open:rotate-180">expand_more</span>
+</summary>
+<div class="flex flex-col border-t border-surface-variant bg-surface-bright">
+<div class="flex items-center gap-gutter p-stack-md border-b border-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">check</span>
+<span class="text-body-md font-body-md text-on-surface">Pièce d'identité</span>
+</div>
+<div class="flex items-center gap-gutter p-stack-md">
+<span class="material-symbols-outlined text-[20px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">check</span>
+<span class="text-body-md font-body-md text-on-surface">Informations du véhicule</span>
+</div>
+</div>
+</details>
+</div>
+</main>
+<!-- Sticky Footer Actions -->
+<div class="fixed bottom-0 w-full max-w-[390px] bg-surface-container-lowest border-t border-surface-variant p-edge-margin flex flex-col gap-stack-sm shadow-[0_-4px_12px_rgba(0,0,0,0.05)] z-40">
+<button class="w-full h-touch-target bg-primary text-on-primary rounded-lg text-headline-sm font-headline-sm flex items-center justify-center shadow-md focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:outline-none opacity-50 cursor-not-allowed" disabled="true">
+            Renvoyer mon dossier
+        </button>
+<button class="w-full h-10 text-primary rounded-lg text-label-lg font-label-lg flex items-center justify-center hover:bg-surface-container-low transition-colors focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:outline-none">
+            Enregistrer et continuer plus tard
+        </button>
+</div>
+</body></html>

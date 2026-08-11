@@ -1,0 +1,297 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Détails du Produit - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#3c4b00",
+                        "on-primary-container": "#c7d5ff",
+                        "on-secondary-fixed": "#001257",
+                        "surface-dim": "#d1daf4",
+                        "surface": "#f9f9ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary": "#0a4096",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#121b2e",
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-surface-variant": "#434652",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-background": "#121b2e",
+                        "secondary-fixed": "#dde1ff",
+                        "on-secondary-container": "#24388b",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-bright": "#f9f9ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-high": "#e1e8ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-fixed": "#001946",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#2f59af",
+                        "background": "#f9f9ff",
+                        "secondary-container": "#94a6ff",
+                        "tertiary-container": "#516400",
+                        "surface-variant": "#d9e2fc",
+                        "surface-tint": "#315bb1",
+                        "inverse-surface": "#273044",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-low": "#f1f3ff",
+                        "secondary": "#4658ac",
+                        "error": "#ba1a1a",
+                        "outline": "#747783",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-container": "#e9edff",
+                        "on-tertiary-fixed": "#171e00",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "32px",
+                        "lg": "24px",
+                        "gutter-mobile": "12px",
+                        "sm": "8px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrim-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.5) 100%);
+        }
+        .elevation-1 {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            border: 1px solid #E2E8F0;
+        }
+        .order-bar-pulse {
+            animation: pulse-light 2s infinite;
+        }
+        @keyframes pulse-light {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        /* Custom scroll hiding for clean mobile feel */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+        body {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar (Integrated into Hero) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-4 h-16 w-full pointer-events-none">
+<button class="pointer-events-auto w-10 h-10 flex items-center justify-center rounded-full bg-white/20 backdrop-blur-md text-white active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex gap-2">
+<button class="pointer-events-auto w-10 h-10 flex items-center justify-center rounded-full bg-white/20 backdrop-blur-md text-white active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="pointer-events-auto w-10 h-10 flex items-center justify-center rounded-full bg-white/20 backdrop-blur-md text-white active:scale-95 transition-transform duration-100">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</header>
+<main class="pb-48">
+<!-- Hero Image Section -->
+<section class="relative w-full h-[45vh]">
+<div class="w-full h-full bg-cover bg-center" data-alt="A gourmet grilled chicken burger shot in high-definition top-down angle. The chicken is perfectly charred with grill marks, nestled between artisanal brioche buns, with crisp green lettuce and melting cheese visible. Professional food photography lighting with a soft bokeh background and warm, appetizing tones consistent with a premium delivery app aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDyIoRKVaSZbTUpa-T3m72QP5KFyshA1YIYG9DvLtxrA-wt_tmf0DM3SwpL26jo0hFCM9--6WsDIzu4eKaY2W0llPzniEiF2OIp9Zdd_GoNaRtx-oC9sdP4W1nHMpHzpkThLw5OEChCWBgz5bgknSj9FqQhQMlWICUy2nzZdCIw6YiltnwZhvOjng0lSPpRO_dLt-iu2Gex19Y_pDCf4T9_ThbzkLeAaZ-eTOqNtb7wAyXepaJNLUob')"></div>
+<div class="absolute inset-0 scrim-gradient"></div>
+</section>
+<!-- Content Container -->
+<div class="relative -mt-8 bg-surface rounded-t-[32px] px-margin-mobile pt-lg flex flex-col gap-6">
+<!-- Title & Price Section -->
+<section class="flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Burger au poulet grillé</h1>
+<div class="flex items-center gap-1 mt-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">storefront</span>
+<span class="font-label-lg text-label-lg">Dar El Bahia</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">850 DZD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Par Portion</span>
+</div>
+</div>
+<!-- Badges -->
+<div class="flex flex-wrap gap-2 mt-2">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Disponible
+                    </div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+                        10-15 min
+                    </div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">star</span>
+                        4.8 (120+)
+                    </div>
+</div>
+</section>
+<!-- Description -->
+<section class="flex flex-col gap-2">
+<h2 class="font-title-md text-title-md text-on-surface">Description</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Filet de poulet mariné, grillé à la perfection, servi avec une salade fraîche et notre sauce maison signature. Un classique revisité avec des ingrédients locaux de première qualité.
+                </p>
+</section>
+<!-- Customization Preview (Optional visual hook) -->
+<section class="flex flex-col gap-4 p-4 rounded-xl bg-surface-container-low elevation-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined">tune</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md">Personnaliser votre burger</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Suppléments, sauce, boissons...</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+</section>
+<!-- Ingredients / Nutrition (Bento Style) -->
+<section class="grid grid-cols-2 gap-3">
+<div class="p-3 bg-white rounded-xl elevation-1 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Protéines</span>
+<span class="font-title-md text-title-md text-on-surface">32g</span>
+</div>
+<div class="p-3 bg-white rounded-xl elevation-1 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Calories</span>
+<span class="font-title-md text-title-md text-on-surface">450 kcal</span>
+</div>
+</section>
+</div>
+</main>
+<!-- Sticky Bottom Layout -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface flex flex-col border-t border-outline-variant/30">
+<!-- Active Order Tracking Bar (Requirement) -->
+<div class="bg-primary px-4 py-2 flex items-center justify-between order-bar-pulse">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-[20px]">delivery_dining</span>
+<span class="text-white font-label-md text-label-md">Commande #SG-260803-1842 en cours</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="text-white font-label-sm text-label-sm">Voir</span>
+<span class="material-symbols-outlined text-white text-[16px]">chevron_right</span>
+</div>
+</div>
+<!-- Primary CTA Area -->
+<div class="p-4 flex gap-4 items-center bg-white shadow-[-4px_0_12px_rgba(47,89,175,0.08)]">
+<div class="flex items-center border border-outline rounded-xl h-14 px-2">
+<button class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<span class="w-8 text-center font-title-md text-title-md">1</span>
+<button class="w-10 h-10 flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<button class="flex-1 h-14 bg-primary-container text-on-primary-container rounded-xl flex items-center justify-between px-6 active:scale-[0.98] transition-transform duration-100">
+<span class="font-title-md text-title-md">Personnaliser</span>
+<div class="flex items-center gap-2">
+<span class="w-[1px] h-4 bg-on-primary-container/30"></span>
+<span class="font-title-md text-title-md">850 DZD</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+        // Simple scroll effect for top bar transparency
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white', 'shadow-sm', 'text-on-surface');
+                header.classList.remove('text-white');
+                // Target buttons to change background from translucent to solid/surface-container
+                const buttons = header.querySelectorAll('button');
+                buttons.forEach(btn => {
+                    btn.classList.add('bg-surface-container-low', 'text-on-surface');
+                    btn.classList.remove('bg-white/20', 'text-white');
+                });
+            } else {
+                header.classList.remove('bg-white', 'shadow-sm', 'text-on-surface');
+                header.classList.add('text-white');
+                const buttons = header.querySelectorAll('button');
+                buttons.forEach(btn => {
+                    btn.classList.remove('bg-surface-container-low', 'text-on-surface');
+                    btn.classList.add('bg-white/20', 'text-white');
+                });
+            }
+        });
+
+        // Toggle favorite state
+        const favBtn = document.querySelector('button .material-symbols-outlined:contains("favorite")');
+        // Since :contains isn't standard, we iterate
+        document.querySelectorAll('button').forEach(btn => {
+            if(btn.innerHTML.includes('favorite')) {
+                btn.addEventListener('click', () => {
+                    const icon = btn.querySelector('.material-symbols-outlined');
+                    const isFilled = icon.style.fontVariationSettings.includes("'FILL' 1");
+                    icon.style.fontVariationSettings = isFilled ? "'FILL' 0" : "'FILL' 1";
+                    icon.classList.toggle('text-error', !isFilled);
+                });
+            }
+        });
+    </script>
+</body></html>

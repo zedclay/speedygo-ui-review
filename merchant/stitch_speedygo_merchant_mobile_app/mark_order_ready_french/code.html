@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mark Order Ready - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#001946",
+                        "outline-variant": "#c3c6d4",
+                        "inverse-primary": "#b1c5ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-secondary-fixed": "#001257",
+                        "surface-container": "#e9edff",
+                        "surface-dim": "#d1daf4",
+                        "on-primary-container": "#c7d5ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "secondary-container": "#94a6ff",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#d9e2fc",
+                        "on-surface-variant": "#434652",
+                        "surface": "#f9f9ff",
+                        "tertiary": "#3c4b00",
+                        "surface-container-highest": "#d9e2fc",
+                        "inverse-surface": "#273044",
+                        "surface-container-low": "#f1f3ff",
+                        "on-error": "#ffffff",
+                        "on-background": "#121b2e",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-tint": "#315bb1",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-container-high": "#e1e8ff",
+                        "primary-container": "#2f59af",
+                        "surface-bright": "#f9f9ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "tertiary-container": "#516400",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary": "#4658ac",
+                        "on-tertiary-container": "#c7e16d",
+                        "inverse-on-surface": "#edf0ff",
+                        "primary": "#0a4096",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#24388b",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#747783",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#121b2e",
+                        "background": "#f9f9ff",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-horizontal": "16px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px",
+                        "inset-square": "16px",
+                        "base": "8px",
+                        "stack-md": "12px",
+                        "stack-sm": "4px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- Top App Bar (Task Focused, Custom for this view, suppressing standard nav) -->
+<header class="fixed top-0 w-full z-50 bg-surface shadow-[0_2px_8px_rgba(0,0,0,0.04)] px-inset-square h-14 flex items-center justify-between border-b border-outline-variant">
+<div class="flex items-center gap-2">
+<button class="text-on-surface-variant hover:bg-surface-container-high p-2 rounded-full transition-all duration-200 active:scale-95 flex items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary">#SG-260803-1842</span>
+</div>
+</div>
+<div class="flex items-center bg-tertiary-container/10 px-3 py-1 rounded-full border border-tertiary-fixed">
+<span class="material-symbols-outlined text-tertiary-container text-[16px] mr-1">cooking</span>
+<span class="font-label-md text-label-md text-tertiary-container">En préparation</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20 pb-32 px-margin-horizontal md:px-auto max-w-3xl mx-auto w-full">
+<!-- Checklist Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-4 mb-stack-lg border border-surface-container-highest">
+<h2 class="font-title-lg text-title-lg text-on-surface mb-stack-md flex items-center gap-2"><div class="flex items-center justify-between w-full"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">checklist</span>Liste de colisage</div><div class="flex items-center gap-3"><span class="text-label-md text-on-surface-variant">0/5 vérifiés</span><button class="text-primary font-label-lg hover:bg-primary/5 px-2 py-1 rounded transition-colors">✓ Tout est emballé</button></div></div></h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Vérifiez que tous les éléments de la commande sont bien emballés avant de la marquer prête.</p>
+<div class="space-y-0">
+<!-- Item 1 -->
+<label class="flex items-start gap-3 py-3 border-b border-outline-variant/30 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox">
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">1x Couscous Royal</span>
+</div>
+</div>
+</label>
+<!-- Item 2 -->
+<label class="flex items-start gap-3 py-3 border-b border-outline-variant/30 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox">
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">1x Chorba Frik</span>
+</div>
+</div>
+</label>
+<!-- Item 3 -->
+<label class="flex items-start gap-3 py-3 border-b border-outline-variant/30 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox">
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">2x Pain</span>
+</div>
+</div>
+</label>
+<!-- Item 4 -->
+<label class="flex items-start gap-3 py-3 border-b border-outline-variant/30 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox">
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">1x Boisson (Sélecto 1L)</span>
+</div>
+</div>
+</label>
+<!-- Extras -->
+<label class="flex items-start gap-3 py-3 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary" type="checkbox">
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<span class="font-title-md text-title-md text-on-surface group-hover:text-primary transition-colors">Couverts &amp; Serviettes</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+<!-- Note Client -->
+<div class="bg-error-container/20 rounded-xl p-4 mb-stack-lg border border-error-container">
+<h3 class="font-label-lg text-label-lg text-on-error-container mb-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+                Note Client
+            </h3>
+<p class="font-title-md text-title-md text-on-surface font-bold">"Sans piment"</p>
+</div>
+<!-- Driver Details -->
+
+</main>
+<!-- Sticky Bottom Actions -->
+
+
+
+
+
+<div class="fixed bottom-0 left-0 right-0 bg-surface border-t border-outline-variant/30 z-50 flex flex-col px-5 pb-5 pt-4 gap-3 shadow-[0_-4px_16px_rgba(0,0,0,0.04)]">
+  <button class="w-full h-[56px] bg-primary-container text-on-primary rounded-xl font-bold text-title-md flex items-center justify-center transition-all active:scale-[0.98] shadow-sm">
+    Confirmer et marquer prêt
+  </button>
+  <button class="w-full h-[52px] bg-surface border border-primary text-primary rounded-xl font-bold text-title-md flex items-center justify-center transition-all active:scale-[0.98]">
+    Retour
+  </button>
+</div></body></html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Paramètres de Langue - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-tint": "#315bb1",
+                        "secondary": "#4658ac",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary-fixed": "#001257",
+                        "primary-container": "#2f59af",
+                        "on-surface-variant": "#434652",
+                        "secondary-fixed": "#dde1ff",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "surface-dim": "#d1daf4",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "primary": "#0a4096",
+                        "surface-bright": "#f9f9ff",
+                        "surface-variant": "#d9e2fc",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary-container": "#516400",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#edf0ff",
+                        "tertiary": "#3c4b00",
+                        "outline": "#747783",
+                        "on-surface": "#121b2e",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-low": "#f1f3ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#24388b",
+                        "on-primary-fixed": "#001946",
+                        "on-background": "#121b2e",
+                        "background": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container-high": "#e1e8ff",
+                        "outline-variant": "#c3c6d4",
+                        "inverse-surface": "#273044",
+                        "inverse-primary": "#b1c5ff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface": "#f9f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-lang {
+            border: 2px solid #0a4096;
+            background-color: #f1f3ff;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 flex items-center bg-surface px-4 py-3 border-b border-outline-variant">
+<button aria-label="Retour" class="flex size-10 items-center justify-center rounded-full hover:bg-surface-container">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<h1 class="ml-2 text-title-lg font-bold">Langue</h1>
+</header>
+<main class="flex-1 px-4 py-6 pb-32">
+<!-- Section Title -->
+<h2 class="text-title-md font-bold text-on-surface mb-4">Choisir la langue</h2>
+<!-- Language Cards -->
+<div class="space-y-4">
+<!-- French Card (Selected) -->
+<label class="flex items-center gap-4 p-4 bg-white border-2 border-primary rounded-lg cursor-pointer transition-all active:scale-[0.98]">
+<div class="flex size-12 items-center justify-center rounded-lg bg-primary-fixed text-primary">
+<span class="text-xl font-bold">A</span>
+</div>
+<div class="flex flex-1 flex-col">
+<span class="text-base font-semibold">Français</span>
+<span class="text-sm text-outline">Gisage de gauche à droite (LTR)</span>
+</div>
+<div class="flex size-6 items-center justify-center">
+<div class="size-5 rounded-full border-2 border-primary flex items-center justify-center">
+<div class="size-2.5 rounded-full bg-primary"></div>
+</div>
+</div>
+<input checked="" class="hidden" name="lang" type="radio" value="fr">
+</label>
+<!-- Arabic Card -->
+<label class="flex items-center gap-4 p-4 bg-white border border-outline-variant rounded-lg cursor-pointer transition-all hover:bg-surface-container-low active:scale-[0.98]">
+<div class="flex size-12 items-center justify-center rounded-lg bg-surface-container text-on-surface-variant">
+<span class="text-xl font-bold">أ</span>
+</div>
+<div class="flex flex-1 flex-col">
+<span class="text-base font-semibold">العربية</span>
+<span class="text-sm text-outline">Gisage de droite à gauche (RTL)</span>
+</div>
+<div class="flex size-6 items-center justify-center">
+<div class="size-5 rounded-full border-2 border-outline-variant"></div>
+</div>
+<input class="hidden" name="lang" type="radio" value="ar">
+</label>
+</div>
+<!-- Preview Section -->
+<div class="mt-8">
+<h3 class="text-label-lg font-bold text-outline uppercase tracking-wider mb-4">Aperçu du changement</h3>
+<div class="relative overflow-hidden rounded-xl border border-outline-variant bg-white shadow-sm">
+<div class="p-3 border-b border-outline-variant flex justify-between items-center bg-surface-container-low">
+<div class="flex gap-2">
+<div class="size-3 rounded-full bg-error/20"></div>
+<div class="size-3 rounded-full bg-tertiary-container/20"></div>
+</div>
+<div class="h-2 w-16 bg-outline-variant rounded-full"></div>
+</div>
+<!-- Simplified Orders Mockup -->
+<div class="p-4 space-y-4 transition-all duration-300" id="preview-container">
+<div class="flex justify-between items-center">
+<div class="h-5 w-24 bg-primary/10 rounded"></div>
+<div class="h-5 w-12 bg-outline-variant/10 rounded"></div>
+</div>
+<div class="space-y-3">
+<!-- Mockup Item -->
+<div class="flex gap-3 p-3 border border-outline-variant rounded-lg">
+<div class="size-12 rounded bg-surface-container-highest shrink-0"></div>
+<div class="flex-1 space-y-2">
+<div class="h-3 w-3/4 bg-on-surface-variant/20 rounded"></div>
+<div class="h-2 w-1/2 bg-on-surface-variant/10 rounded"></div>
+</div>
+</div>
+<div class="flex gap-3 p-3 border border-outline-variant rounded-lg">
+<div class="size-12 rounded bg-surface-container-highest shrink-0"></div>
+<div class="flex-1 space-y-2">
+<div class="h-3 w-3/4 bg-on-surface-variant/20 rounded"></div>
+<div class="h-2 w-1/2 bg-on-surface-variant/10 rounded"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Informational Note -->
+<div class="mt-6 flex gap-3 rounded-lg bg-surface-container-low p-4">
+<span class="material-symbols-outlined text-primary text-[20px]">info</span>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                    Le changement de langue affecte uniquement l'interface de l'application. Vos données de catalogue (noms des produits, descriptions) restent dans leurs langues respectives.
+                </p>
+</div>
+</main>
+<!-- Sticky Bottom Action -->
+<div class="fixed bottom-[72px] left-0 w-full bg-surface/80 backdrop-blur-md p-4 border-t border-outline-variant">
+<button class="w-full h-12 bg-primary text-on-primary font-bold rounded-full shadow-lg active:scale-[0.98] transition-transform">
+                Appliquer les modifications
+            </button>
+</div>
+<!-- Shared Bottom Navigation -->
+<div class="fixed bottom-0 left-0 w-full bg-gray-50">
+<div class="flex gap-2 border-t border-[#e9ecf1] bg-gray-50 px-4 pb-3 pt-2">
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#586a8d]" href="#">
+<div class="text-[#586a8d] flex h-8 items-center justify-center" data-icon="House" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M218.83,103.77l-80-75.48a1.14,1.14,0,0,1-.11-.11,16,16,0,0,0-21.53,0l-.11.11L37.17,103.77A16,16,0,0,0,32,115.55V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V160h32v48a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V115.55A16,16,0,0,0,218.83,103.77ZM208,208H160V160a16,16,0,0,0-16-16H112a16,16,0,0,0-16,16v48H48V115.55l.11-.1L128,40l79.9,75.43.11.1Z"></path>
+</svg>
+</div>
+<p class="text-[#586a8d] text-xs font-medium leading-normal tracking-[0.015em]">Accueil</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#586a8d]" href="#">
+<div class="text-[#586a8d] flex h-8 items-center justify-center" data-icon="Receipt" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z"></path>
+</svg>
+</div>
+<p class="text-[#586a8d] text-xs font-medium leading-normal tracking-[0.015em]">Commandes</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#586a8d]" href="#">
+<div class="text-[#586a8d] flex h-8 items-center justify-center" data-icon="Storefront" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96v16a40,40,0,0,0,16,32v64a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V144a40,40,0,0,0,16-32ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-48,0v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm-8-72a24,24,0,0,1-24-24v-8h48v8A24,24,0,0,1,192,136Z"></path>
+</svg>
+</div>
+<p class="text-[#586a8d] text-xs font-medium leading-normal tracking-[0.015em]">Catalogue</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#586a8d]" href="#">
+<div class="text-[#586a8d] flex h-8 items-center justify-center" data-icon="Chat" data-size="24px" data-weight="regular">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,48H40A16,16,0,0,0,24,64V224a15.84,15.84,0,0,0,9.25,14.5A16.05,16.05,0,0,0,40,240a15.89,15.89,0,0,0,10.25-3.78.69.69,0,0,0,.13-.11L82.5,208H216a16,16,0,0,0,16-16V64A16,16,0,0,0,216,48ZM40,224h0ZM216,192H82.5a16,16,0,0,0-10.3,3.75l-.12.11L40,224V64H216Z"></path>
+</svg>
+</div>
+<p class="text-[#586a8d] text-xs font-medium leading-normal tracking-[0.015em]">Messages</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#101319]" href="#">
+<div class="text-[#101319] flex h-8 items-center justify-center" data-icon="Gear" data-size="24px" data-weight="fill" style="font-variation-settings: 'FILL' 1;">
+<svg fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,130.16q.06-2.16,0-4.32l14.92-18.64a8,8,0,0,0,1.48-7.06,107.6,107.6,0,0,0-10.88-26.25,8,8,0,0,0-6-3.93l-23.72-2.64q-1.48-1.56-3-3L186,40.54a8,8,0,0,0-3.94-6,107.29,107.29,0,0,0-26.25-10.86,8,8,0,0,0-7.06,1.48L130.16,40Q128,40,125.84,40L107.2,25.11a8,8,0,0,0-7.06-1.48A107.6,107.6,0,0,0,73.89,34.51a8,8,0,0,0-3.93,6L67.32,64.27q-1.56,1.49-3,3L40.54,70a8,8,0,0,0-6,3.94,107.71,107.71,0,0,0-10.87,26.25,8,8,0,0,0,1.49,7.06L40,125.84Q40,128,40,130.16L25.11,148.8a8,8,0,0,0-1.48,7.06,107.6,107.6,0,0,0,10.88,26.25,8,8,0,0,0,6,3.93l23.72,2.64q1.49,1.56,3,3L70,215.46a8,8,0,0,0,3.94,6,107.71,107.71,0,0,0,26.25,10.87,8,8,0,0,0,7.06-1.49L125.84,216q2.16.06,4.32,0l18.64,14.92a8,8,0,0,0,7.06,1.48,107.21,107.21,0,0,0,26.25-10.88,8,8,0,0,0,3.93-6l2.64-23.72q1.56-1.48,3-3L215.46,186a8,8,0,0,0,6-3.94,107.71,107.71,0,0,0,10.87-26.25,8,8,0,0,0-1.49-7.06ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z"></path>
+</svg>
+</div>
+<p class="text-[#101319] text-xs font-medium leading-normal tracking-[0.015em]">Paramètres</p>
+</a>
+</div>
+</div>
+</div>
+<script>
+        // Simple logic to toggle preview and selection
+        const labels = document.querySelectorAll('label');
+        const previewContainer = document.getElementById('preview-container');
+
+        labels.forEach(label => {
+            label.addEventListener('click', () => {
+                // Reset all labels
+                labels.forEach(l => {
+                    l.classList.remove('border-primary', 'bg-white');
+                    l.classList.add('border-outline-variant');
+                    const radioInner = l.querySelector('.size-2\\.5');
+                    if (radioInner) radioInner.remove();
+                    l.querySelector('.size-5').classList.remove('border-primary');
+                });
+
+                // Set active label
+                label.classList.add('border-primary');
+                label.classList.remove('border-outline-variant');
+                const radioCircle = label.querySelector('.size-5');
+                radioCircle.classList.add('border-primary');
+                const dot = document.createElement('div');
+                dot.className = 'size-2.5 rounded-full bg-primary';
+                radioCircle.appendChild(dot);
+
+                // Preview Direction logic
+                const input = label.querySelector('input');
+                if (input.value === 'ar') {
+                    previewContainer.style.direction = 'rtl';
+                } else {
+                    previewContainer.style.direction = 'ltr';
+                }
+            });
+        });
+    </script>
+</body></html>

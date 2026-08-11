@@ -1,0 +1,219 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo Merchant - Dupliquer le produit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-high": "#e1e8ff",
+                        "primary-fixed": "#d9e2ff",
+                        "primary-container": "#2f59af",
+                        "surface-dim": "#d1daf4",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "surface-bright": "#f9f9ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "error-container": "#ffdad6",
+                        "secondary": "#4658ac",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#273044",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "outline-variant": "#c3c6d4",
+                        "on-primary-container": "#c7d5ff",
+                        "background": "#f9f9ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container-low": "#f1f3ff",
+                        "on-secondary-fixed": "#001257",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary": "#3c4b00",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-container": "#e9edff",
+                        "primary": "#0a4096",
+                        "on-secondary-container": "#24388b",
+                        "tertiary-container": "#516400",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-primary-fixed": "#001946",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-surface-variant": "#434652",
+                        "on-surface": "#121b2e",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#121b2e",
+                        "secondary-fixed": "#dde1ff",
+                        "outline": "#747783"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-horizontal": "16px",
+                        "stack-sm": "4px",
+                        "base": "8px",
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px",
+                        "inset-square": "16px",
+                        "gutter": "16px",
+                        "stack-md": "12px",
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    "fontFamily": {
+                        "number-xl": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased md:hidden h-screen flex flex-col overflow-hidden">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface dark:bg-surface-dim shadow-sm dark:shadow-none transition-colors duration-200">
+<button class="p-2 -ml-2 text-on-surface-variant dark:text-outline-variant hover:bg-surface-container dark:hover:bg-surface-container-highest rounded-full active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary dark:text-primary-fixed-dim font-bold truncate flex-1 text-center px-4">
+            Dupliquer le produit
+        </h1>
+<div class="w-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto pt-14 pb-[104px] px-margin-horizontal">
+<div class="py-stack-lg flex flex-col gap-stack-lg">
+<!-- Source Product Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container flex gap-4 items-center">
+<img class="w-20 h-20 rounded-lg object-cover flex-shrink-0 bg-surface-variant" data-alt="A top-down view of a traditional North African Couscous Royal dish featuring steamed semolina topped with a rich, vibrant vegetable and meat stew, specifically highlighting a tender piece of lamb. The food photography is high-key, well-lit, and appetizing, set on a clean white ceramic plate against a subtle, light operational kitchen background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwdDx1dV3gwxIdfSSDQmj8F2FuAp8Oxer6h99o6Tj0n7nbgiOEeyH6rxL1uhYfBVNPttq_clNQby8w0z8MEJKiRI38QGnwB0tkIGAl5Qyh4orlB3EOrOoJ4uUuWxkN8Xk0bF43d-Snhc-cKBRDfD336A9yZuQcZ702KKmk631SfuEApP_6CIPsA9Y4HPowadIYAJlPIeuuSIs4xcOrmH7tG49JgtW_CNfV58n2ZGZfWgBwM7quds6S">
+<div class="flex-col flex gap-stack-sm flex-1 min-w-0">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Source</span>
+<h2 class="font-title-md text-title-md text-on-surface truncate">Couscous Royal</h2>
+<div class="flex items-center justify-between mt-1">
+<span class="font-body-md text-body-md text-on-surface-variant">Plat Principal</span>
+<span class="font-title-md text-title-md text-primary font-bold">1 500 DZD</span>
+</div>
+</div>
+</section>
+<!-- New Name Input Section -->
+<section class="flex flex-col gap-stack-md">
+<label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2" for="newProductName">
+<span class="material-symbols-outlined text-[20px] text-primary">edit</span>
+                    Nouveau nom du produit
+                </label>
+<p class="font-body-md text-body-md text-on-surface-variant mb-1">
+                    Veuillez modifier le nom avant de publier la copie.
+                </p>
+<div class="relative">
+<input class="w-full h-12 px-4 py-3 bg-surface-container-lowest border border-outline rounded-lg font-body-lg text-body-lg text-on-surface focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-outline-variant" id="newProductName" placeholder="Entrez le nouveau nom" type="text" value="Copie de Couscous Royal">
+<button class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-on-surface-variant hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[20px]">cancel</span>
+</button>
+</div>
+</section>
+<hr class="border-t border-outline-variant mx-auto w-3/4 opacity-50">
+<!-- Copy Checklist -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface">Éléments copiés</h3>
+<div class="bg-surface-container-low rounded-xl p-inset-square flex flex-col gap-3 border border-surface-container">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary icon-fill text-[20px]">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Image du produit</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary icon-fill text-[20px]">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Prix (1 500 DZD)</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary icon-fill text-[20px]">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Options et variantes</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary icon-fill text-[20px]">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Unités de vente</span>
+</div>
+</div>
+</section>
+<!-- Exclusion Info Banner -->
+<section class="bg-error-container/30 border border-error-container rounded-xl p-4 flex gap-3 items-start">
+<span class="material-symbols-outlined text-error mt-0.5">info</span>
+<div class="flex-1">
+<p class="font-body-md text-body-md text-on-surface">
+                        Le statut de disponibilité et l'historique des ventes <strong>ne seront pas</strong> copiés vers le nouveau produit.
+                    </p>
+</div>
+</section><section class="bg-surface-container-low border border-surface-container rounded-xl p-4 flex gap-3 items-start"><span class="material-symbols-outlined text-on-surface-variant mt-0.5">info</span><div class="flex-1"><p class="font-body-md text-body-md text-on-surface-variant">La copie sera créée comme brouillon afin que vous puissiez la vérifier avant publication.</p></div></section>
+</div>
+</main>
+<!-- Bottom Action Area (Sticky) -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant/30 p-margin-horizontal pb-[calc(16px+env(safe-area-inset-bottom))] flex gap-3 shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-40">
+<button class="flex-1 h-12 rounded-full border border-primary text-primary font-label-lg text-label-lg flex items-center justify-center active:scale-95 transition-transform bg-transparent" type="button">
+            Annuler
+        </button>
+<button class="flex-[2] h-12 rounded-full bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-md" type="button">
+<span class="material-symbols-outlined text-[20px]">content_copy</span>
+            Créer la copie
+        </button>
+</footer>
+<script>
+        // Simple script to clear input on X click
+        document.querySelector('.relative button').addEventListener('click', function() {
+            const input = document.getElementById('newProductName');
+            input.value = '';
+            input.focus();
+        });
+    </script>
+
+
+</body></html>

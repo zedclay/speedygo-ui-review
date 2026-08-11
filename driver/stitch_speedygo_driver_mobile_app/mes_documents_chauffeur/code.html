@@ -1,0 +1,221 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mes documents - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#434652",
+                        "secondary-fixed": "#dde1ff",
+                        "surface-bright": "#faf8ff",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "background": "#faf8ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "secondary-container": "#94a6ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#2f59af",
+                        "on-primary-fixed": "#001946",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container-high": "#e8e7ef",
+                        "inverse-surface": "#2f3036",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary": "#3c4b00",
+                        "surface-dim": "#dad9e1",
+                        "surface-tint": "#315bb1",
+                        "inverse-on-surface": "#f0f0f8",
+                        "surface-container": "#eeedf5",
+                        "tertiary-container": "#516400",
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary-container": "#24388b",
+                        "surface-container-low": "#f3f3fb",
+                        "on-surface": "#1a1b21",
+                        "secondary": "#4658ac",
+                        "on-background": "#1a1b21",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-tertiary-fixed": "#171e00",
+                        "inverse-primary": "#b1c5ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary-container": "#c7d5ff",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e2e2ea",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "outline": "#747783",
+                        "primary": "#0a4096",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface": "#faf8ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-variant": "#e2e2ea",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "24px",
+                        "touch-target": "48px",
+                        "unit": "4px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "edge-margin": "16px",
+                        "gutter": "12px"
+                    },
+                    "fontFamily": {
+                        "price-display": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-color: #faf8ff;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-[80px]">
+<!-- TopAppBar -->
+<header class="bg-primary text-on-primary docked full-width top-0 shadow-md sticky z-50">
+<div class="flex justify-between items-center w-full px-edge-margin h-touch-target">
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<img alt="SpeedyGo Logo" class="h-6 w-auto object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu0t1vl6lC55gpzXRy-9EHaBjOpUVxsTnw39nMB5g_RVN27_-_pYvJ4iuwxfL-rRfaEQlVDJXiAdbzKyxGGVRwIMU4_83eCSXF1YDhTZLvQeHtM8uVlHP3BWDv4pJOQWWEOmnqKhaPzhJR_xtYvSrXl0cqq0Evlc-X_x0yT1ROGhb8qnMxrS487Km5IwmWkUcpD7Ylbq2ACEmqlYwGcqHYu-DDjMF3f_gjkHtopoxq6cV3W9_kWexYT1bqQMfAFjrB8w">
+</div>
+<h1 class="text-headline-sm font-headline-sm font-bold text-on-primary">Mes documents</h1>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-primary-container/20 transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border-2 border-primary-container">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of an Algerian delivery driver, Yacine Mansouri, wearing a SpeedyGo uniform cap." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlMoe7u-au1sb6wyHD-JIqZbWmLGX8lkx8R7R21FS5JwbON71wOMIYV-AmtHf1yQQ9NPrU-t6pmmFjiG3jIWe5nAKJwBC-BnsYhM_ILdYa2QaYRa3fZf9OimclWzCeGsTTWA_otTOPrm9J_-35uSgJYH85tnajf1CfORaoWzifWuJlniL_J-3G8uSeoEGWF02I1GrM13PSQICjQHlH0j5T0xpJXlW0S5t8IUoJOInQN7jg52M6gNPm">
+</div>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow px-edge-margin pt-stack-md pb-stack-lg flex flex-col gap-stack-md max-w-md mx-auto w-full">
+<!-- Context Header -->
+<div class="flex flex-col gap-1 mb-2">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Gestion des documents</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Yacine Mansouri - ID: 2134459</p>
+</div>
+<!-- Document Cards -->
+<!-- Card 1: ID Card (Valid) -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+</div>
+<div>
+<h3 class="text-label-lg font-label-lg text-on-surface">Pièce d'identité</h3>
+<p class="text-label-md font-label-md text-on-surface-variant flex items-center gap-1 mt-1">
+                            Expire le: <span class="font-mono text-[11px]">12/01/2029</span>
+</p>
+</div>
+</div>
+<div class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-label-md font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span>
+                    Valide
+                </div>
+</div>
+<div class="flex gap-2 mt-2 border-t border-surface-variant pt-3">
+<button class="w-full flex items-center justify-center gap-2 h-[40px] text-primary bg-primary/10 rounded-lg text-label-lg font-label-lg hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="visibility">visibility</span>
+                    Voir
+                </button>
+</div>
+</div>
+<!-- Card 2: Driver License (Needs Correction) -->
+<div class="bg-error-container/20 rounded-xl p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-error/30 relative overflow-hidden flex flex-col gap-3">
+<div class="absolute top-0 left-0 w-1 bg-error h-full"></div>
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined" data-icon="id_card">id_card</span>
+</div>
+<div>
+<h3 class="text-label-lg font-label-lg text-on-surface">Permis de conduire</h3>
+<p class="text-label-md font-label-md text-on-surface-variant flex items-center gap-1 mt-1">
+                            Statut: <span class="text-error font-semibold">Refusé</span>
+</p>
+</div>
+</div>
+<div class="px-3 py-1 bg-error text-on-error rounded-full text-label-md font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="error">error</span>
+                    Correction requise
+                </div>
+</div>
+<div class="bg-error-container text-on-error-container p-3 rounded-lg text-label-md font-label-md mt-1 flex gap-2 items-start">
+<span class="material-symbols-outlined text-[16px] mt-[2px]" data-icon="info">info</span>
+<p class="">Le document téléchargé n'est pas clair. Veuillez fournir une copie lisible.</p>
+</div>
+<div class="flex gap-2 mt-1 border-t border-error/20 pt-3">
+<button class="flex-1 flex items-center justify-center gap-2 h-[40px] text-on-error-container bg-error-container/50 rounded-lg text-label-lg font-label-lg hover:bg-error-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="visibility">visibility</span>
+                    Voir
+                </button>
+<button class="flex-1 flex items-center justify-center gap-2 h-[40px] text-on-error bg-error rounded-lg text-label-lg font-label-lg shadow-sm hover:opacity-90 transition-opacity"><span class="material-symbols-outlined text-[18px]" data-icon="upload_file">upload_file</span> Corriger</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full flex justify-around items-center bg-surface py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t border-surface-variant z-50 h-[80px]">
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-low transition-colors rounded-xl min-w-[64px]">
+<span class="material-symbols-outlined text-[24px]" data-icon="local_shipping">local_shipping</span>
+<span class="text-label-md font-label-md mt-1">Commandes</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-low transition-colors rounded-xl min-w-[64px]">
+<span class="material-symbols-outlined text-[24px]" data-icon="history">history</span>
+<span class="text-label-md font-label-md mt-1">Historique</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-low transition-colors rounded-xl min-w-[64px]">
+<span class="material-symbols-outlined text-[24px]" data-icon="payments">payments</span>
+<span class="text-label-md font-label-md mt-1">Gains</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1 scale-95 transition-all duration-150 min-w-[64px]">
+<span class="material-symbols-outlined text-[24px] font-variation-settings-'FILL'-1" data-icon="person">person</span>
+<span class="text-label-md font-label-md font-bold mt-1">Profil</span>
+</button>
+</nav>
+
+
+</body></html>

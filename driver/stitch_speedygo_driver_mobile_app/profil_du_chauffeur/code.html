@@ -1,0 +1,247 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Profil</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-secondary-container": "#24388b",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e2e2ea",
+                    "inverse-primary": "#b1c5ff",
+                    "on-primary-fixed": "#001946",
+                    "on-background": "#1a1b21",
+                    "surface-bright": "#faf8ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-secondary-fixed": "#001257",
+                    "secondary": "#4658ac",
+                    "error-container": "#ffdad6",
+                    "background": "#faf8ff",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#516400",
+                    "inverse-surface": "#2f3036",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-primary-container": "#c7d5ff",
+                    "surface-container-low": "#f3f3fb",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "surface-container-highest": "#e2e2ea",
+                    "primary-fixed": "#d9e2ff",
+                    "outline-variant": "#c3c6d4",
+                    "surface": "#faf8ff",
+                    "surface-container-high": "#e8e7ef",
+                    "on-tertiary-container": "#c7e16d",
+                    "primary-container": "#2f59af",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "secondary-fixed": "#dde1ff",
+                    "primary": "#0a4096",
+                    "surface-container": "#eeedf5",
+                    "inverse-on-surface": "#f0f0f8",
+                    "on-surface": "#1a1b21",
+                    "on-surface-variant": "#434652",
+                    "tertiary-fixed": "#d3ee78",
+                    "surface-dim": "#dad9e1",
+                    "outline": "#747783",
+                    "tertiary": "#3c4b00",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#94a6ff",
+                    "surface-tint": "#315bb1",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "touch-target": "48px",
+                    "edge-margin": "16px",
+                    "unit": "4px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "stack-lg": "24px",
+                    "gutter": "12px"
+            },
+            "fontFamily": {
+                    "label-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-sm": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"],
+                    "price-display": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "price-display": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { -webkit-tap-highlight-color: transparent; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-[96px] font-sans">
+<!-- Top AppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant flex justify-between items-center px-edge-margin h-touch-target">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold text-primary">SpeedyGo</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low active:scale-95 transition-all text-primary">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="pt-[64px] px-edge-margin space-y-stack-lg pb-stack-lg max-w-md mx-auto">
+<!-- Profile Header -->
+<section class="flex flex-col items-center pt-stack-md">
+<div class="relative">
+<img class="w-24 h-24 rounded-full object-cover border-4 border-surface shadow-sm z-10 relative" data-alt="A high-quality, professional headshot of an Algerian delivery driver named Yacine. He is smiling warmly, wearing a clean, modern SpeedyGo branded polo shirt in deep primary blue. The background is slightly blurred outdoor urban setting with bright, natural daylight highlighting a confident and reliable demeanor. Clean, corporate modern style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPYWhJmxXdE-6WXLj63h8ZDy2qVVV-iLrky22efAa11bVcx1joEkvKjLp_GMBlzCCRaILCVcV44SFNd7MjsgC8aj8TgkEKdhJftQC7DEp8REhytpTwX0aQPJ94wN21M3uHFIIEekIVBBtWH26bxW9uCu_lowzeXgFyvEiX1y-Fw_9QL0Jc00q94j4kRpXnrMA7YoG6tBUctZEpkEcxorhu38axNo1XsQZiDpMJXIcoPxdyB2xGaPaF">
+<div class="absolute bottom-0 right-0 bg-surface rounded-full p-1 z-20">
+<div class="bg-primary text-on-primary w-8 h-8 rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</div>
+</div>
+</div>
+<h1 class="font-headline-md text-headline-md mt-stack-sm text-center">Yacine Mansouri</h1>
+<div class="flex items-center gap-1 mt-1 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold">Compte vérifié</span>
+</div>
+</section>
+<!-- Account Info Section -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] overflow-hidden">
+<div class="px-4 py-3 border-b border-surface-variant flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">call</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Téléphone</p>
+<p class="font-body-md text-body-md font-medium text-on-surface">+213 555 31 84 26</p>
+</div>
+</div>
+</div>
+<div class="px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">mail</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Email</p>
+<p class="font-body-md text-body-md font-medium text-on-surface">y.mansouri****@gmail.com</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Vehicle & Documents Section -->
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-stack-sm mt-stack-lg">Gestion</h2>
+<div class="grid grid-cols-2 gap-stack-md">
+<!-- Mon Véhicule -->
+<button class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-4 flex flex-col items-start gap-3 active:scale-95 transition-transform text-left border border-transparent hover:border-primary-fixed-dim focus:outline-none focus:ring-2 focus:ring-primary">
+<div class="bg-primary-fixed text-on-primary-fixed w-10 h-10 rounded-full flex items-center justify-center mb-1">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface">Mon Véhicule</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">Renault Symbol</p>
+</div>
+</button>
+<!-- Mes Documents -->
+<button class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-4 flex flex-col items-start gap-3 active:scale-95 transition-transform text-left border border-transparent hover:border-primary-fixed-dim focus:outline-none focus:ring-2 focus:ring-primary">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed w-10 h-10 rounded-full flex items-center justify-center mb-1">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="w-full">
+<h3 class="font-label-lg text-label-lg text-on-surface">Mes Documents</h3>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-[#16a34a]"></span>
+<p class="font-label-md text-label-md text-[#16a34a] font-bold">À jour</p>
+</div>
+</div>
+</button>
+</div>
+<!-- App Settings -->
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-stack-sm mt-stack-lg">Préférences</h2>
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] overflow-hidden">
+<button class="w-full px-4 py-4 border-b border-surface-variant flex items-center justify-between hover:bg-surface-container-low active:bg-surface-container transition-colors focus:outline-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">star</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Mes évaluations</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="font-label-lg text-label-lg text-primary">4.8 / 5</span>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</div>
+</button><button class="w-full px-4 py-4 border-b border-surface-variant flex items-center justify-between hover:bg-surface-container-low active:bg-surface-container transition-colors focus:outline-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">settings</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Paramètres</span>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+<button class="w-full px-4 py-4 border-b border-surface-variant flex items-center justify-between hover:bg-surface-container-low active:bg-surface-container transition-colors focus:outline-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">help</span>
+<span class="font-body-md text-body-md font-medium text-on-surface">Aide &amp; Support</span>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+<button class="w-full px-4 py-4 flex items-center justify-between hover:bg-error-container active:bg-[#ffb4ab] transition-colors focus:outline-none text-error group" onclick="confirm('Êtes-vous sûr de vouloir vous déconnecter ?') &amp;&amp; console.log('Logout')">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined group-hover:text-error">logout</span>
+<span class="font-body-md text-body-md font-medium">Déconnexion</span>
+</div>
+</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface-container-lowest shadow-lg fixed bottom-0 w-full z-50 rounded-t-xl md:hidden">
+<div class="flex justify-around items-center h-[72px] px-unit">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">local_shipping</span>
+<span class="font-label-md text-label-md mt-1">Commandes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">history</span>
+<span class="font-label-md text-label-md mt-1">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">payments</span>
+<span class="font-label-md text-label-md mt-1">Gains</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_circle</span>
+<span class="font-label-md text-label-md mt-1">Profil</span>
+</a>
+</div>
+</nav>
+
+
+</body></html>

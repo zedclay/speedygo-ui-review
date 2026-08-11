@@ -1,0 +1,273 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=390, height=844, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#d9e2fc",
+                    "outline": "#747783",
+                    "on-surface-variant": "#434652",
+                    "secondary": "#4658ac",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f9f9ff",
+                    "on-primary-container": "#c7d5ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "inverse-primary": "#b1c5ff",
+                    "primary-fixed": "#d9e2ff",
+                    "on-surface": "#121b2e",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "secondary-fixed": "#dde1ff",
+                    "inverse-surface": "#273044",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-background": "#121b2e",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#315bb1",
+                    "outline-variant": "#c3c6d4",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#2f59af",
+                    "primary": "#0a4096",
+                    "on-secondary-fixed": "#001257",
+                    "tertiary-fixed": "#d3ee78",
+                    "surface-container-low": "#f1f3ff",
+                    "surface-container": "#e9edff",
+                    "inverse-on-surface": "#edf0ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "background": "#f9f9ff",
+                    "surface-dim": "#d1daf4",
+                    "surface": "#f9f9ff",
+                    "surface-variant": "#d9e2fc",
+                    "on-primary-fixed": "#001946",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "surface-container-high": "#e1e8ff",
+                    "tertiary": "#3c4b00",
+                    "on-secondary-container": "#24388b",
+                    "secondary-container": "#94a6ff",
+                    "tertiary-container": "#516400",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "12px",
+                    "stack-sm": "4px",
+                    "margin-horizontal": "16px",
+                    "stack-lg": "24px",
+                    "gutter": "16px",
+                    "inset-square": "16px",
+                    "inset-squish": "12px 16px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "number-xl": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            background-color: #F7F9FC;
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .progress-bar-glow {
+            box-shadow: 0 0 8px rgba(10, 64, 150, 0.2);
+        }
+        .doc-card-shadow {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        /* Mobile Viewport Simulation */
+        .mobile-container {
+            width: 390px;
+            height: 844px;
+            margin: 0 auto;
+            position: relative;
+            background: #f9f9ff;
+            overflow-y: auto;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .sticky-footer {
+            position: sticky;
+            bottom: 0;
+            background: white;
+            padding: 16px;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.05);
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-surface">
+<div class="mobile-container mx-auto shadow-2xl">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-[390px] z-50 bg-surface flex items-center justify-between px-margin-horizontal h-14 shadow-sm">
+<div class="flex items-center gap-3">
+<button class="transition-colors duration-200 active:scale-95 text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary">Vérification</h1>
+</div>
+<img alt="SpeedyGo Logo" class="h-6 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsCyIJ69zhaYKWF6nUfWNV2TuLVF257AJ9Txu4tWyRJ6xoCe36oxPrGHrqU9I2-wxXy3DUSCH7cx76I8nEc3s5VnmpZgfxegvdUXQmXIwpuJ0mg4O1W_bFfmFIR3Dcao7mK5sea5kgECUNDspCnABhXdSu-FAX-RkHtR1pB-rAs-dJXoBiHhiJTXJtPTv6TcJZm5tWbOKAmA2R2E5dfSdBrmnYzPGoJPDUBM2kGB6vCirtcmBqzVO5XGVdBZPFiFyJZg">
+</header>
+<main class="mt-14 pb-32 px-margin-horizontal flex-1">
+<!-- Progress Stepper -->
+<div class="py-stack-lg">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Étape 3 sur 4</span>
+<span class="font-label-md text-label-md text-primary font-bold">75%</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-3/4 rounded-full progress-bar-glow transition-all duration-700"></div>
+</div>
+</div>
+<!-- Merchant Info Context -->
+<div class="mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface">Documents d'entreprise</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                    Établissement : <span class="font-semibold text-primary">Dar El Benna</span> • <span class="text-xs">Amine Bensaïd</span>
+</p>
+</div>
+<!-- Document Checklist -->
+<div class="space-y-stack-md">
+<!-- Card 1: Uploaded State -->
+<div class="bg-white p-inset-square rounded-xl border border-outline-variant doc-card-shadow flex items-center gap-4 transition-all active:scale-[0.98]">
+<div class="w-14 h-14 rounded-lg bg-surface-container-low border border-outline-variant flex items-center justify-center overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center opacity-40" data-alt="A macro shot of a formal commercial registry document with official stamps and signatures on high-quality paper, representing operational excellence and legal verification for SpeedyGo merchants. The lighting is soft and neutral, emphasizing professional document storage." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDeouVTgrQi0PoboMeh6a6ZS_iGcON-bz3VTQczqQWJGZWB6IjMEwUGZtXedZdIkNCw-lB6hmafpijsrdM7T5M0IcIMypEQr-OFLTwwu_sz_uwWni-bZvxfrqqdH8ij327EkOY6XlLcYFOBDEZolHPUzmQFngst2DIBQ6_wnKQ7NxvalLLuX2W_taShVSA726H8kl_g1KGO34Se0AbgBNBbrGYnlspRSTW7K0eN7AQVIRrHELCM1Slw')"></div>
+<span class="material-symbols-outlined text-tertiary font-variation-settings-'FILL' 1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Registre du Commerce (RC)</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span class="font-label-md text-label-md">Téléchargé</span>
+</div>
+</div>
+<button class="p-2 text-primary hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+<!-- Card 2: Waiting/Action State -->
+<div class="bg-white p-inset-square rounded-xl border border-primary-container border-2 doc-card-shadow flex items-center gap-4 transition-all active:scale-[0.98]">
+<div class="w-14 h-14 rounded-lg bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">receipt_long</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Identifiant Fiscal (NIF)</h3>
+<span class="font-label-md text-label-md text-primary-container">Prêt à télécharger</span>
+</div>
+<button class="bg-primary text-white font-label-lg text-label-lg px-4 py-2 rounded-full transition-all active:scale-90 flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        Ajouter
+                    </button>
+</div>
+<!-- Card 3: Pending/Locked State -->
+<div class="bg-surface-container-low p-inset-square rounded-xl border border-outline-variant opacity-80 flex items-center gap-4">
+<div class="w-14 h-14 rounded-lg bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-outline">badge</span>
+</div>
+<div class="flex-1">
+<h3 class="font-title-md text-title-md text-on-surface">Pièce d'identité du gérant</h3>
+<span class="font-label-md text-label-md text-outline">En attente</span>
+</div>
+<button class="p-2 text-outline cursor-not-allowed">
+<span class="material-symbols-outlined">lock</span>
+</button>
+</div>
+</div>
+<!-- Capture Guidance -->
+<section class="mt-stack-lg bg-surface-container p-inset-square rounded-xl border border-outline-variant/30">
+<h4 class="font-title-md text-title-md text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">tips_and_updates</span>
+                    Conseils pour une capture nette
+                </h4>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">wb_sunny</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Privilégiez un éclairage naturel et uniforme pour éviter les zones d'ombre.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">center_focus_strong</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Cadrez bien le document : tous les coins doivent être visibles dans l'image.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">no_flash</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Désactivez le flash pour éviter les reflets sur les surfaces plastifiées.</p>
+</li>
+</ul>
+</section>
+<!-- Privacy Note -->
+<div class="mt-stack-lg flex gap-3 px-2">
+<span class="material-symbols-outlined text-outline text-[20px]">security</span>
+<p class="font-label-md text-label-md text-on-surface-variant leading-relaxed">
+                    Vos documents sont stockés de manière sécurisée et ne sont utilisés qu'à des fins de validation légale conformément à notre politique de confidentialité.
+                </p>
+</div>
+</main>
+<!-- Sticky Bottom Button -->
+<footer class="sticky-footer">
+<button class="w-full h-[52px] font-title-md text-title-md rounded-xl flex items-center justify-center transition-all bg-primary text-white hover:brightness-110 active:scale-[0.98] shadow-lg" id="continue-btn">Continuer vers l'étape finale</button>
+<p class="text-center mt-3 font-label-md text-label-md text-outline">Veuillez télécharger tous les documents requis</p>
+</footer>
+</div>
+<script>
+        // Micro-interaction for the continue button (simulation)
+        // In a real app, logic would enable this based on upload state
+        const continueBtn = document.getElementById('continue-btn');
+        
+        // Simulating completion for demo feel
+        setTimeout(() => {
+            continueBtn.disabled = false;
+            continueBtn.classList.remove('opacity-50', 'bg-primary-container', 'text-on-primary-container', 'cursor-not-allowed');
+            continueBtn.classList.add('bg-primary', 'text-white', 'hover:brightness-110', 'active:scale-[0.98]', 'shadow-lg');
+            continueBtn.innerText = 'Continuer vers l\'étape finale';
+        }, 3000);
+    </script>
+</body></html>

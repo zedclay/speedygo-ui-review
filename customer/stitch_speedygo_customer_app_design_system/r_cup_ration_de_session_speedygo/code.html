@@ -1,0 +1,214 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<title>SpeedyGo - Session Restaurée</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "tertiary-fixed": "#d3ee78",
+                    "primary-container": "#2f59af",
+                    "outline-variant": "#c3c6d4",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-primary-container": "#c7d5ff",
+                    "on-secondary-container": "#24388b",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-surface-variant": "#434652",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-background": "#121b2e",
+                    "tertiary": "#3c4b00",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "error": "#ba1a1a",
+                    "surface": "#f9f9ff",
+                    "tertiary-container": "#516400",
+                    "surface-bright": "#f9f9ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "background": "#f9f9ff",
+                    "surface-variant": "#d9e2fc",
+                    "on-error": "#ffffff",
+                    "surface-container": "#e9edff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#001946",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-secondary-fixed": "#001257",
+                    "inverse-surface": "#273044",
+                    "primary-fixed": "#d9e2ff",
+                    "surface-dim": "#d1daf4",
+                    "secondary-container": "#94a6ff",
+                    "primary": "#0a4096",
+                    "on-surface": "#121b2e",
+                    "inverse-primary": "#b1c5ff",
+                    "outline": "#747783",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e1e8ff",
+                    "secondary-fixed": "#dde1ff",
+                    "surface-container-low": "#f1f3ff",
+                    "surface-tint": "#315bb1",
+                    "surface-container-highest": "#d9e2fc",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "secondary": "#4658ac"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "margin-mobile": "16px",
+                    "base": "8px",
+                    "sm": "8px",
+                    "gutter-mobile": "12px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .success-ripple {
+            animation: ripple 2s infinite;
+        }
+        @keyframes ripple {
+            0% { transform: scale(0.8); opacity: 0.5; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        .gradient-mesh {
+            background: radial-gradient(at 0% 0%, #D9E2FF 0%, transparent 50%),
+                        radial-gradient(at 100% 100%, #D3EE78 0%, transparent 50%);
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen text-on-surface">
+<!-- Top App Bar (Restricted Shell) -->
+<header class="flex justify-between items-center px-margin-mobile h-16 w-full fixed top-0 z-50 bg-surface">
+<div class="w-10 flex items-center">
+<!-- No leading action for session recovery focused state -->
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">SpeedyGo</h1>
+<div class="w-10"></div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow pt-24 pb-40 px-margin-mobile relative overflow-hidden">
+<!-- Background atmospheric effect -->
+<div class="absolute inset-0 gradient-mesh -z-10"></div>
+<!-- Hero Section -->
+<section class="flex flex-col items-center text-center mb-10">
+<div class="relative mb-6">
+<div class="absolute inset-0 bg-tertiary-fixed rounded-full success-ripple"></div>
+<div class="relative bg-tertiary-fixed w-20 h-20 rounded-full flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-tertiary text-4xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Session restaurée</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[280px]">Bonjour, Amel Benali. Votre progression a été sauvegardée avec succès.</p>
+</section>
+<!-- Recovery Card (Bento-inspired Detail Card) -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col gap-lg">
+<!-- Context Header -->
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant/70">Commande en cours</span>
+<h3 class="font-title-lg text-title-lg text-primary mt-1">Dar El Bahia</h3>
+</div>
+<div class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">hourglass_top</span>
+<span class="font-label-md text-label-md">En préparation</span>
+</div>
+</div>
+<!-- Items/Summary -->
+<div class="flex items-center gap-md bg-surface-container-low p-md rounded-lg">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center overflow-hidden flex-shrink-0" data-alt="A premium food photography shot of a traditional Algerian restaurant dish, high-resolution, featuring vibrant colors and professional lighting in a clean modern kitchen setting. The image uses soft, warm lighting to evoke feelings of fresh, high-quality delivery service in Algeria." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASHtwER3VamPY7WXTRjp2bDZ3X2JX42BzfSqGmr5-T2eAZ0j183Nh2wvQPFui8iWDo5WY-7poMNV6f1VKRqwtULzfoytabKOyiKR_n3Jvkqkob8fC1VyS-4kRUkjObeIYEy9WjOCsfYV_PLX9m2HapOhBv3aOJxA6Or3FN6LR04kd-M_xhpfuoY2fFaZRUPxHXKmAXV7YZ9yyuZMu3oMU_ncdqup3LC00B41V-3fwvvqa3iAvYqizK')">
+</div>
+<div class="flex flex-col justify-between h-full py-1">
+<p class="font-label-lg text-label-lg text-on-surface">#SG-260803-1842</p>
+<p class="font-title-md text-title-md text-on-surface font-bold">2,200 DZD</p>
+</div>
+</div>
+<!-- Continuity Meta -->
+<div class="flex items-center gap-2 pt-2 border-t border-outline-variant/20">
+<span class="material-symbols-outlined text-on-surface-variant text-md">history</span>
+<p class="font-label-md text-label-md text-on-surface-variant">Données restaurées à 14:32</p>
+</div>
+</div>
+<!-- Connectivity Illustration (Subtle WebGL Placeholder) -->
+<div class="mt-xl flex justify-center opacity-60">
+
+</div>
+</main>
+<!-- Sticky Action Container -->
+<footer class="fixed bottom-0 w-full bg-surface-container-lowest/80 backdrop-blur-md px-margin-mobile pt-md pb-safe-area shadow-[0_-4px_12px_rgba(0,0,0,0.03)] flex flex-col gap-sm">
+<button class="w-full bg-primary text-on-primary font-title-md text-title-md h-14 rounded-xl flex items-center justify-center gap-2 active:scale-[0.98] transition-transform shadow-md">
+            Continuer vers ma commande
+            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="w-full bg-transparent text-primary font-label-lg text-label-lg h-12 rounded-xl flex items-center justify-center active:bg-surface-container transition-colors mb-4">
+            Se connecter avec un autre compte
+        </button>
+</footer>
+<script>
+        // Interactive Micro-feedback
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('touchstart', () => {
+                btn.style.opacity = '0.9';
+            });
+            btn.addEventListener('touchend', () => {
+                btn.style.opacity = '1';
+            });
+        });
+
+        // Simulating loading state for the primary action
+        const mainBtn = document.querySelector('button.bg-primary');
+        mainBtn.addEventListener('click', () => {
+            mainBtn.innerHTML = '<span class="material-symbols-outlined animate-spin">progress_activity</span>';
+            setTimeout(() => {
+                mainBtn.innerHTML = 'Chargement...';
+            }, 800);
+        });
+    </script>
+</body></html>

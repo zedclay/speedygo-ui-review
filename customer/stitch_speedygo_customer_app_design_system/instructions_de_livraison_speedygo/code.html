@@ -1,0 +1,274 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Instructions de livraison - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#315bb1",
+                        "surface-container-low": "#f1f3ff",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary-container": "#516400",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d1daf4",
+                        "on-secondary-container": "#24388b",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-container": "#94a6ff",
+                        "primary-fixed": "#d9e2ff",
+                        "secondary": "#4658ac",
+                        "outline-variant": "#c3c6d4",
+                        "surface-bright": "#f9f9ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary-fixed": "#171e00",
+                        "error": "#ba1a1a",
+                        "surface": "#f9f9ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed": "#001946",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "background": "#f9f9ff",
+                        "surface-container-high": "#e1e8ff",
+                        "primary": "#0a4096",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-background": "#121b2e",
+                        "surface-variant": "#d9e2fc",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#dde1ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary-fixed": "#001257",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface": "#121b2e",
+                        "tertiary-fixed": "#d3ee78",
+                        "inverse-on-surface": "#edf0ff",
+                        "tertiary": "#3c4b00",
+                        "surface-container": "#e9edff",
+                        "on-surface-variant": "#434652",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#273044",
+                        "primary-container": "#2f59af",
+                        "outline": "#747783"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter-mobile": "12px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "title-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .chip-active {
+            background-color: #2f59af; /* primary-container */
+            color: #ffffff;
+            border-color: #2f59af;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center px-margin-mobile h-16 bg-surface dark:bg-surface-dim shadow-sm transition-all duration-300">
+<button aria-label="Retour" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="ml-4 font-title-lg text-title-lg text-primary">Instructions de livraison</h1>
+</header>
+<main class="mt-20 px-margin-mobile max-w-2xl mx-auto space-y-lg">
+<!-- User & Location Context (Visual Only) -->
+<div class="bg-surface-container-low rounded-xl p-md flex items-center gap-md border border-outline-variant/30">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of a modern Algerian woman named Amel Benali, wearing a stylish contemporary hijab, smiling warmly. The background is a soft-focus urban setting in Sidi Bel Abbès, Algeria, with golden hour sunlight creating a warm, premium atmosphere. The image uses a clean, high-key lighting style typical of a premium service app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlAL1PPWzp86XEWsbvZ6hO_MQFqc74nguv9lL4jq8btI7qC_nm_p-FhB2ZvZWOv1fzNN-Kp9mNII1Vj7gjJoFd4YY4TtD5RgrIhMi1PWQj4k53vABJL_1nqzov8zAq6ubwWLrdyV14AGjNz057W_-5wKRjz6-LufwS7DL4pmHBHLSY5VzoCShax4oLDw_jmBDNYo0J84uWj56H1W9jBGyHtFZ7GQ_IeWU3qA21AB2BLWQnlGspznoK">
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Amel Benali</p>
+<div class="flex items-center text-on-surface-variant gap-xs">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<p class="font-label-md text-label-md">Sidi Djillali, Sidi Bel Abbès</p>
+</div>
+</div>
+</div>
+<!-- Form Section -->
+<form class="space-y-lg">
+<!-- Address Details Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Building -->
+<div class="space-y-xs">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-between">
+                        Bâtiment / Entrée
+                        <span class="text-outline font-label-sm">(Optionnel)</span>
+</label>
+<div class="relative group">
+<input class="w-full h-12 px-md rounded-xl bg-white border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all duration-200" placeholder="Ex: Bloc 12" type="text">
+</div>
+</div>
+<!-- Floor -->
+<div class="space-y-xs">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-between">
+                        Étage
+                        <span class="text-outline font-label-sm">(Optionnel)</span>
+</label>
+<input class="w-full h-12 px-md rounded-xl bg-white border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all duration-200" placeholder="Ex: 3ème étage" type="text">
+</div>
+<!-- Apartment -->
+<div class="space-y-xs">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-between">
+                        Appartement / Porte
+                        <span class="text-outline font-label-sm">(Optionnel)</span>
+</label>
+<input class="w-full h-12 px-md rounded-xl bg-white border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all duration-200" placeholder="Ex: Porte 8" type="text">
+</div>
+<!-- Landmark -->
+<div class="space-y-xs">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-between">
+                        Point de repère
+                        <span class="text-outline font-label-sm">(Optionnel)</span>
+</label>
+<input class="w-full h-12 px-md rounded-xl bg-white border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all duration-200" placeholder="Ex: Près de la pharmacie El Amal" type="text">
+</div>
+</div>
+<!-- Call Preferences -->
+<div class="space-y-md pt-base">
+<p class="font-title-md text-title-md text-on-surface">Préférences d'appel</p>
+<div class="flex flex-wrap gap-sm">
+<button class="chip flex items-center gap-xs px-md py-sm rounded-full border border-outline-variant text-on-surface-variant font-label-lg hover:bg-surface-container-high transition-all duration-200 active:scale-95" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+                        Appeler à l'arrivée
+                    </button>
+<button class="chip flex items-center gap-xs px-md py-sm rounded-full border border-outline-variant text-on-surface-variant font-label-lg hover:bg-surface-container-high transition-all duration-200 active:scale-95" onclick="toggleChip(this)" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications_off</span>
+                        Ne pas sonner
+                    </button>
+</div>
+</div>
+<!-- Special Instructions -->
+<div class="space-y-xs pt-base">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-between">
+                    Instructions spéciales
+                    <span class="text-outline font-label-sm" id="char-counter">0/150</span>
+</label>
+<div class="relative">
+<textarea class="w-full p-md rounded-xl bg-white border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all duration-200 resize-none" id="special-instructions" maxlength="150" oninput="updateCounter(this)" placeholder="Ex: Laissez le colis devant la porte ou contactez le gardien..." rows="4"></textarea>
+</div>
+<div class="flex items-center gap-sm mt-sm text-tertiary">
+<span class="material-symbols-outlined text-[18px]">info</span>
+<p class="text-label-md font-label-md">Ces instructions aident nos coursiers à vous livrer plus rapidement.</p>
+</div>
+</div>
+</form>
+<!-- Visual Element: Map Context Card -->
+<div class="relative h-44 w-full rounded-2xl overflow-hidden shadow-sm group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A clean, minimalist vector-style map of Sidi Djillali, Sidi Bel Abbès, Algeria. The map uses a premium soft-blue and white color palette, highlighting main boulevards and the delivery zone. A sleek blue pin marks the delivery location, with a subtle pulse animation effect. The overall aesthetic is professional, clear, and high-end logistics focused." data-location="Sidi Bel Abbès" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDefW_eQLlbnxnYje79frKrgCdx35pR0J4Z9J6cAzLwPyNgLKFvV9kMyoBmGVJtixB1VsPqfO8_QdfHnUVeLXOv2J8hbuqLXrc9T2KlAqHTiq7YP97NvQnnN5ng4IPnSTRPMIqk62bEWAu4Df36MmX4WwN7egD7eOb4FKQQJNT5N92N1pvvI-US0mAZCxhxlcRtsz2sT1QL8ZBen1Tpk8JQaKjBmdC69Zu00urvOMVQGBxz_mcxH2ur')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-md left-md flex items-center gap-sm bg-white/90 backdrop-blur-md px-md py-sm rounded-full border border-white/50">
+<span class="material-symbols-outlined text-primary text-[20px]">my_location</span>
+<span class="text-label-lg font-label-lg text-primary">Zone de Sidi Djillali</span>
+</div>
+</div>
+</main>
+<!-- Sticky Footer Button -->
+<div class="fixed bottom-0 left-0 w-full bg-white/80 backdrop-blur-xl px-margin-mobile pt-md pb-lg shadow-[0_-8px_24px_rgba(0,0,0,0.06)] flex justify-center z-50">
+<button class="w-full max-w-2xl h-14 bg-primary text-on-primary font-title-md text-title-md rounded-xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-all duration-200 hover:brightness-110 flex items-center justify-center gap-sm">
+            Enregistrer les instructions
+            <span class="material-symbols-outlined">check_circle</span>
+</button>
+</div>
+<script>
+        // Character counter logic
+        function updateCounter(textarea) {
+            const counter = document.getElementById('char-counter');
+            counter.innerText = `${textarea.value.length}/150`;
+            if (textarea.value.length >= 140) {
+                counter.classList.add('text-error');
+                counter.classList.remove('text-outline');
+            } else {
+                counter.classList.remove('text-error');
+                counter.classList.add('text-outline');
+            }
+        }
+
+        // Chip selection logic
+        function toggleChip(button) {
+            button.classList.toggle('chip-active');
+            
+            // Interaction visual effect
+            if (button.classList.contains('chip-active')) {
+                const icon = button.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 1";
+            } else {
+                const icon = button.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 0";
+            }
+        }
+
+        // Add subtle focus ring effect on all inputs
+        const inputs = document.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('ring-2', 'ring-primary/10');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.classList.remove('ring-2', 'ring-primary/10');
+            });
+        });
+    </script>
+</body></html>

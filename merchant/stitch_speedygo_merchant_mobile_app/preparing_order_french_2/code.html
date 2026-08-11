@@ -1,0 +1,250 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Préparation de Commande</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#0a4096",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#2f59af",
+                        "on-primary-container": "#c7d5ff",
+                        "surface": "#f9f9ff",
+                        "on-surface": "#121b2e",
+                        "surface-container": "#e9edff",
+                        "surface-container-high": "#e1e8ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-surface-variant": "#434652",
+                        "outline": "#747783",
+                        "outline-variant": "#c3c6d4",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "sans": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .item-checked {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(8px);
+        }
+        .sticky-footer {
+            position: sticky;
+            bottom: 0;
+            z-index: 50;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-sans antialiased">
+<!-- Top AppBar (Sticky) -->
+<header class="sticky-header bg-surface/90 border-b border-outline-variant">
+<div class="flex items-center p-4 pb-2 justify-between">
+<button class="text-on-surface flex size-10 items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-on-surface text-lg font-bold leading-tight tracking-tight flex-1 ml-2">Commande #SG-260803-1842</h2>
+<div class="flex items-center bg-primary-container/10 px-3 py-1 rounded-full border border-primary-container/20">
+<p class="text-primary text-xs font-bold uppercase tracking-wider">En préparation</p>
+</div>
+</div>
+<!-- Status Indicator -->
+<div class="px-4 pb-2 flex justify-end">
+<div class="flex items-center gap-1.5 opacity-70">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">sync</span>
+<span class="text-[11px] font-semibold uppercase tracking-widest text-primary">Synchronisé</span>
+</div>
+</div>
+</header>
+<main class="pb-32">
+<!-- Timer Section -->
+<p class="text-on-surface-variant text-xs font-bold uppercase tracking-wider text-center -mb-4 pt-2">Temps de préparation restant</p><div class="flex gap-4 py-6 px-4">
+<div class="flex grow basis-0 flex-col items-stretch gap-2">
+<div class="flex h-16 grow items-center justify-center rounded-xl px-3 bg-surface-container-highest border border-outline-variant/30">
+<p class="text-on-surface text-3xl font-bold tracking-tight">18</p>
+</div>
+<div class="flex items-center justify-center"><p class="text-on-surface-variant text-xs font-bold uppercase">Minutes</p></div>
+</div>
+<div class="flex grow basis-0 flex-col items-stretch gap-2">
+<div class="flex h-16 grow items-center justify-center rounded-xl px-3 bg-surface-container-highest border border-outline-variant/30">
+<p class="text-on-surface text-3xl font-bold tracking-tight">41</p>
+</div>
+<div class="flex items-center justify-center"><p class="text-on-surface-variant text-xs font-bold uppercase">Secondes</p></div>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm font-medium leading-normal pb-6 pt-1 px-4 text-center italic">Prêt à 13:30 (Heure locale)</p>
+<!-- Customer Card -->
+<div class="mx-4 mb-6 p-4 rounded-xl bg-white border border-outline-variant shadow-sm flex items-center gap-4">
+<div class="bg-cover bg-no-repeat aspect-square rounded-full h-14 w-14 border-2 border-primary-container/20" data-alt="A professional studio portrait of a customer, Sara Belkacem, looking friendly with a warm expression. The background is a soft, blurred corporate blue and white gradient that matches the SpeedyGo merchant app branding. The lighting is bright and even, highlighting her face clearly for identification purposes." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBmxYFSmlkBGpaRqoxE-uWrKJ-s-kLYF-JsNJMptdrSgc9kJUKMBkQ3gEpBZxSKBNn6CYCPYx0nhhQyBEJd_P3us0EQYaLsRD1bUXD6_3xQxvrPnkgWk9Y72EkUm_YGigBJq_RW-xpvDghBaotE768S4loNAeoQnxCAe6VhYvKviFhkOgm7fqVqAPy7gTMH_lHnE6nGLatcvaKb84pyyBrQtCLoLzBpyeabNdwlQ5DtFz6hNmXp5voV')">
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-on-surface text-base font-bold leading-none mb-1">Sara Belkacem</p>
+<div class="flex items-center gap-1 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span class="">Sidi Djillali</span>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="bg-tertiary-container text-tertiary text-[10px] px-2 py-0.5 rounded font-bold uppercase">Paiement COD</span>
+</div>
+</div>
+<div class="ml-auto">
+<button class="size-10 rounded-full border border-outline-variant flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+</div>
+<!-- Note Section -->
+<div class="mx-4 mb-6 p-4 rounded-lg bg-error-container border-l-4 border-error">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">warning</span>
+<div>
+<p class="text-error font-black text-sm uppercase tracking-tighter">NOTE DU CLIENT :</p>
+<p class="text-on-error-container text-lg font-bold">Sans piment</p>
+</div>
+</div>
+</div>
+<!-- Checklist -->
+<div class="px-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-on-surface text-lg font-bold leading-tight tracking-tight">Articles à préparer</h3>
+<span class="text-xs font-bold text-on-surface-variant px-2 py-1 bg-surface-container rounded-full">4 produits • 5 unités</span>
+</div>
+<div class="space-y-3">
+<!-- Item 1 -->
+<label class="flex items-center p-4 bg-white border border-outline-variant rounded-xl cursor-pointer active:bg-surface-container transition-colors" onclick="toggleItem(this)">
+<div class="flex items-center h-6">
+<input class="h-6 w-6 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-on-surface font-bold text-lg">1x Couscous Royal</p>
+<p class="text-on-surface-variant text-sm italic">Agneau, Légumes</p>
+</div>
+</div>
+</div>
+</label>
+<!-- Item 2 -->
+<label class="flex items-center p-4 bg-white border border-outline-variant rounded-xl cursor-pointer active:bg-surface-container transition-colors" onclick="toggleItem(this)">
+<div class="flex items-center h-6">
+<input class="h-6 w-6 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-on-surface font-bold text-lg">1x Chorba Frik</p>
+</div>
+</div>
+</div>
+</label>
+<!-- Item 3 -->
+<label class="flex items-center p-4 bg-white border border-outline-variant rounded-xl cursor-pointer active:bg-surface-container transition-colors" onclick="toggleItem(this)">
+<div class="flex items-center h-6">
+<input class="h-6 w-6 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-on-surface font-bold text-lg">2x Pain</p>
+<p class="text-on-surface-variant text-sm italic">Maison</p>
+</div>
+</div>
+</div>
+</label>
+<!-- Item 4 -->
+<label class="flex items-center p-4 bg-white border border-outline-variant rounded-xl cursor-pointer active:bg-surface-container transition-colors" onclick="toggleItem(this)">
+<div class="flex items-center h-6">
+<input class="h-6 w-6 rounded border-outline-variant text-primary focus:ring-primary" type="checkbox">
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-on-surface font-bold text-lg">1x Boisson</p>
+<p class="text-on-surface-variant text-sm italic">Sélecto 1L</p>
+</div>
+</div>
+</div>
+</label>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Actions -->
+<footer class="sticky-footer bg-white border-t border-outline-variant p-4 space-y-3 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 h-12 rounded-xl border border-outline text-on-surface font-bold text-sm bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+                Modifier temps
+            </button>
+<button class="flex items-center justify-center gap-2 h-12 rounded-xl border border-outline text-on-surface font-bold text-sm bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">help</span>
+                Support
+            </button>
+</div>
+<button class="w-full bg-primary text-on-primary h-14 rounded-xl font-bold text-lg flex items-center justify-center gap-3 shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform"><span class="material-symbols-outlined">check_circle</span>Marquer comme prête</button>
+</footer>
+<script>
+        function toggleItem(el) {
+            const checkbox = el.querySelector('input[type="checkbox"]');
+            const textContainer = el.querySelector('.ml-4');
+            
+            // Note: Since clicking a label toggles the checkbox automatically, 
+            // the state here will be what it's *becoming*.
+            if (checkbox.checked) {
+                textContainer.classList.add('item-checked');
+            } else {
+                textContainer.classList.remove('item-checked');
+            }
+        }
+
+        // Countdown micro-interaction (Visual only for demonstration)
+        let seconds = 42;
+        let minutes = 18;
+        const secDisplay = document.querySelector('p.text-3xl:nth-child(1)'); // This selector is tricky in the current markup, let's target by text content
+        const displays = document.querySelectorAll('p.text-3xl');
+        
+        setInterval(() => {
+            if (seconds > 0) {
+                seconds--;
+            } else {
+                if (minutes > 0) {
+                    minutes--;
+                    seconds = 59;
+                }
+            }
+            displays[0].textContent = minutes.toString().padStart(2, '0');
+            displays[1].textContent = seconds.toString().padStart(2, '0');
+        }, 1000);
+    </script>
+
+
+</body></html>

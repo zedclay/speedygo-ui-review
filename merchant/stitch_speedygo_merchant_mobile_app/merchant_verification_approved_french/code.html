@@ -1,0 +1,265 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=390, height=844, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Approuvé</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#516400",
+                        "inverse-surface": "#273044",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-surface": "#121b2e",
+                        "inverse-primary": "#b1c5ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#001257",
+                        "primary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface": "#f9f9ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "secondary-container": "#94a6ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#2f59af",
+                        "on-primary-container": "#c7d5ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-bright": "#f9f9ff",
+                        "primary": "#0a4096",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary": "#4658ac",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-background": "#121b2e",
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary-container": "#24388b",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#315bb1",
+                        "surface-container-low": "#f1f3ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-variant": "#d9e2fc",
+                        "outline": "#747783",
+                        "background": "#f9f9ff",
+                        "tertiary": "#3c4b00",
+                        "surface-container-high": "#e1e8ff",
+                        "on-surface-variant": "#434652",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d1daf4",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-container": "#e9edff",
+                        "on-primary-fixed": "#001946"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "stack-lg": "24px",
+                        "inset-square": "16px",
+                        "margin-horizontal": "16px",
+                        "inset-squish": "12px 16px",
+                        "gutter": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "number-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            -webkit-tap-highlight-color: transparent;
+            width: 390px;
+            height: 844px;
+            margin: 0 auto;
+            overflow: hidden;
+            position: relative;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .success-glow {
+            filter: drop-shadow(0 0 12px rgba(187, 213, 98, 0.4));
+        }
+        .custom-scroll::-webkit-scrollbar {
+            display: none;
+        }
+        .bento-card {
+            background: #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .bento-card:active {
+            transform: scale(0.98);
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface shadow-sm transition-colors duration-200">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary transition-colors duration-200 active:scale-95" data-icon="menu">menu</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">SpeedyGo Merchant</h1>
+</div>
+<button class="material-symbols-outlined text-primary transition-colors duration-200 active:scale-95" data-icon="notifications">notifications</button>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto custom-scroll pt-14 pb-28 px-margin-horizontal space-y-stack-lg">
+<!-- Success Celebration Section -->
+<section class="flex flex-col items-center text-center pt-8 space-y-stack-md" style="opacity: 1; transform: translateY(0px);">
+<div class="relative">
+<div class="w-24 h-24 rounded-full bg-tertiary-fixed flex items-center justify-center success-glow">
+<span class="material-symbols-outlined text-[48px] text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="space-y-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary">Félicitations !</h2>
+<p class="font-title-md text-title-md text-on-surface-variant">Votre établissement est approuvé</p>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-[320px]">
+                Pour commencer à recevoir des commandes, assurez-vous que votre magasin est ouvert, que vos horaires sont définis et que vos produits sont disponibles.
+            </p>
+</section>
+<!-- Activation Summary Card -->
+<div class="bento-card rounded-xl p-inset-square border border-outline-variant" style="opacity: 1; transform: translateY(0px);">
+<div class="flex justify-between items-start mb-base">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Référence Merchant</p>
+<p class="font-title-md text-title-md text-primary">Dar El Benna</p>
+<p class="font-label-md text-label-md text-outline">#SG-260803-1842</p>
+</div>
+<div class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md">Approuvé</span>
+</div>
+</div>
+<div class="h-[1px] bg-outline-variant w-full my-stack-md"></div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<p class="font-body-md text-body-md">Amine Bensaïd — Gérant</p>
+</div>
+</div>
+<!-- Setup Shortcuts Title -->
+<div class="space-y-stack-md" style="opacity: 1; transform: translateY(0px);">
+<h3 class="font-title-md text-title-md text-on-surface px-1">Étapes de configuration</h3>
+<div class="grid grid-cols-1 gap-base">
+<!-- Step 1: Hours -->
+<button class="bento-card w-full flex items-center p-inset-square rounded-xl border border-outline-variant group">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-active:bg-primary-container group-active:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div class="flex-1 text-left ml-4">
+<p class="font-title-md text-title-md">Horaires d'ouverture</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Configurez quand vous êtes ouvert</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+<!-- Step 2: Catalog -->
+<button class="bento-card w-full flex items-center p-inset-square rounded-xl border border-outline-variant group">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-active:bg-primary-container group-active:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<div class="flex-1 text-left ml-4">
+<p class="font-title-md text-title-md">Catalogue de produits</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Ajoutez vos premiers articles</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+<!-- Step 3: Notifications -->
+<button class="bento-card w-full flex items-center p-inset-square rounded-xl border border-outline-variant group">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-active:bg-primary-container group-active:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">notifications_active</span>
+</div>
+<div class="flex-1 text-left ml-4">
+<p class="font-title-md text-title-md">Alertes et notifications</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Restez informé des commandes</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Informational Banner -->
+<div class="bg-surface-container-low p-inset-square rounded-xl border border-outline-variant flex gap-4" style="opacity: 1; transform: translateY(0px);">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                L'assistance SpeedyGo est disponible 24/7 pour vous accompagner dans votre lancement.
+            </p>
+</div>
+</main>
+<!-- Sticky Bottom CTA -->
+<div class="fixed bottom-0 left-0 w-full p-inset-square bg-surface border-t border-outline-variant z-50">
+<button class="w-full h-[52px] bg-primary text-on-primary font-bold rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md">
+<span class="font-title-md text-title-md">Accéder à l'accueil marchand</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Micro-interactions Script -->
+<script>
+        document.querySelectorAll('.bento-card').forEach(button => {
+            button.addEventListener('click', function() {
+                // Haptic feedback simulation or navigation logic
+                console.log('Navigating to step...');
+            });
+        });
+
+        // Simple entrance animation for elements
+        window.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('main > *');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(10px)';
+                el.style.transition = 'opacity 0.4s ease-out, transform 0.4s ease-out';
+                el.style.transitionDelay = `${index * 0.1}s`;
+                
+                setTimeout(() => {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, 50);
+            });
+        });
+    </script>
+</body></html>

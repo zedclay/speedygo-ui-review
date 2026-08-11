@@ -1,0 +1,266 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Adresse de l'établissement - SpeedyGo Merchant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#e9edff",
+                    "on-primary-fixed": "#001946",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#121b2e",
+                    "surface-container-low": "#f1f3ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#b1c5ff",
+                    "surface-dim": "#d1daf4",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#2f59af",
+                    "on-surface-variant": "#434652",
+                    "background": "#f9f9ff",
+                    "on-primary-container": "#c7d5ff",
+                    "surface-bright": "#f9f9ff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "surface-tint": "#315bb1",
+                    "secondary": "#4658ac",
+                    "outline-variant": "#c3c6d4",
+                    "surface": "#f9f9ff",
+                    "primary": "#0a4096",
+                    "tertiary-container": "#516400",
+                    "tertiary-fixed": "#d3ee78",
+                    "tertiary": "#3c4b00",
+                    "on-secondary-container": "#24388b",
+                    "primary-fixed": "#d9e2ff",
+                    "outline": "#747783",
+                    "inverse-surface": "#273044",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "secondary-container": "#94a6ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-secondary-fixed": "#001257",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#edf0ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface-variant": "#d9e2fc",
+                    "surface-container-high": "#e1e8ff",
+                    "secondary-fixed": "#dde1ff",
+                    "surface-container-highest": "#d9e2fc",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#121b2e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "12px",
+                    "margin-horizontal": "16px",
+                    "inset-square": "16px",
+                    "inset-squish": "12px 16px",
+                    "stack-sm": "4px",
+                    "gutter": "16px",
+                    "stack-lg": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "number-xl": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .shadow-soft {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface shadow-sm transition-colors duration-200">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-all active:scale-95">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg font-bold text-primary">Adresse</h1>
+</div>
+<div class="flex items-center">
+<span class="font-headline-md text-headline-md font-extrabold tracking-tighter text-primary">SpeedyGo</span>
+</div>
+</header>
+<main class="pt-20 pb-32 px-margin-horizontal max-w-[390px] mx-auto overflow-y-auto no-scrollbar">
+<!-- Header Text -->
+<div class="mb-stack-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-1">Détails de l'établissement</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Veuillez renseigner l'emplacement précis de votre point de vente pour faciliter le retrait des commandes.</p>
+</div>
+<!-- Form Section -->
+<div class="space-y-stack-lg">
+<!-- Region Selectors -->
+<div class="grid grid-cols-2 gap-stack-md">
+<div class="flex flex-col gap-base">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Wilaya</label>
+<div class="relative">
+<select class="w-full h-[52px] px-inset-square bg-surface-container-lowest border border-outline-variant rounded-lg text-on-surface font-body-lg focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 outline-none appearance-none transition-all">
+<option selected="" value="22">Sidi Bel Abbès</option>
+<option value="16">Alger</option>
+<option value="31">Oran</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-base">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Commune</label>
+<div class="relative">
+<select class="w-full h-[52px] px-inset-square bg-surface-container-lowest border border-outline-variant rounded-lg text-on-surface font-body-lg focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 outline-none appearance-none transition-all">
+<option selected="" value="sba">Sidi Bel Abbès</option>
+<option value="tesala">Tessala</option>
+<option value="sfisef">Sfisef</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Exact Address -->
+<div class="flex flex-col gap-base">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Adresse exacte</label>
+<div class="relative group">
+<input class="w-full h-[52px] px-inset-square bg-surface-container-lowest border border-outline-variant rounded-lg text-on-surface font-body-lg focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 outline-none transition-all" placeholder="Numéro et nom de rue" type="text" value="Boulevard Larbi Tebessi">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-primary">location_on</span>
+</div>
+</div>
+<!-- Landmarks -->
+<div class="flex flex-col gap-base">
+<label class="font-label-lg text-label-lg text-on-surface-variant">Point de repère ou instructions</label>
+<textarea class="w-full p-inset-square bg-surface-container-lowest border border-outline-variant rounded-lg text-on-surface font-body-md focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 outline-none transition-all resize-none" placeholder="Ex: Près de la grande poste, entrée côté retrait" rows="3">Près de la grande poste, entrée côté retrait</textarea>
+</div>
+<!-- Map Summary -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-soft">
+<div class="relative h-40 bg-surface-container">
+<div class="w-full h-full bg-cover bg-center" data-alt="A detailed digital street map of Sidi Bel Abbes Algeria, showing clean architectural lines, minimalist street grids in light greys and whites, with a prominent blue location pin on Boulevard Larbi Tebessi. The map aesthetic is clean, professional, and corporate, using the SpeedyGo brand palette of deep blues and subtle lime accents for landmarks. High-angle perspective." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA8IPWjKk9HTwBkgGJuQ1BX3iNQhM1pz-V4Qj-TBoXtnOCYlSWtTOxppUIfRrmQGR27geuoPtNkBd0Nl40G9IY1KtTTGbKi3wsaBfj0Tl_kT__My5_x8BINcZWgeDqvxxnXf0gLvvJgpmpOLoKa55AAEeKm_-xRPyhs2lkjw9C6Cf7XTVwEMp6lNHrYNfhgrA5JdYVhJOQI0qvuRe37RpVj-zbyIvsM8FL2G71bY8safgDZaIqRvKWy')">
+<!-- Marker Overlay (Simulated) -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="relative">
+<div class="absolute inset-x-0 -bottom-1 w-6 h-1 bg-on-surface/20 blur-[2px] rounded-full mx-auto"></div>
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<!-- Success Badge -->
+<div class="absolute top-3 right-3 flex items-center gap-1 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-label-md shadow-sm border border-tertiary">
+<span class="material-symbols-outlined text-base">check_circle</span>
+                            Position confirmée
+                        </div>
+</div>
+</div>
+<div class="p-inset-square flex items-center justify-between">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Dar El Benna</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Sidi Bel Abbès, Algérie</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-label-lg hover:underline active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-lg">edit_location_alt</span>
+                        Modifier
+                    </button>
+</div>
+</div>
+<!-- Phone Verification -->
+
+</div>
+</main>
+<!-- Sticky Footer -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-surface shadow-[0_-4px_12px_rgba(0,0,0,0.05)] px-margin-horizontal pt-4 pb-safe-bottom">
+<div class="max-w-[390px] mx-auto pb-4">
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl font-title-md text-title-md flex items-center justify-center gap-2 shadow-lg active:scale-[0.98] transition-all hover:bg-primary-container" id="btn-continue">
+                Continuer
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</footer>
+<script>
+        // Simple form validation logic
+        const inputs = document.querySelectorAll('input, select, textarea');
+        const continueBtn = document.getElementById('btn-continue');
+
+        function checkValidity() {
+            let allFilled = true;
+            inputs.forEach(input => {
+                if (input.required && !input.value.trim()) {
+                    allFilled = false;
+                }
+            });
+
+            if (allFilled) {
+                continueBtn.disabled = false;
+                continueBtn.classList.remove('opacity-50', 'grayscale');
+            } else {
+                // For demo purpose, we assume it's pre-filled and active
+                // continueBtn.disabled = true;
+                // continueBtn.classList.add('opacity-50', 'grayscale');
+            }
+        }
+
+        inputs.forEach(input => {
+            input.addEventListener('input', checkValidity);
+        });
+
+        // Micro-interaction for the "Modifier" button
+        const mapEditBtn = document.querySelector('button.text-primary');
+        mapEditBtn.addEventListener('click', () => {
+            console.log('Navigating to M-011: Map Selection');
+            // Mock transition feedback
+            mapEditBtn.style.opacity = '0.5';
+            setTimeout(() => mapEditBtn.style.opacity = '1', 200);
+        });
+    </script>
+
+
+</body></html>

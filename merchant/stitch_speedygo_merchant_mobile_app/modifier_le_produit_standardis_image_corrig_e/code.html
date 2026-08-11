@@ -1,0 +1,314 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Modifier le produit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "inverse-surface": "#273044",
+                "on-tertiary-container": "#c7e16d",
+                "surface-container-low": "#f1f3ff",
+                "on-tertiary-fixed": "#171e00",
+                "secondary-fixed": "#dde1ff",
+                "secondary-container": "#94a6ff",
+                "primary-fixed": "#d9e2ff",
+                "surface-container-high": "#e1e8ff",
+                "on-secondary-fixed": "#001257",
+                "on-primary": "#ffffff",
+                "outline-variant": "#c3c6d4",
+                "on-error": "#ffffff",
+                "tertiary-container": "#516400",
+                "background": "#f9f9ff",
+                "tertiary": "#3c4b00",
+                "surface-variant": "#d9e2fc",
+                "on-surface-variant": "#434652",
+                "surface-dim": "#d1daf4",
+                "surface": "#f9f9ff",
+                "surface-tint": "#315bb1",
+                "on-primary-fixed-variant": "#0e4298",
+                "tertiary-fixed-dim": "#b7d15f",
+                "on-primary-fixed": "#001946",
+                "on-secondary-fixed-variant": "#2d3f93",
+                "on-background": "#121b2e",
+                "on-error-container": "#93000a",
+                "surface-container": "#e9edff",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary-fixed-variant": "#3d4c00",
+                "secondary-fixed-dim": "#b9c3ff",
+                "tertiary-fixed": "#d3ee78",
+                "primary": "#0a4096",
+                "primary-fixed-dim": "#b1c5ff",
+                "error-container": "#ffdad6",
+                "secondary": "#4658ac",
+                "on-secondary": "#ffffff",
+                "surface-bright": "#f9f9ff",
+                "outline": "#747783",
+                "on-secondary-container": "#24388b",
+                "on-tertiary": "#ffffff",
+                "inverse-on-surface": "#edf0ff",
+                "primary-container": "#2f59af",
+                "inverse-primary": "#b1c5ff",
+                "on-primary-container": "#c7d5ff",
+                "error": "#ba1a1a",
+                "surface-container-highest": "#d9e2fc",
+                "on-surface": "#121b2e"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "inset-square": "16px",
+                "gutter": "16px",
+                "stack-lg": "24px",
+                "stack-md": "12px",
+                "base": "8px",
+                "margin-horizontal": "16px",
+                "stack-sm": "4px",
+                "inset-squish": "12px 16px"
+        },
+        "fontFamily": {
+                "title-md": [
+                        "Inter"
+                ],
+                "number-xl": [
+                        "Inter"
+                ],
+                "label-md": [
+                        "Inter"
+                ],
+                "title-lg": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "label-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "title-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "number-xl": [
+                        "40px",
+                        {
+                                "lineHeight": "48px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.5px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "title-lg": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-lg": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "0.1px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+  }
+  .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-32 font-sans">
+<!-- App Bar -->
+<header class="sticky top-0 bg-surface shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] shadow-sm flex items-center justify-between px-margin-horizontal h-14 w-full z-50">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high active:scale-95 duration-100 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-title-lg text-title-lg text-primary">Modifier le produit</h1>
+<span class="font-label-md text-label-md text-on-surface-variant">Dernière mise à jour : Aujourd'hui à 11:20</span>
+</div>
+</div>
+</header>
+<main class="max-w-3xl mx-auto px-margin-horizontal pt-stack-md pb-stack-lg flex flex-col gap-stack-lg">
+<!-- Published Banner -->
+<div class="bg-primary-container text-on-primary-container rounded-lg p-inset-square flex items-center gap-base">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="font-body-md text-body-md flex-1">Cet article est actuellement en ligne pour les clients.</p>
+</div>
+<!-- Availability Card -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">Disponibilité</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Actuellement en stock</p>
+</div>
+</div>
+<!-- Toggle Switch (Mock) -->
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer border-tertiary-container right-0 z-10" id="toggle" name="toggle" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-tertiary-container cursor-pointer" for="toggle"></label>
+</div>
+</section>
+<!-- Image Management -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col gap-stack-md"><h2 class="font-title-md text-title-md text-on-surface">Image du produit</h2><div class="flex flex-col gap-stack-md"><div class="w-full aspect-[4/3] rounded-lg overflow-hidden border border-outline-variant bg-surface-container-high relative group"><img alt="Couscous Royal" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIH-sfE731cRj2NcpvKv5-xJ5fpikNJx68FL9kiehzK_T2vHKtdc7RAI9I2yGDYKOERtqh6H4tPVnXJg3NtsmxbDKyK4iUfK-Tw36ie11hi_TEf_WJJg4Vmzt-KFTJ_UV3TsyV2OCCcXw9HZlahOu5HnOeuKvZShlIYoDwekOasmaX4YVcDd5sPdfXIItrwbfdTVkG7uMHV5WaXJFokLDoDZHBMkxkX4dhJMy0TCG9f0N9oMYTrd5sGV2ZXFNkujDy8w"><div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer"><span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">edit</span></div></div><div class="flex flex-col gap-stack-md"><p class="font-body-md text-body-md text-on-surface-variant">Une image de haute qualité aide les clients à faire leur choix. Formats recommandés : JPG ou PNG.</p><button class="bg-surface text-primary border border-primary font-title-md text-title-md h-[48px] rounded px-4 flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors w-full sm:w-auto self-start"><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">upload</span>Changer la photo</button></div></div></section>
+<!-- Basics: Bilingual Content -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col gap-stack-lg">
+<h2 class="font-title-md text-title-md text-on-surface border-b border-outline-variant pb-2">Informations Générales</h2>
+<div class="flex flex-col gap-stack-md">
+<!-- French Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant" for="name-fr">Nom du produit (Français)</label>
+<input class="bg-surface border border-outline-variant rounded px-3 py-3 font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full" dir="ltr" id="name-fr" type="text" value="Couscous Royal">
+</div>
+<!-- Arabic Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant flex justify-between" for="name-ar">
+<span class="">Nom du produit (Arabe)</span>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded text-xs">Requis</span>
+</label>
+<input class="bg-surface border border-outline-variant rounded px-3 py-3 font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full text-right" dir="rtl" id="name-ar" type="text" value="كسكس ملكي">
+</div>
+</div>
+<div class="flex flex-col gap-stack-md">
+<!-- French Desc -->
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant" for="desc-fr">Description (Français)</label>
+<textarea class="bg-surface border border-outline-variant rounded px-3 py-3 font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full resize-none" dir="ltr" id="desc-fr" rows="3">Agneau, Légumes, Pois chiches, Raisins secs</textarea>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant" for="desc-ar">Description (Arabe)</label>
+<textarea class="bg-surface border border-outline-variant rounded px-3 py-3 font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full resize-none text-right" dir="rtl" id="desc-ar" rows="3">كسكس جزائري تقليدي بلحم الضأن والدجاج و المرقاز والخضار الطازجة.</textarea>
+</div></div>
+</section>
+<!-- Pricing & Details -->
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col gap-stack-lg">
+<h2 class="font-title-md text-title-md text-on-surface border-b border-outline-variant pb-2">Prix et Détails</h2>
+<!-- Warning -->
+<div class="bg-error-container text-on-error-container rounded-lg p-inset-square flex gap-base items-start">
+<span class="material-symbols-outlined mt-0.5" style="font-variation-settings: 'FILL' 1;">warning</span>
+<p class="font-body-md text-body-md">Les changements de prix et de disponibilité sont appliqués immédiatement aux clients.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<!-- Price -->
+<div class="flex flex-col gap-1 relative">
+<label class="font-label-lg text-label-lg text-on-surface-variant" for="price">Prix</label>
+<div class="relative">
+<input class="bg-surface border border-outline-variant rounded pl-3 pr-12 py-3 font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full text-right font-number-xl" id="price" type="number" value="1500">
+<span class="absolute right-3 top-1/2 -translate-y-1/2 font-label-lg text-label-lg text-on-surface-variant">DZD</span>
+</div>
+</div>
+<!-- Unit -->
+<button class="flex items-center justify-between w-full text-left group py-3">
+  <div class="flex flex-col">
+    <span class="font-label-lg text-label-lg text-on-surface-variant">Unité de vente</span>
+    <span class="font-title-md text-on-surface">Plat</span>
+  </div>
+  <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+<!-- Prep Time -->
+<div class="flex flex-col gap-1">
+<label class="font-label-lg text-label-lg text-on-surface-variant" for="prep">Temps de préparation</label>
+<div class="relative">
+<input class="bg-surface border border-outline-variant rounded pl-3 pr-16 py-3 font-body-lg text-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full text-right font-number-xl" id="prep" type="number" value="25">
+<span class="absolute right-3 top-1/2 -translate-y-1/2 font-label-lg text-label-lg text-on-surface-variant">min</span>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface-container-lowest rounded-xl p-inset-square shadow-[0_2px_8px_0_rgba(0,0,0,0.04)] flex flex-col gap-stack-lg"><h2 class="font-title-md text-title-md text-on-surface border-b border-outline-variant pb-2">Configuration</h2><div class="flex flex-col gap-4"><button class="flex items-center justify-between w-full text-left group"><div class="flex flex-col"><span class="font-title-md text-on-surface">Variantes obligatoires</span><span class="font-body-md text-on-surface-variant">Portion · 2 options</span></div><span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">chevron_right</span></button><div class="h-px bg-outline-variant"></div><button class="flex items-center justify-between w-full text-left group"><div class="flex flex-col"><span class="font-title-md text-on-surface">Suppléments optionnels</span><span class="font-body-md text-on-surface-variant">Suppléments viande · 2 options</span></div><span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">chevron_right</span></button></div></section></main>
+<!-- Sticky Footer -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant p-margin-horizontal z-50 flex flex-col-reverse sm:flex-row gap-stack-md sm:justify-end shadow-[0_-2px_10px_0_rgba(0,0,0,0.04)]">
+<button class="h-[48px] px-6 rounded border border-primary text-primary font-title-md text-title-md flex items-center justify-center hover:bg-surface-container-low transition-colors w-full sm:w-auto">
+            Aperçu
+        </button>
+<button class="h-[48px] px-6 rounded bg-primary text-on-primary font-title-md text-title-md flex items-center justify-center hover:bg-primary-container transition-colors w-full sm:w-auto gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">save</span>
+            Enregistrer les modifications
+        </button>
+</footer>
+
+
+</body></html>

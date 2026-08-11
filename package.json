@@ -1,0 +1,16 @@
+{
+  "name": "speedygo-ui-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SpeedyGo — UI/UX Review portal for Customer, Merchant, and Driver apps",
+  "scripts": {
+    "scan": "node scripts/generate-screens.js",
+    "dev": "npm run scan && vite",
+    "build": "npm run scan && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

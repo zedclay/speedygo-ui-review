@@ -1,0 +1,210 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Signaler un problème - SpeedyGo Merchant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#001257",
+                        "on-surface-variant": "#434652",
+                        "surface-container-high": "#e1e8ff",
+                        "tertiary-container": "#516400",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9ff",
+                        "inverse-surface": "#273044",
+                        "surface-tint": "#315bb1",
+                        "primary-fixed": "#d9e2ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface": "#f9f9ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#24388b",
+                        "tertiary": "#3c4b00",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-surface": "#121b2e",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-variant": "#d9e2fc",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#94a6ff",
+                        "on-secondary": "#ffffff",
+                        "outline": "#747783",
+                        "surface-container-low": "#f1f3ff",
+                        "on-background": "#121b2e",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#c7d5ff",
+                        "primary": "#0a4096",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-primary-fixed": "#001946",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-dim": "#d1daf4",
+                        "secondary": "#4658ac",
+                        "surface-bright": "#f9f9ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "outline-variant": "#c3c6d4",
+                        "on-error": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "primary-container": "#2f59af"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px",
+                        "margin-horizontal": "16px",
+                        "inset-square": "16px",
+                        "gutter": "16px",
+                        "stack-md": "12px",
+                        "stack-sm": "4px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col" style="width: 390px; height: 844px; overflow: hidden; margin: 0 auto; position: relative;">
+<!-- Top App Bar (Task-Focused: Back Action) -->
+<header class="w-full sticky top-0 z-50 bg-surface border-b border-outline-variant flex justify-between items-center h-16 px-gutter">
+<button aria-label="Retour aux détails de la commande" class="text-on-surface p-2 rounded-full hover:bg-surface-container-low transition-colors active:scale-95 flex items-center justify-center min-h-[48px] min-w-[48px]">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface flex-1 text-center pr-12">Signaler un problème</h1>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto px-margin-horizontal py-stack-md flex flex-col gap-stack-lg max-w-2xl mx-auto w-full pb-32">
+<!-- Order Context Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] p-inset-square border border-outline-variant/30 flex flex-col gap-stack-md">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-md text-label-md text-outline">COMMANDE</p>
+<p class="font-title-md text-title-md text-on-primary-fixed-variant">#SG-260803-1842</p>
+</div>
+<div class="bg-tertiary-container/10 border border-tertiary-container/20 text-tertiary-fixed-dim px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="font-label-md text-label-md font-bold">Livré</span>
+</div>
+</div>
+<hr class="border-t border-outline-variant/50 mx-[-16px]">
+<div class="grid grid-cols-2 gap-stack-md">
+<div>
+<p class="font-label-md text-label-md text-outline mb-1">CLIENT</p>
+<p class="font-body-md text-body-md text-on-surface">Sara Belkacem</p>
+</div>
+<div>
+<p class="font-label-md text-label-md text-outline mb-1">TOTAL</p>
+<p class="font-body-md text-body-md text-on-surface font-semibold">2 250 DZD</p>
+</div>
+</div>
+</section>
+<!-- Issue Category Selection -->
+<section class="flex flex-col gap-stack-sm">
+<label class="font-title-md text-title-md text-on-surface" for="category-select">Catégorie du problème</label>
+<div class="relative">
+<select class="w-full bg-surface-container-lowest border border-outline rounded-lg h-12 px-4 appearance-none focus:ring-2 focus:ring-primary focus:border-primary font-body-lg text-body-lg text-on-surface cursor-pointer" id="category-select">
+<option disabled="" selected="" value="">Sélectionnez une catégorie...</option>
+<option value="livreur">Livreur (Mismatch)</option>
+<option value="paiement">Paiement / Espèces</option>
+<option value="annulation">Annulation incorrecte</option>
+<option value="technique">Problème technique</option>
+<option value="autre">Autre</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-outline">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Description Field -->
+<section class="flex flex-col gap-stack-sm">
+<label class="font-title-md text-title-md text-on-surface" for="issue-description">Description du problème</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline rounded-lg p-3 focus:ring-2 focus:ring-primary focus:border-primary font-body-md text-body-md text-on-surface resize-y" id="issue-description" placeholder="Expliquez-nous ce qui s'est passé en détail..." rows="5"></textarea>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-outline text-[16px]">info</span>
+<p class="font-label-md text-label-md text-outline">Veuillez ne pas inclure de données sensibles (ex: mots de passe).</p>
+</div>
+</section>
+<!-- Evidence Upload -->
+<section class="flex flex-col gap-stack-sm">
+<h3 class="font-title-md text-title-md text-on-surface">Ajouter une preuve (Photo)</h3>
+<div class="border-2 border-dashed border-outline-variant rounded-xl p-inset-square bg-surface-container-lowest flex flex-col items-center justify-center gap-stack-md cursor-pointer hover:bg-surface-container-low transition-colors min-h-[120px]">
+<div class="bg-primary-container/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined text-[32px]">add_a_photo</span>
+</div>
+<div class="text-center">
+<p class="font-body-md text-body-md text-primary font-semibold">Appuyez pour ajouter des photos</p>
+<p class="font-label-md text-label-md text-outline mt-1">JPG, PNG (Max 5MB)</p>
+</div>
+<input accept="image/*" class="hidden" multiple="" type="file">
+</div>
+<!-- Optional: Preview Area Placeholder -->
+<!-- <div class="flex gap-2 mt-2 overflow-x-auto pb-2">
+                <div class="w-20 h-20 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center relative flex-shrink-0">
+                    <span class="material-symbols-outlined text-outline">image</span>
+                    <button class="absolute -top-2 -right-2 bg-error text-on-error rounded-full p-0.5 shadow-sm"><span class="material-symbols-outlined text-[14px]">close</span></button>
+                </div>
+            </div> -->
+</section>
+</main>
+<!-- Bottom Actions (Pinned) -->
+<div class="fixed bottom-0 left-0 right-0 bg-surface border-t border-outline-variant p-inset-square flex flex-col gap-stack-md z-40 max-w-2xl mx-auto pb-safe shadow-[0_-4px_16px_rgba(0,0,0,0.05)]" style="position: absolute; width: 390px; left: 50%; transform: translateX(-50%);">
+<div class="flex items-center justify-center gap-2 mb-1 hidden" id="sync-status">
+<span class="material-symbols-outlined text-primary animate-spin text-[16px]">sync</span>
+<p class="font-label-md text-label-md text-primary">Synchronisation en cours...</p>
+</div>
+<button class="w-full min-h-[52px] bg-primary text-on-primary font-title-md text-title-md rounded-lg flex items-center justify-center gap-2 hover:bg-primary-container active:scale-[0.98] transition-all" onclick="document.getElementById('sync-status').classList.toggle('hidden')">
+<span class="material-symbols-outlined">send</span>
+            Envoyer le ticket
+        </button>
+<button class="w-full min-h-[48px] bg-transparent border border-primary text-primary font-title-md text-title-md rounded-lg flex items-center justify-center hover:bg-primary/5 active:scale-[0.98] transition-all">
+            Enregistrer le brouillon
+        </button>
+</div>
+</body></html>

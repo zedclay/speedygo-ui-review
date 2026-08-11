@@ -1,0 +1,292 @@
+<!DOCTYPE html><html class="light" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Langue &amp; Notifications - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#747783",
+                        "on-primary": "#ffffff",
+                        "surface": "#faf8ff",
+                        "surface-container-highest": "#e2e2ea",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-container": "#c7d5ff",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c3c6d4",
+                        "on-surface-variant": "#434652",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-background": "#1a1b21",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-tint": "#315bb1",
+                        "on-primary-fixed": "#001946",
+                        "on-secondary-fixed": "#001257",
+                        "surface-container": "#eeedf5",
+                        "secondary-container": "#94a6ff",
+                        "primary-container": "#2f59af",
+                        "on-surface": "#1a1b21",
+                        "inverse-primary": "#b1c5ff",
+                        "secondary": "#4658ac",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e2e2ea",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "primary": "#0a4096",
+                        "tertiary-container": "#516400",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#24388b",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-dim": "#dad9e1",
+                        "surface-container-low": "#f3f3fb",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-error": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "on-secondary": "#ffffff",
+                        "background": "#faf8ff",
+                        "surface-container-high": "#e8e7ef",
+                        "secondary-fixed": "#dde1ff",
+                        "inverse-on-surface": "#f0f0f8",
+                        "tertiary-fixed": "#d3ee78",
+                        "inverse-surface": "#2f3036",
+                        "surface-bright": "#faf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary-fixed-variant": "#2d3f93"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "edge-margin": "16px",
+                        "unit": "4px",
+                        "stack-sm": "8px",
+                        "stack-lg": "24px",
+                        "stack-md": "16px",
+                        "gutter": "12px",
+                        "touch-target": "48px"
+                    },
+                    "fontFamily": {
+                        "price-display": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-sm-mobile": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-lg-mobile": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "label-md-mobile": ["10px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #f7f9fc; font-family: 'Hanken Grotesk', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* Custom Toggle Switch */
+        .toggle-checkbox:checked { right: 0; border-color: #0a4096; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #0a4096; }
+        .toggle-checkbox { right: 0; z-index: 1; border-color: #e2e2ea; transition: all 0.3s; }
+        .toggle-label { width: 3rem; height: 1.5rem; background-color: #e2e2ea; border-radius: 9999px; transition: all 0.3s; }
+        .toggle-checkbox:checked + .toggle-label:after { transform: translateX(100%); border-color: white; }
+        .toggle-label:after { content: ''; position: absolute; top: 2px; left: 2px; width: 1.25rem; height: 1.25rem; background-color: white; border-radius: 9999px; transition: all 0.3s; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col pb-24">
+<!-- Active Task Header (Global Context) -->
+<div class="bg-tertiary-container text-on-tertiary-container px-edge-margin py-2 flex justify-between items-center text-label-md font-label-md z-40 relative">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+<span class="">Course en cours · #SG-260803</span>
+</div>
+<button class="bg-on-tertiary-container/10 px-3 py-1 rounded-full hover:bg-on-tertiary-container/20 transition-colors">
+            Voir
+        </button>
+</div>
+<!-- Top App Bar -->
+<header class="bg-primary text-on-primary shadow-md docked full-width top-0 z-30 sticky">
+<div class="flex justify-between items-center w-full px-edge-margin h-touch-target">
+<div class="flex items-center gap-3">
+<button aria-label="Retour" class="w-10 h-10 flex items-center justify-center hover:bg-primary-container/20 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-headline-sm-mobile font-headline-sm-mobile font-bold">Langue et notifications</h1>
+</div>
+</div>
+</header>
+<main class="flex-1 px-edge-margin pt-stack-md pb-stack-lg max-w-md mx-auto w-full space-y-stack-lg">
+<!-- OS Permission Banner (Conditional/Contextual) -->
+<div class="bg-error-container text-on-error-container rounded-lg p-4 flex gap-3 shadow-sm border border-error/20">
+<span class="material-symbols-outlined text-error mt-0.5">warning</span>
+<div class="flex-1">
+<h3 class="text-label-lg font-label-lg mb-1">Notifications désactivées</h3>
+<p class="text-body-md font-body-md text-on-error-container/80 text-sm mb-3">Vous pourriez manquer de nouvelles commandes importantes.</p>
+<button class="bg-error text-on-error px-4 py-2 rounded-full text-label-md font-label-md w-auto inline-flex items-center gap-2 hover:bg-error/90 transition-colors">
+<span class="material-symbols-outlined text-[18px]">settings</span>
+                    Autoriser dans les paramètres OS
+                </button>
+</div>
+</div>
+<!-- Language Section -->
+<section class="space-y-stack-sm">
+<h2 class="text-label-lg font-label-lg text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">language</span>
+                Langue de l'application
+            </h2>
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest overflow-hidden">
+<!-- French (Selected) -->
+<label class="flex items-center p-4 border-b border-surface-container-highest cursor-pointer hover:bg-surface-container-low transition-colors relative">
+<div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold mr-3 border border-primary/20">
+                        FR
+                    </div>
+<div class="flex-1">
+<div class="text-body-md font-body-md font-medium text-on-surface">Français</div>
+</div>
+<div class="relative flex items-center justify-center w-6 h-6">
+<input checked="" class="peer sr-only" name="language" type="radio" value="fr">
+<div class="w-5 h-5 rounded-full border-2 border-primary bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[14px]">check</span>
+</div>
+</div>
+</label>
+<!-- Arabic -->
+<label class="flex items-center p-4 cursor-pointer hover:bg-surface-container-low transition-colors relative">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center text-on-surface-variant font-bold mr-3 border border-outline-variant">
+                        ع
+                    </div>
+<div class="flex-1">
+<div class="text-body-md font-body-md text-on-surface-variant">العربية</div>
+</div>
+<div class="relative flex items-center justify-center w-6 h-6">
+<input class="peer sr-only" name="language" type="radio" value="ar">
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant peer-checked:border-primary peer-checked:bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[14px] opacity-0 peer-checked:opacity-100 transition-opacity">check</span>
+</div>
+</div>
+</label>
+</div>
+</section>
+<!-- Notifications Section -->
+<section class="space-y-stack-sm">
+<h2 class="text-label-lg font-label-lg text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+                Préférences de notification
+            </h2>
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest divide-y divide-surface-container-highest">
+<!-- Toggle 1: New Orders (Critical) -->
+<div class="flex items-start justify-between p-4">
+<div class="flex-1 pr-4">
+<div class="text-body-md font-body-md font-medium text-on-surface">Nouvelles commandes</div>
+<div class="text-label-md font-label-md text-on-surface-variant mt-1">Sonnerie forte et vibration continue jusqu'à acceptation.</div>
+</div>
+<div class="relative inline-block w-12 align-middle select-none mt-1">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer outline-none" id="toggle1" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle1"></label>
+</div>
+</div>
+<!-- Toggle 2: Delivery Updates -->
+<div class="flex items-start justify-between p-4">
+<div class="flex-1 pr-4">
+<div class="text-body-md font-body-md font-medium text-on-surface">Mises à jour de livraison</div>
+<div class="text-label-md font-label-md text-on-surface-variant mt-1">Changements de statut, préparation restaurant.</div>
+</div>
+<div class="relative inline-block w-12 align-middle select-none mt-1">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer outline-none" id="toggle2" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle2"></label>
+</div>
+</div>
+<!-- Toggle 3: Documents & Account -->
+<div class="flex items-start justify-between p-4">
+<div class="flex-1 pr-4">
+<div class="text-body-md font-body-md font-medium text-on-surface">Documents et Compte</div>
+<div class="text-label-md font-label-md text-on-surface-variant mt-1">Résultats de vérification, expiration proche.</div>
+</div>
+<div class="relative inline-block w-12 align-middle select-none mt-1">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer outline-none" id="toggle3" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle3"></label>
+</div>
+</div>
+<!-- Toggle 4: Support & Help -->
+<div class="flex items-start justify-between p-4">
+<div class="flex-1 pr-4">
+<div class="text-body-md font-body-md font-medium text-on-surface">Support et Aide</div>
+<div class="text-label-md font-label-md text-on-surface-variant mt-1">Nouveaux messages des agents de support.</div>
+</div>
+<div class="relative inline-block w-12 align-middle select-none mt-1">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer outline-none" id="toggle4" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-gray-300 cursor-pointer" for="toggle4"></label>
+</div>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<section class="space-y-stack-sm pt-stack-sm">
+<button class="w-full h-touch-target bg-primary text-on-primary rounded-xl text-label-lg font-label-lg flex items-center justify-center gap-2 shadow-sm hover:bg-primary/90 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined">save</span>
+                Enregistrer les préférences
+            </button>
+<div class="flex gap-stack-sm">
+<button class="flex-1 h-10 border border-outline-variant text-on-surface-variant/50 rounded-lg text-label-md font-label-md flex items-center justify-center gap-2 bg-surface-container-low cursor-not-allowed transition-colors" disabled="true">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+                    Tester l'alerte
+                </button>
+<button class="flex-1 h-10 border border-outline-variant text-on-surface-variant rounded-lg text-label-md font-label-md flex items-center justify-center gap-2 bg-white hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[18px]">phonelink_setup</span>
+                    Paramètres OS
+                </button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Shared Component - Profil Active) -->
+<nav class="docked full-width bottom-0 z-50 fixed w-full flex justify-around items-center bg-surface dark:bg-surface-container-highest py-2 px-4 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] border-t-0 md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">local_shipping</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Commandes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim rounded-xl transition-all" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Gains</span>
+</a>
+<!-- Active Tab: Profil -->
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed rounded-xl px-4 py-1 hover:bg-surface-container-low dark:hover:bg-surface-dim active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-label-md-mobile font-label-md-mobile mt-1">Profil</span>
+</a>
+</nav>
+
+
+
+
+</body></html>

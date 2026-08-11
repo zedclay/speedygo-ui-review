@@ -1,0 +1,259 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Reçu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d1daf4",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container-high": "#e1e8ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-secondary-container": "#24388b",
+                        "outline": "#747783",
+                        "background": "#f9f9ff",
+                        "outline-variant": "#c3c6d4",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#121b2e",
+                        "on-surface-variant": "#434652",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-fixed": "#001946",
+                        "surface-variant": "#d9e2fc",
+                        "primary": "#0a4096",
+                        "primary-container": "#2f59af",
+                        "secondary": "#4658ac",
+                        "inverse-primary": "#b1c5ff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "on-secondary-fixed": "#001257",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-error-container": "#93000a",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "tertiary-container": "#516400",
+                        "surface-tint": "#315bb1",
+                        "surface": "#f9f9ff",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-container": "#c7d5ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-fixed": "#dde1ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "inverse-surface": "#273044",
+                        "on-surface": "#121b2e",
+                        "on-error": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "inverse-on-surface": "#edf0ff",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "lg": "24px",
+                        "base": "8px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "gutter-mobile": "12px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .receipt-cut {
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), 98% 100%, 96% calc(100% - 10px), 94% 100%, 92% calc(100% - 10px), 90% 100%, 88% calc(100% - 10px), 86% 100%, 84% calc(100% - 10px), 82% 100%, 80% calc(100% - 10px), 78% 100%, 76% calc(100% - 10px), 74% 100%, 72% calc(100% - 10px), 70% 100%, 68% calc(100% - 10px), 66% 100%, 64% calc(100% - 10px), 62% 100%, 60% calc(100% - 10px), 58% 100%, 56% calc(100% - 10px), 54% 100%, 52% calc(100% - 10px), 50% 100%, 48% calc(100% - 10px), 46% 100%, 44% calc(100% - 10px), 42% 100%, 40% calc(100% - 10px), 38% 100%, 36% calc(100% - 10px), 34% 100%, 32% calc(100% - 10px), 30% 100%, 28% calc(100% - 10px), 26% 100%, 24% calc(100% - 10px), 22% 100%, 20% calc(100% - 10px), 18% 100%, 16% calc(100% - 10px), 14% 100%, 12% calc(100% - 10px), 10% 100%, 8% calc(100% - 10px), 6% 100%, 4% calc(100% - 10px), 2% 100%, 0 calc(100% - 10px));
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fc; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 w-full bg-surface dark:bg-surface-container-high shadow-sm h-14 flex justify-between items-center px-margin-mobile">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary dark:text-primary-fixed-dim">Reçu</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+</header>
+<main class="max-w-xl mx-auto px-margin-mobile py-lg pb-xl">
+<!-- Floating Success Badge -->
+<div class="flex justify-center mb-8">
+<div class="bg-secondary-container rounded-full p-4 shadow-md animate-bounce">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<div class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Paiement Réussi</h2>
+<p class="font-body-md text-on-surface-variant">Merci d'avoir choisi SpeedyGo pour votre livraison.</p>
+</div>
+<!-- Receipt Card -->
+<div class="bg-white rounded-xl shadow-lg receipt-cut overflow-hidden border border-outline-variant/10">
+<!-- Receipt Header -->
+<div class="p-6 border-b border-dashed border-outline-variant/30 text-center relative">
+<div class="absolute -left-3 -bottom-3 w-6 h-6 bg-background rounded-full shadow-inner"></div>
+<div class="absolute -right-3 -bottom-3 w-6 h-6 bg-background rounded-full shadow-inner"></div>
+<h3 class="font-title-lg text-title-lg text-primary mb-1">Dar El Bahia</h3>
+<p class="font-label-md text-label-md text-on-surface-variant tracking-wider uppercase">#SG-260803-1842</p>
+<p class="font-label-sm text-label-sm text-outline mt-2">3 août 2026, 20:52</p>
+</div>
+<!-- Itemized List -->
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div class="flex gap-3">
+<div class="bg-primary-fixed w-6 h-6 rounded flex items-center justify-center">
+<span class="font-label-md text-on-primary-fixed">2</span>
+</div>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Burger au poulet grillé</p>
+<p class="font-label-sm text-label-sm text-outline">850 DZD par unité</p>
+</div>
+</div>
+<span class="font-title-md text-title-md text-on-surface">1,700 DZD</span>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="px-6 py-4 bg-surface-container-low/50">
+<div class="flex justify-between mb-3">
+<span class="font-body-md text-body-md text-on-surface-variant">Sous-total</span>
+<span class="font-body-md text-body-md text-on-surface">1,700 DZD</span>
+</div>
+<div class="flex justify-between mb-3">
+<span class="font-body-md text-body-md text-on-surface-variant">Frais de livraison</span>
+<span class="font-body-md text-body-md text-on-surface">200 DZD</span>
+</div>
+<div class="flex justify-between mb-3">
+<span class="font-body-md text-body-md text-on-surface-variant">Frais de service</span>
+<span class="font-body-md text-body-md text-on-surface">300 DZD</span>
+</div>
+<div class="flex justify-between mb-3 text-error">
+<span class="font-body-md text-body-md">Remise (SPEEDY150)</span>
+<span class="font-title-md text-title-md">-150 DZD</span>
+</div>
+<div class="border-t border-dashed border-outline-variant/30 my-4 pt-4 flex justify-between">
+<span class="font-title-lg text-title-lg text-on-surface">Total</span>
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">2,050 DZD</span>
+</div>
+</div>
+<!-- Payment Status -->
+<div class="p-6 bg-surface-container-high/20 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<div class="bg-green-100 p-2 rounded-full">
+<span class="material-symbols-outlined text-green-700 text-xl" data-icon="payments">payments</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Mode de paiement</p>
+<p class="font-title-md text-title-md text-on-surface">Espèces à la livraison — Encaissé</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Address Block -->
+<div class="mt-8 bg-white p-6 rounded-xl shadow-sm border border-outline-variant/20">
+<h4 class="font-title-md text-title-md text-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                Adresse de livraison
+            </h4>
+<div class="flex items-start gap-4">
+<div class="h-20 w-32 rounded-lg overflow-hidden flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A stylized minimalist map of Sidi Bel Abbès, Algeria, highlighting the Cité 1500 Logements area. The map uses a sophisticated color palette of deep blue, soft gray, and white, consistent with a professional corporate logistics application. Major roads are clearly defined with clean lines, and a singular primary blue pin marks the delivery destination." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3C5fNbhW4ZG5BOslOW1gs0Hjdii_S4_fZRsknMH43lUe7l2T8A-5WIEuv088fQ6p21As3pV1P7yZM7ip9MhDmhz5_tx5hYBxxwrXJXZrRFKZnkINqVmKUsO-2_tU-sN9MWNsQD4-cq_UvcVE1be8N41_p4_1hY3yPUlZhwpuaHATadeTWZkqWEK1oVDMLEOTTuN-HGb29cZgXnNmixejqyAsvTbNuYEeNJfzr_4f-DHZC_Y0bG_OB')"></div>
+</div>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-medium leading-relaxed">
+                        Cité 1500 Logements AADL, Bloc 12, Sidi Djillali, Sidi Bel Abbès
+                    </p>
+<button class="mt-2 text-primary font-label-lg flex items-center gap-1 hover:underline">
+<span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+                        Voir sur la carte
+                    </button>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="mt-10 grid grid-cols-1 gap-4">
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-title-md flex items-center justify-center gap-2 shadow-md active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                Télécharger le PDF
+            </button>
+<button class="w-full py-4 bg-white text-primary border border-primary rounded-xl font-title-md flex items-center justify-center gap-2 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                Besoin d'aide ?
+            </button>
+</div>
+<!-- Footer Logo -->
+<div class="mt-12 flex flex-col items-center opacity-40 grayscale">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-3xl" data-icon="bolt">bolt</span>
+<span class="font-title-lg text-title-lg font-extrabold tracking-tight">SpeedyGo</span>
+</div>
+<p class="font-label-sm text-label-sm">Propulsé par Algérie Logistique S.A.R.L</p>
+</div>
+</main>
+<script>
+        // Simple haptic-like interaction for buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', () => {
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(10);
+                }
+            });
+        });
+
+        // Dynamic date handling if needed (though prompt date is fixed)
+        console.log("Receipt Screen Loaded - SpeedyGo C-045");
+    </script>
+</body></html>

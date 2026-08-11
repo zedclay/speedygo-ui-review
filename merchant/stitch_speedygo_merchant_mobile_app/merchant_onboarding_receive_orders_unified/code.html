@@ -1,0 +1,241 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=390, height=844, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-highest": "#d9e2fc",
+                        "primary-container": "#2f59af",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-secondary-fixed": "#001257",
+                        "primary": "#0a4096",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface": "#f9f9ff",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-fixed": "#001946",
+                        "inverse-primary": "#b1c5ff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-container": "#c7d5ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-tint": "#315bb1",
+                        "surface-dim": "#d1daf4",
+                        "on-tertiary-fixed": "#171e00",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-background": "#121b2e",
+                        "on-surface-variant": "#434652",
+                        "inverse-surface": "#273044",
+                        "outline-variant": "#c3c6d4",
+                        "outline": "#747783",
+                        "surface-container-low": "#f1f3ff",
+                        "on-secondary-container": "#24388b",
+                        "on-surface": "#121b2e",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary": "#4658ac",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9ff",
+                        "on-error": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "secondary-container": "#94a6ff",
+                        "tertiary-container": "#516400",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary": "#3c4b00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.375rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "inset-square": "16px",
+                        "base": "8px",
+                        "margin-horizontal": "16px",
+                        "gutter": "16px",
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f7f9fc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+        }
+        .iphone-frame {
+            width: 390px;
+            height: 844px;
+            background: #f9f9ff;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .indicator-active {
+            width: 24px;
+            height: 6px;
+            border-radius: 3px;
+        }
+        .indicator-inactive {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+        }
+        .order-card-shadow {
+            box-shadow: 0 4px 12px rgba(10, 64, 150, 0.08);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-variant/20">
+<div class="iphone-frame">
+<!-- Header Section -->
+<header class="flex justify-between items-center px-margin-horizontal pt-12 pb-4"><div class="flex items-center">
+<span class="font-bold text-headline-md text-primary tracking-tighter">SpeedyGo Merchant</span>
+</div>
+<button class="text-primary font-semibold text-body-md py-2 px-1 transition-transform active:scale-95" style="font-size: 14px;">
+                Passer
+            </button></header>
+<!-- Hero Area -->
+<main class="flex-1 flex flex-col px-margin-horizontal mt-2">
+<div class="w-full flex justify-center mb-8">
+<div class="w-[350px] h-[286px] bg-surface-container flex items-center justify-center rounded-2xl relative overflow-hidden">
+<!-- Dynamic Grid Pattern Background -->
+<div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#0a4096 1px, transparent 1px); background-size: 20px 20px;"></div>
+<!-- Content Card (Slide 1) -->
+<div class="z-10 w-[310px] bg-white rounded-xl p-4 order-card-shadow border border-outline-variant/30 transform rotate-[-1deg]">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm">shopping_bag</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">Nouvelle commande</span>
+<span class="font-bold text-on-surface text-body-md">#SG-260803</span>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-high px-2 py-1 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-primary">schedule</span>
+<span class="text-[11px] font-bold text-primary">25 min</span>
+</div>
+</div>
+<div class="mb-4">
+<div class="text-headline-md font-extrabold text-on-surface leading-tight">2 450 DZD</div>
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">list_alt</span>
+<span class="text-body-md">3 articles • Cité El Salem</span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 py-2.5 rounded-lg border border-outline text-on-surface-variant font-bold text-label-md">Refuser</button>
+<button class="flex-2 grow-[2] py-2.5 rounded-lg bg-primary text-white font-bold text-label-md">Accepter</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Text Block -->
+<div class="space-y-stack-md text-left mb-8">
+<h1 class="font-bold text-headline-md text-primary tracking-tight leading-tight text-center w-full">
+                    Recevez vos commandes à temps
+                </h1>
+<p class="font-body-md text-on-surface-variant leading-relaxed text-center" style="font-size: 16px;">
+                    Soyez alerté immédiatement, consultez les détails et répondez sans interrompre votre activité.
+                </p>
+</div>
+<!-- Pagination Indicators -->
+<div class="flex gap-2 mb-12 justify-center">
+<div class="indicator-active bg-primary"></div>
+<div class="indicator-inactive bg-outline-variant"></div>
+<div class="indicator-inactive bg-outline-variant"></div>
+</div>
+</main>
+<!-- Bottom Action Area -->
+<footer class="px-margin-horizontal pb-8 space-y-6">
+<div class="space-y-4">
+<button class="w-full h-[54px] bg-primary text-white rounded-xl font-bold text-body-lg shadow-md transition-all active:scale-[0.98]">
+                    Suivant
+                </button>
+<button class="w-full h-[54px] border border-primary text-primary rounded-xl font-bold text-body-lg transition-all active:scale-[0.98]">
+                        J’ai déjà un compte
+                    </button>
+</div>
+<!-- Legal Microcopy -->
+
+</footer>
+<!-- iPhone Home Indicator Spacer -->
+<div class="h-6 w-full flex justify-center items-end pb-2">
+<div class="w-32 h-1 bg-on-surface/20 rounded-full"></div>
+</div>
+</div>
+<script>
+        // Micro-interaction: Active state for buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('touchstart', function() {
+                this.classList.add('opacity-80');
+            });
+            button.addEventListener('touchend', function() {
+                this.classList.remove('opacity-80');
+            });
+        });
+    </script>
+
+
+</body></html>

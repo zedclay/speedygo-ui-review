@@ -1,0 +1,187 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<title>Ajouter / Modifier une catégorie - SpeedyGo Merchant</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#d1daf4",
+                        "on-primary-fixed": "#001946",
+                        "secondary-fixed": "#dde1ff",
+                        "on-surface-variant": "#434652",
+                        "background": "#f9f9ff",
+                        "on-secondary-fixed": "#001257",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-tertiary-container": "#c7e16d",
+                        "tertiary-container": "#516400",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f9f9ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-surface": "#121b2e",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#4658ac",
+                        "primary-container": "#2f59af",
+                        "on-secondary-container": "#24388b",
+                        "surface-variant": "#d9e2fc",
+                        "outline-variant": "#c3c6d4",
+                        "outline": "#747783",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#edf0ff",
+                        "tertiary": "#3c4b00",
+                        "surface-container-high": "#e1e8ff",
+                        "surface": "#f9f9ff",
+                        "inverse-surface": "#273044",
+                        "surface-container": "#e9edff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "secondary-container": "#94a6ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-tint": "#315bb1",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-primary": "#ffffff",
+                        "on-background": "#121b2e",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "primary": "#0a4096",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#b1c5ff",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "inset-squish": "12px 16px",
+                        "margin-horizontal": "16px",
+                        "gutter": "16px",
+                        "inset-square": "16px",
+                        "base": "8px",
+                        "stack-lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .toggle-checkbox:checked { right: 0; border-color: #c7e16d; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #c7e16d; }
+        .toggle-checkbox { right: 0; z-index: 1; border-color: #e2e8f0; transition: all 0.3s; }
+        .toggle-label { width: 3rem; height: 1.5rem; background-color: #e2e8f0; border-radius: 9999px; transition: all 0.3s; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen">
+<!-- Header (Task-Focused, no global nav) -->
+<header class="bg-surface-container-lowest sticky top-0 z-50 shadow-sm border-b border-outline-variant">
+<div class="flex items-center justify-between px-margin-horizontal h-16 w-full max-w-2xl mx-auto">
+<button class="text-on-surface-variant hover:bg-surface-container-low p-2 rounded-full transition-colors flex items-center justify-center active:scale-95" type="button">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface flex-1 text-center">Modifier la catégorie</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-2xl mx-auto px-margin-horizontal py-stack-lg pb-32">
+<form class="space-y-stack-lg">
+<!-- Bilingual Form Group -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] space-y-stack-md">
+<h2 class="font-title-md text-title-md text-on-surface mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 0;">translate</span>
+                    Détails de la catégorie
+                </h2>
+<!-- French Field -->
+<div class="space-y-stack-sm">
+<label class="block font-label-lg text-label-lg text-on-surface-variant" for="cat-fr">Nom de la catégorie (Français) *</label>
+<input class="w-full h-[48px] px-3 border border-outline-variant rounded-DEFAULT bg-surface-bright focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow font-body-lg text-body-lg text-on-surface placeholder:text-outline" id="cat-fr" placeholder="ex: Plats traditionnels" required="" type="text" value="Plats traditionnels">
+</div>
+<!-- Arabic Field (RTL inside LTR) -->
+<div class="space-y-stack-sm mt-stack-md">
+<label class="block font-label-lg text-label-lg text-on-surface-variant text-right" dir="rtl" for="cat-ar">Nom de la catégorie (Arabe) *</label>
+<input class="w-full h-[48px] px-3 border border-outline-variant rounded-DEFAULT bg-surface-bright focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow font-body-lg text-body-lg text-on-surface placeholder:text-outline text-right" dir="rtl" id="cat-ar" placeholder="ex: أطباق تقليدية" required="" type="text" value="أطباق تقليدية">
+</div>
+</section>
+<!-- Operational Controls -->
+<section class="bg-surface-container-lowest rounded-lg border border-outline-variant p-inset-square shadow-[0_2px_8px_rgba(0,0,0,0.04)] space-y-stack-md">
+<h2 class="font-title-md text-title-md text-on-surface mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 0;">settings_suggest</span>
+                    Paramètres
+                </h2>
+<!-- Visibility Toggle -->
+<div class="flex items-center justify-between py-2 border-b border-outline-variant border-opacity-50">
+<div>
+<p class="font-title-md text-title-md text-on-surface">Visibilité dans le menu</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Afficher cette catégorie aux clients</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer" id="visibility-toggle" name="toggle" type="checkbox">
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-on-tertiary-container cursor-pointer" for="visibility-toggle"></label>
+</div>
+</div>
+<!-- Description -->
+<div class="space-y-stack-sm mt-stack-md pt-2">
+<label class="block font-label-lg text-label-lg text-on-surface-variant" for="desc">Description de la catégorie (Optionnel)</label>
+<p class="font-body-md text-body-md text-on-surface-variant">Visible par les clients dans l’application.</p>
+<textarea class="w-full p-3 border border-outline-variant rounded-DEFAULT bg-surface-bright focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow font-body-lg text-body-lg text-on-surface placeholder:text-outline resize-none" id="desc" placeholder="Ajoutez une courte description de cette catégorie…" rows="3"></textarea>
+</div>
+</section>
+</form>
+</main>
+<!-- Bottom Actions (Sticky) -->
+<div class="fixed bottom-0 w-full bg-surface-container-lowest border-t border-outline-variant p-margin-horizontal shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-40 pb-safe">
+<div class="max-w-2xl mx-auto flex gap-stack-md">
+<button class="flex-1 h-[48px] rounded-lg border border-primary text-primary font-label-lg text-label-lg active:scale-95 transition-transform bg-transparent hover:bg-surface-container-low flex items-center justify-center" type="button">
+                Annuler
+            </button>
+<button class="flex-1 h-[48px] rounded-lg bg-primary text-on-primary font-label-lg text-label-lg active:scale-95 transition-transform hover:bg-primary-container flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">save</span>
+                Enregistrer
+            </button>
+</div>
+</div>
+</body></html>

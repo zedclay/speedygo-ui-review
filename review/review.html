@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>SpeedyGo — UI/UX Review</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="review-page" id="review-page">
+    <header class="topbar">
+      <div class="topbar-left">
+        <a class="brand" href="./index.html" title="Back to apps">
+          <div class="brand-mark" aria-hidden="true"><span></span></div>
+          <span class="brand-text">SpeedyGo</span>
+        </a>
+        <div class="topbar-divider" aria-hidden="true"></div>
+        <div class="app-title" id="app-title">Customer App</div>
+      </div>
+      <div class="topbar-actions">
+        <button
+          type="button"
+          class="btn btn-secondary exit-preview"
+          id="exit-preview-btn"
+        >
+          Exit Preview
+        </button>
+        <button
+          type="button"
+          class="btn btn-secondary hide-in-preview"
+          id="fullscreen-btn"
+        >
+          Fullscreen Preview
+        </button>
+        <a class="btn btn-secondary hide-in-preview" href="./index.html"
+          >Change App</a
+        >
+        <button
+          type="button"
+          class="btn btn-ghost hide-in-preview"
+          id="restart-btn"
+          title="Return to the first screen of this app journey"
+        >
+          Restart Flow
+        </button>
+      </div>
+    </header>
+
+    <div class="review-body">
+      <aside class="sidebar" aria-label="Screen list">
+        <div class="sidebar-head">
+          <div class="sidebar-app" id="sidebar-app">Customer App</div>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Search screens…"
+            autocomplete="off"
+          />
+          <div class="screen-count" id="screen-count">0 screens</div>
+        </div>
+        <ul class="screen-list" id="screen-list"></ul>
+      </aside>
+
+      <main class="stage">
+        <div class="viewport-wrap" id="viewport-wrap">
+          <div class="phone-scale" id="phone-scale">
+            <div class="phone" id="phone">
+              <div class="loading-bar" id="loading-bar"></div>
+              <div class="phone-notch" aria-hidden="true"></div>
+              <iframe
+                id="screen-frame"
+                class="phone-frame"
+                title="Application screen preview"
+                sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+              ></iframe>
+              <div class="phone-error" id="phone-error">
+                <div>
+                  <strong>Screen could not be loaded</strong>
+                  <div id="phone-error-message">Unknown error</div>
+                  <code id="phone-error-path"></code>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls" aria-label="Screen navigation">
+          <button type="button" class="btn btn-secondary" id="prev-btn">
+            Previous
+          </button>
+          <div class="controls-status" id="controls-status">
+            Screen <strong>0</strong> of <strong>0</strong>
+          </div>
+          <button type="button" class="btn btn-secondary" id="next-btn">
+            Next
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c3c6d4",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "tertiary-fixed": "#d3ee78",
+                        "surface-container": "#e9edff",
+                        "surface-variant": "#d9e2fc",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary": "#4658ac",
+                        "primary-container": "#2f59af",
+                        "tertiary-container": "#516400",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#94a6ff",
+                        "on-primary-container": "#c7d5ff",
+                        "on-background": "#121b2e",
+                        "primary": "#0a4096",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-highest": "#d9e2fc",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed": "#001257",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#24388b",
+                        "on-primary-fixed": "#001946",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-high": "#e1e8ff",
+                        "surface-tint": "#315bb1",
+                        "surface-container-low": "#f1f3ff",
+                        "tertiary": "#3c4b00",
+                        "surface-dim": "#d1daf4",
+                        "inverse-surface": "#273044",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-surface": "#121b2e",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "outline": "#747783",
+                        "inverse-primary": "#b1c5ff",
+                        "background": "#f9f9ff",
+                        "on-surface-variant": "#434652",
+                        "secondary-fixed": "#dde1ff",
+                        "primary-fixed": "#d9e2ff",
+                        "primary-fixed-dim": "#b1c5ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "4px",
+                        "gutter": "16px",
+                        "margin-horizontal": "16px",
+                        "inset-square": "16px",
+                        "base": "8px",
+                        "stack-md": "12px",
+                        "stack-lg": "24px",
+                        "inset-squish": "12px 16px"
+                    },
+                    "fontFamily": {
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "number-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                        "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .notification-card {
+            transition: background-color 0.2s ease;
+        }
+        .notification-card:active {
+            background-color: #f1f3ff;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen pb-24">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky z-50 bg-surface dark:bg-surface-dim shadow-sm flex justify-between items-center px-margin-horizontal h-14">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">Notifications</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="font-label-lg text-label-lg text-primary px-2 py-1 rounded hover:bg-surface-container-high transition-colors">Tout marquer comme lu</button>
+</div>
+</header>
+<main class="max-w-md mx-auto">
+<!-- Filter Chips -->
+<section class="px-margin-horizontal py-4 overflow-x-auto hide-scrollbar flex gap-2 whitespace-nowrap">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm">Tout</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-highest transition-colors">Commandes</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-highest transition-colors">Compte</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-highest transition-colors">Support</button>
+</section>
+<!-- Notification List -->
+<div class="px-margin-horizontal space-y-stack-lg">
+<!-- Group: Aujourd'hui -->
+<section>
+<h2 class="font-label-lg text-label-lg text-outline mb-3 uppercase tracking-wider">Aujourd'hui</h2>
+<div class="space-y-base">
+<!-- New Order Notification (Unread) -->
+<div class="notification-card bg-surface-container-lowest p-4 rounded-xl shadow-sm border-l-4 border-primary flex gap-4 relative">
+<div class="flex-shrink-0 h-12 w-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">shopping_basket</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Nouvelle commande</h3>
+<span class="font-label-md text-label-md text-outline">5 min</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">
+<span class="font-semibold">Sara Belkacem</span> a passé une commande <span class="text-primary font-mono">#SG-260803-1842</span>.
+                            </p>
+<div class="flex gap-2 mt-2">
+<button class="flex-1 py-2 bg-primary text-on-primary rounded-lg font-label-lg text-label-lg active:scale-95 transition-transform">Accepter</button>
+<button class="flex-1 py-2 bg-surface-container-high text-on-surface rounded-lg font-label-lg text-label-lg active:scale-95 transition-transform">Détails</button>
+</div>
+</div>
+<!-- Unread Dot -->
+<div class="absolute top-4 right-4 w-2 h-2 bg-primary rounded-full"></div>
+</div>
+<!-- Driver Arrived Notification -->
+<div class="notification-card bg-surface-container-lowest p-4 rounded-xl shadow-sm flex gap-4">
+<div class="flex-shrink-0 h-12 w-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">delivery_dining</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Livreur arrivé</h3>
+<span class="font-label-md text-label-md text-outline">12 min</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span class="font-semibold">Yacine Mansouri</span> est arrivé chez <span class="font-semibold">Dar El Benna</span> pour récupérer la commande.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Group: Plus tôt -->
+<section>
+<h2 class="font-label-lg text-label-lg text-outline mb-3 uppercase tracking-wider">Plus tôt</h2>
+<div class="space-y-base">
+<!-- Verification Update -->
+<div class="notification-card bg-surface-container-lowest p-4 rounded-xl shadow-sm flex gap-4">
+<div class="flex-shrink-0 h-12 w-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Mise à jour du compte</h3>
+<span class="font-label-md text-label-md text-outline">2h</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Votre statut de vérification a été mis à jour. Tous les documents pour <span class="font-semibold">Amine Bensaïd</span> ont été validés.
+                            </p>
+</div>
+</div>
+<!-- Catalog Issue -->
+<div class="notification-card bg-surface-container-lowest p-4 rounded-xl shadow-sm flex gap-4">
+<div class="flex-shrink-0 h-12 w-12 rounded-full bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-title-md text-title-md text-on-surface mb-1">Alerte catalogue</h3>
+<span class="font-label-md text-label-md text-outline">Hier</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                3 articles sont actuellement en rupture de stock. Veuillez mettre à jour votre inventaire pour éviter les annulations.
+                            </p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<!-- Content logic: 'Home' is currently active as this is a top-level hub sub-page, but for merchant velocity, 'Home' remains the anchor -->
+
+<!-- Floating Action Button for Support (Optional Contextual) -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-tertiary-fixed text-on-tertiary-fixed rounded-full shadow-lg flex items-center justify-center active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">help</span>
+</button>
+<script>
+        // Micro-interaction: Mark as read visual feedback
+        document.querySelector('header button.text-primary').addEventListener('click', function() {
+            const unreadDot = document.querySelector('.absolute.top-4.right-4');
+            const unreadCard = document.querySelector('.border-l-4.border-primary');
+            if (unreadDot) unreadDot.style.display = 'none';
+            if (unreadCard) {
+                unreadCard.classList.remove('border-l-4', 'border-primary');
+                unreadCard.classList.add('border-l-0');
+            }
+            this.textContent = 'Tout est lu';
+            this.classList.replace('text-primary', 'text-outline');
+        });
+
+        // Filter chip selection logic
+        const chips = document.querySelectorAll('section.hide-scrollbar button');
+        chips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                chips.forEach(c => {
+                    c.classList.remove('bg-primary', 'text-on-primary');
+                    c.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                });
+                chip.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+                chip.classList.add('bg-primary', 'text-on-primary');
+            });
+        });
+    </script>
+
+
+</body></html>

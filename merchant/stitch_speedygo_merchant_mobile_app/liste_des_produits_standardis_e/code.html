@@ -1,0 +1,437 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Catalogue</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#edf0ff",
+                      "tertiary-container": "#516400",
+                      "primary-container": "#2f59af",
+                      "on-tertiary-fixed": "#171e00",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "surface-dim": "#d1daf4",
+                      "secondary-container": "#94a6ff",
+                      "secondary": "#4658ac",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed": "#001257",
+                      "tertiary-fixed": "#d3ee78",
+                      "surface-variant": "#d9e2fc",
+                      "error": "#ba1a1a",
+                      "outline-variant": "#c3c6d4",
+                      "on-error": "#ffffff",
+                      "surface": "#f9f9ff",
+                      "on-primary": "#ffffff",
+                      "on-background": "#121b2e",
+                      "on-surface": "#121b2e",
+                      "on-surface-variant": "#434652",
+                      "surface-container-high": "#e1e8ff",
+                      "inverse-surface": "#273044",
+                      "primary": "#0a4096",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "surface-bright": "#f9f9ff",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "surface-container-highest": "#d9e2fc",
+                      "inverse-primary": "#b1c5ff",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "surface-container-low": "#f1f3ff",
+                      "surface-container": "#e9edff",
+                      "surface-tint": "#315bb1",
+                      "primary-fixed": "#d9e2ff",
+                      "tertiary": "#3c4b00",
+                      "on-primary-fixed": "#001946",
+                      "background": "#f9f9ff",
+                      "outline": "#747783",
+                      "on-secondary-container": "#24388b",
+                      "secondary-fixed": "#dde1ff",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "on-primary-container": "#c7d5ff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "on-tertiary-container": "#c7e16d",
+                      "on-error-container": "#93000a",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "12px",
+                      "gutter": "16px",
+                      "stack-lg": "24px",
+                      "stack-sm": "4px",
+                      "inset-squish": "12px 16px",
+                      "inset-square": "16px",
+                      "base": "8px",
+                      "margin-horizontal": "16px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "title-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "title-lg": [
+                              "Inter"
+                      ],
+                      "number-xl": [
+                              "Inter"
+                      ],
+                      "label-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.5px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "number-xl": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        /* Custom scrollbar for horizontal tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Toggle Switch CSS */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #516400; /* tertiary-container */
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #d3ee78; /* tertiary-fixed */
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased pb-[80px]">
+<!-- TopAppBar -->
+<header class="bg-surface shadow-sm w-full top-0 sticky z-40 flex justify-between items-center px-margin-horizontal h-14">
+<button aria-label="Menu" class="text-primary hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary font-bold">Catalogue</h1>
+<button aria-label="Notifications" class="text-primary hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</header>
+<main class="max-w-4xl mx-auto w-full pt-4">
+<!-- Segmented Control -->
+<div class="px-margin-horizontal mb-stack-lg">
+<div class="bg-surface-container p-1 rounded-lg flex">
+<button class="flex-1 py-2 bg-surface shadow-sm rounded-md font-label-lg text-label-lg text-on-surface text-center">Produits</button>
+<a class="flex-1 py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant text-center hover:bg-surface-container-high transition-colors" href="{{DATA:SCREEN:SCREEN_73}}">Catégories</a>
+</div>
+</div>
+<!-- Search and Filter Section -->
+<div class="px-margin-horizontal mb-stack-lg flex gap-2">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant">search</span>
+<input class="w-full h-12 pl-10 pr-4 rounded-lg border border-outline-variant bg-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-on-surface placeholder:text-outline-variant transition-all" placeholder="Rechercher un produit..." type="text">
+</div>
+<button aria-label="Filter" class="h-12 w-12 flex items-center justify-center rounded-lg border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-high active:scale-95 transition-all">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+<!-- Category Tabs -->
+<div class="px-margin-horizontal mb-stack-lg overflow-x-auto no-scrollbar">
+<div class="flex gap-2 min-w-max pb-2">
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md shadow-sm border border-transparent">Tous</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant hover:bg-surface-container-high transition-colors">Plats</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant hover:bg-surface-container-high transition-colors">Soups</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant hover:bg-surface-container-high transition-colors">Boissons</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md border border-outline-variant hover:bg-surface-container-high transition-colors">Entrées</button>
+</div>
+</div>
+<!-- Product List -->
+<div class="px-margin-horizontal flex flex-col gap-stack-md pb-stack-lg">
+<!-- Product Item 1 -->
+<div class="bg-surface-container-lowest p-inset-squish rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex items-center gap-4 cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A top-down view of a traditional Algerian Couscous Royal dish in a decorative ceramic bowl, featuring fluffy semolina topped with vegetables and tender meat, warm lighting, professional food photography style, white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwvjkq1GujvvwTb_K-TRYdb7vcyzZtB4hMUmlpcWLnHJ_y9G5ErX_bdWS_331l0XhOtXYgniQgVcQt0E5XIXNboq0oKQtHJUvbLIjguQvlXjmCu-Hl6aVpTxU79Y2wON_fsK56qr6Bqm4DwwbrpXdwqptkmNncG4IRV1c3n5wJ-ClNOeP0Xwah1uDn5hYkHt14zeD9iMzFbEcfYu93v24A_OCbrO38wZ9Vy2m3i1ASE0FDLzMhvV7B">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Couscous Royal</h3>
+<p class="font-body-md text-body-md text-primary mt-1">1 500 DZD / plat</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-md text-label-md text-tertiary-container">En stock</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-tertiary-container left-0" id="toggle1" name="toggle1" type="checkbox">
+<label class="toggle-label block overflow-hidden h-5 rounded-full bg-tertiary-fixed cursor-pointer transition-colors duration-200 ease-in-out" for="toggle1"></label>
+</div>
+</div>
+<button aria-label="Options" class="p-1 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="bg-surface-container-lowest p-inset-squish rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex items-center gap-4 cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of Chorba Frik, a traditional hearty Algerian soup with cracked wheat and meat, served in a rustic clay bowl, garnished with fresh herbs, steam rising, professional food photography, warm inviting lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBz-pblvM2w39THRRebY7AMITdmtpNRtwqGwQJjnNWpr_bV32B-013Lki276w7Oirs1sx4uILFS8sYk3gxz7KpZfSO_T9JVVBWLxyG21MzIal-2-UaJouJZYrUaWI6Q1StPFnljPaj_XCItCjWWqJ5PSKobMSAW3CgrWfHN_JgCuFqWslsG4HQJC4YgJr2Hitex7CxFKJ2AAyixJBv4Y16Xiz1Cu3gpV615oWxmNrnpGobnDlbCNme">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Chorba Frik</h3>
+<p class="font-body-md text-body-md text-primary mt-1">350 DZD / portion</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-md text-label-md text-tertiary-container">En stock</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-tertiary-container left-0" id="toggle2" name="toggle2" type="checkbox">
+<label class="toggle-label block overflow-hidden h-5 rounded-full bg-tertiary-fixed cursor-pointer transition-colors duration-200 ease-in-out" for="toggle2"></label>
+</div>
+</div>
+<button aria-label="Options" class="p-1 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Product Item 3 (Out of Stock) -->
+<div class="bg-surface-container-lowest p-inset-squish rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex items-center gap-4 opacity-75 cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover grayscale-[30%]" data-alt="Tajine Zitoun, a classic Algerian dish featuring chicken, green olives, and carrots in a savory yellow sauce, presented in a traditional conical tajine pot, soft natural lighting, professional food styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-BvBaDcyRa-vMxkZqF24DjexeI78AmZd3yly5Zz_NcdualJOTBPzfhZ5VFotywmbQHi1u0bUtoon6R7ybxmy96TOdTGWBP9AXwFmBkBkx91HC2CfigQuGLTrRPbYwYmnSMLxJLuB_Gh-_KKoekrmgg3SdD0U5q7r_CmjrH6191q4c-s-DxY1Bhr_0x-8L66Kbgk6fo7E8xcPy5v4i-oF95gidQbBOPfx6xpy-b_Uu6ZXhrSvhozWk">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Tajine Zitoun</h3>
+<p class="font-body-md text-body-md text-primary mt-1">950 DZD / plat</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-md text-label-md text-outline">Rupture</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-outline left-0" id="toggle3" name="toggle3" type="checkbox">
+<label class="toggle-label block overflow-hidden h-5 rounded-full bg-surface-variant cursor-pointer transition-colors duration-200 ease-in-out" for="toggle3"></label>
+</div>
+</div>
+<button aria-label="Options" class="p-1 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Product Item 4 -->
+<div class="bg-surface-container-lowest p-inset-squish rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex items-center gap-4 cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-3xl">bakery_dining</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Pain traditionnel</h3>
+<p class="font-body-md text-body-md text-primary mt-1">50 DZD / pièce</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-md text-label-md text-tertiary-container">En stock</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-tertiary-container left-0" id="toggle4" name="toggle4" type="checkbox">
+<label class="toggle-label block overflow-hidden h-5 rounded-full bg-tertiary-fixed cursor-pointer transition-colors duration-200 ease-in-out" for="toggle4"></label>
+</div>
+</div>
+<button aria-label="Options" class="p-1 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Product Item 5 -->
+<div class="bg-surface-container-lowest p-inset-squish rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant flex items-center gap-4 cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0 bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-3xl">local_cafe</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-title-md text-title-md text-on-surface truncate">Boisson</h3>
+<p class="font-body-md text-body-md text-primary mt-1">150 DZD / bouteille</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-md text-label-md text-tertiary-container">En stock</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-tertiary-container left-0" id="toggle5" name="toggle5" type="checkbox">
+<label class="toggle-label block overflow-hidden h-5 rounded-full bg-tertiary-fixed cursor-pointer transition-colors duration-200 ease-in-out" for="toggle5"></label>
+</div>
+</div>
+<button aria-label="Options" class="p-1 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-4 md:right-8 bg-primary hover:bg-on-primary-fixed-variant text-on-primary font-title-md text-title-md py-4 px-6 rounded-2xl shadow-[0_4px_12px_rgba(10,64,150,0.3)] flex items-center gap-2 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined">add</span>
+        Ajouter un produit
+    </button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface dark:bg-surface-container-lowest shadow-[0_-2px_8px_rgba(0,0,0,0.04)] rounded-t-xl md:hidden"><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md mt-1">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-label-md text-label-md mt-1">Commandes</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="font-label-md text-label-md mt-1 font-semibold">Catalogue</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<span class="font-label-md text-label-md mt-1">Rapports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md mt-1">Profil</span>
+</a></nav>
+
+
+<script>
+  document.addEventListener('click', (e) => {
+    const menuBtn = e.target.closest('button[aria-label="Options"]');
+    const existingMenu = document.getElementById('contextual-menu');
+    
+    if (menuBtn) {
+      e.stopPropagation();
+      if (existingMenu) existingMenu.remove();
+      
+      const rect = menuBtn.getBoundingClientRect();
+      const menu = document.createElement('div');
+      menu.id = 'contextual-menu';
+      menu.className = 'fixed z-[100] w-[220px] bg-white rounded-xl shadow-lg border border-outline-variant py-2 animate-in fade-in zoom-in duration-200';
+      menu.style.top = `${rect.bottom + 8}px`;
+      menu.style.right = `${window.innerWidth - rect.right}px`;
+      
+      menu.innerHTML = `
+        <a href="{{DATA:SCREEN:SCREEN_9}}" class="flex items-center gap-3 px-4 py-3 hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-primary">edit</span>
+          <span class="text-on-surface font-label-lg">Modifier le produit</span>
+        </a>
+        <a href="{{DATA:SCREEN:SCREEN_63}}" class="flex items-center gap-3 px-4 py-3 hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-primary">event_available</span>
+          <span class="text-on-surface font-label-lg">Gérer la disponibilité</span>
+        </a>
+        <a href="{{DATA:SCREEN:SCREEN_62}}" class="flex items-center gap-3 px-4 py-3 hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-primary">content_copy</span>
+          <span class="text-on-surface font-label-lg">Dupliquer</span>
+        </a>
+        <div class="h-px bg-outline-variant my-1 mx-4"></div>
+        <a href="{{DATA:SCREEN:SCREEN_2}}" class="flex items-center gap-3 px-4 py-3 hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-error">delete</span>
+          <span class="text-on-surface font-label-lg">Archiver / Supprimer</span>
+        </a>
+      `;
+      document.body.appendChild(menu);
+    } else if (existingMenu && !e.target.closest('#contextual-menu')) {
+      existingMenu.remove();
+    }
+
+    const productCard = e.target.closest('.bg-surface-container-lowest.p-inset-squish');
+    if (productCard && !e.target.closest('button') && !e.target.closest('.relative.inline-block.w-10')) {
+      window.location.href = '{{DATA:SCREEN:SCREEN_7}}';
+    }
+  });
+</script></body></html>

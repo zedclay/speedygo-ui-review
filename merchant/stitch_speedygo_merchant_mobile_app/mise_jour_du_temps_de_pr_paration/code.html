@@ -1,0 +1,208 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Update Preparation Time</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#121b2e",
+                        "surface-bright": "#f9f9ff",
+                        "surface-container": "#e9edff",
+                        "secondary-container": "#94a6ff",
+                        "secondary": "#4658ac",
+                        "surface-tint": "#315bb1",
+                        "surface-container-highest": "#d9e2fc",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#001946",
+                        "inverse-primary": "#b1c5ff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-container": "#2f59af",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-high": "#e1e8ff",
+                        "surface-variant": "#d9e2fc",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-secondary-container": "#24388b",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "inverse-surface": "#273044",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-surface": "#121b2e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d1daf4",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-container-low": "#f1f3ff",
+                        "primary": "#0a4096",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-surface-variant": "#434652",
+                        "on-error": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-container": "#c7d5ff",
+                        "background": "#f9f9ff",
+                        "on-secondary-fixed": "#001257",
+                        "outline": "#747783",
+                        "tertiary-container": "#516400",
+                        "surface": "#f9f9ff",
+                        "secondary-fixed": "#dde1ff",
+                        "on-tertiary-fixed": "#171e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "inset-square": "16px",
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "inset-squish": "12px 16px",
+                        "stack-lg": "24px",
+                        "margin-horizontal": "16px",
+                        "base": "8px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "number-xl": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-lg antialiased min-h-screen flex flex-col">
+<!-- Top App Bar -->
+<header class="bg-surface border-b border-outline-variant flex items-center justify-between px-margin-horizontal h-16 w-full max-w-7xl mx-auto top-0 sticky z-50">
+<button aria-label="Close" class="text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-95 duration-100 p-2 rounded-full">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface">Mise à jour du temps</h1>
+<div class="w-10"></div> <!-- Placeholder for balance -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-2xl mx-auto px-margin-horizontal py-stack-lg flex flex-col gap-stack-lg pb-32">
+<!-- Context Header -->
+<div>
+<div class="text-on-surface-variant font-label-md text-label-md uppercase mb-1">Commande #SG-260803-1842</div>
+<div class="font-title-lg text-title-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">person</span>
+                Sara Belkacem
+            </div>
+</div>
+<!-- Current State Card -->
+<div class="bg-white rounded-lg p-inset-square border border-outline-variant shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-stack-md">
+<div class="bg-secondary-container text-on-secondary-container p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">schedule</span>
+</div>
+<div>
+<div class="text-on-surface-variant font-body-md text-body-md">Heure prévue actuelle</div>
+<div class="font-title-md text-title-md text-on-surface">13:30</div>
+</div>
+</div>
+<div class="text-right">
+<div class="inline-flex items-center gap-1 bg-surface-container-highest text-on-surface px-2 py-1 rounded border border-outline-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">hourglass_top</span> En cours
+                </div>
+</div>
+</div>
+<!-- Time Selector -->
+<div>
+<h2 class="font-title-md text-title-md text-on-surface mb-stack-md">Ajouter du temps de préparation</h2>
+<div class="grid grid-cols-4 gap-2">
+<button class="bg-white border border-outline-variant text-on-surface hover:bg-surface-container-low rounded-lg py-3 font-title-md text-title-md transition-colors text-center active:scale-95">+5</button>
+<button class="bg-primary-container text-on-primary-container border border-primary-container rounded-lg py-3 font-title-md text-title-md transition-colors text-center shadow-sm">+10</button>
+<button class="bg-white border border-outline-variant text-on-surface hover:bg-surface-container-low rounded-lg py-3 font-title-md text-title-md transition-colors text-center active:scale-95">+15</button>
+<button class="bg-white border border-outline-variant text-on-surface hover:bg-surface-container-low rounded-lg py-3 font-title-md text-title-md transition-colors text-center active:scale-95">+20</button>
+</div>
+<button class="w-full mt-2 bg-transparent text-primary font-label-lg text-label-lg py-2 rounded flex items-center justify-center gap-1 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span> Saisie personnalisée
+            </button>
+</div>
+<!-- Impact Comparison Card -->
+<div class="bg-surface-container rounded-lg p-inset-square border border-outline-variant relative overflow-hidden">
+<div class="absolute right-0 top-0 bg-primary text-on-primary font-label-md text-label-md px-3 py-1 rounded-bl-lg font-bold shadow-sm">
+                +10 min
+            </div>
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md">Nouvelle estimation</h3>
+<div class="flex items-center justify-between">
+<div>
+<div class="text-on-surface-variant font-body-md text-body-md line-through">Heure actuelle</div>
+<div class="font-title-md text-title-md text-on-surface-variant line-through">13:30</div>
+</div>
+<div class="text-outline">
+<span class="material-symbols-outlined text-[24px]">arrow_forward</span>
+</div>
+<div class="text-right">
+<div class="text-primary font-body-md text-body-md font-bold">Nouvelle estimation</div>
+<div class="font-headline-md text-headline-md text-primary font-bold">13:40</div>
+</div>
+</div>
+</div>
+<!-- Impact Banner -->
+<div class="bg-surface-container-high rounded-lg p-inset-squish border border-outline-variant flex items-start gap-stack-md">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<div class="font-body-md text-body-md text-on-surface">
+Le client sera immédiatement informé de cette nouvelle estimation. Si un livreur est déjà affecté à la commande, il sera également notifié.
+            </div>
+</div>
+<!-- Reason Field -->
+<div>
+<label class="block font-title-md text-title-md text-on-surface mb-stack-sm" for="reason">Raison du retard <span class="text-on-surface-variant font-body-md text-body-md font-normal">(Optionnel)</span></label>
+<textarea class="w-full bg-white border border-outline-variant rounded-lg p-3 text-on-surface font-body-md text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary placeholder:text-outline" id="reason" placeholder="Ex : Problème technique en cuisine…" rows="3"></textarea>
+</div>
+</main>
+<!-- Sticky Actions -->
+<div class="fixed bottom-0 left-0 right-0 bg-surface border-t border-outline-variant p-margin-horizontal flex gap-stack-md z-40 pb-safe shadow-lg">
+<button class="flex-1 bg-white border border-primary text-primary font-title-md text-title-md py-3 rounded-lg h-[48px] hover:bg-surface-container-low transition-colors active:scale-95">
+            Annuler
+        </button>
+<button class="flex-[2] bg-primary text-on-primary font-title-md text-title-md py-3 rounded-lg h-[48px] font-bold hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm active:scale-95 flex items-center justify-center gap-2">
+            Mettre à jour
+            <span class="material-symbols-outlined text-[20px]">update</span>
+</button>
+</div>
+</body></html>

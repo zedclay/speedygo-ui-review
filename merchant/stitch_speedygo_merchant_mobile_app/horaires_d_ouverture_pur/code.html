@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Horaires d'ouverture - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "primary-fixed": "#d9e2ff",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#edf0ff",
+                        "primary-container": "#2f59af",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#c7d5ff",
+                        "inverse-surface": "#273044",
+                        "surface-dim": "#d1daf4",
+                        "secondary-fixed": "#dde1ff",
+                        "on-primary-fixed": "#001946",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#121b2e",
+                        "surface-tint": "#315bb1",
+                        "outline": "#747783",
+                        "secondary": "#4658ac",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "tertiary": "#3c4b00",
+                        "tertiary-container": "#516400",
+                        "on-secondary-container": "#24388b",
+                        "surface-container-low": "#f1f3ff",
+                        "secondary-container": "#94a6ff",
+                        "on-secondary-fixed": "#001257",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-background": "#121b2e",
+                        "primary": "#0a4096",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "outline-variant": "#c3c6d4",
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-surface-variant": "#434652",
+                        "surface": "#f9f9ff",
+                        "surface-container-high": "#e1e8ff",
+                        "background": "#f9f9ff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "12px",
+                        "base": "8px",
+                        "gutter": "16px",
+                        "inset-squish": "12px 16px",
+                        "margin-horizontal": "16px",
+                        "stack-lg": "24px",
+                        "stack-sm": "4px",
+                        "inset-square": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "title-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #2f59af;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #2f59af;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col mx-auto max-w-md w-full pb-[88px] relative overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="bg-surface sticky top-0 z-50">
+<div class="flex items-center px-margin-horizontal h-14 w-full border-b border-outline-variant/30">
+<button class="text-on-surface-variant hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 duration-100 flex items-center justify-center -ml-2 h-10 w-10">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface ml-2">Horaires d'ouverture</h1>
+</div>
+</header>
+<main class="flex-1 flex flex-col p-margin-horizontal gap-stack-lg mt-4">
+<!-- Store Status Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-outline-variant/30 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Dar El Benna / دار البنة</span>
+<span class="font-body-md text-on-surface-variant">Horaires habituels</span>
+</div>
+<div class="bg-tertiary-fixed-dim/20 px-3 py-1.5 rounded-full flex items-center gap-1.5 border border-tertiary-fixed-dim">
+<div class="w-2 h-2 rounded-full bg-tertiary-container"></div>
+<span class="font-label-md text-label-md text-tertiary-container">Ouvert actuellement</span>
+</div>
+</div>
+<!-- Weekly Schedule Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden flex flex-col">
+<!-- Dimanche -->
+<button class="w-full flex items-center justify-between px-4 py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Dimanche</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–23:00</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_sun_new" name="toggle_sun" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_sun_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Lundi -->
+<button class="w-full flex items-center justify-between px-4 py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Lundi</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–23:00</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_mon_new" name="toggle_mon" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_mon_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Mardi -->
+<button class="w-full flex items-center justify-between px-4 py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Mardi</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–23:00</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_tue_new" name="toggle_tue" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_tue_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Mercredi -->
+<button class="w-full flex items-center justify-between px-4 py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Mercredi</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–23:00</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_wed_new" name="toggle_wed" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_wed_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Jeudi -->
+<button class="w-full flex items-center justify-between px-4 py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Jeudi</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–23:00</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_thu_new" name="toggle_thu" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_thu_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Vendredi -->
+<button class="w-full flex items-center justify-between px-4 py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Vendredi</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–14:30 · 18:00–23:30</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_fri_new" name="toggle_fri" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_fri_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+<!-- Samedi -->
+<button class="w-full flex items-center justify-between px-4 py-4 hover:bg-surface-container-low transition-colors text-left active:bg-surface-container">
+<div class="w-24 flex-shrink-0 font-title-md text-on-surface">Samedi</div>
+<div class="flex-1 font-body-md text-on-surface-variant text-center px-2">11:00–23:30</div>
+<div class="flex items-center gap-3">
+<div class="relative inline-block w-10 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-transform duration-200 ease-in-out border-primary-container checked:translate-x-5 top-0.5 left-0.5" id="toggle_sat_new" name="toggle_sat" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-primary-container cursor-pointer transition-colors duration-200 ease-in-out" for="toggle_sat_new"></label>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">chevron_right</span>
+</div>
+</button>
+</div>
+<!-- Exceptional Hours Entry -->
+<button class="bg-surface-container-lowest rounded-xl p-4 shadow-sm border border-outline-variant/30 flex items-center justify-between hover:bg-surface-container-low transition-colors text-left w-full active:bg-surface-container">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-on-surface">Horaires exceptionnels</span>
+<span class="font-body-sm text-on-surface-variant">Jours fériés, fermetures et horaires spéciaux</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<!-- Information Note -->
+<div class="flex items-start gap-3 px-2 pb-6 opacity-80">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mt-0.5">info</span>
+<p class="font-body-md text-on-surface-variant leading-tight">
+                Les clients peuvent commander uniquement pendant vos heures d’ouverture. Les modifications sont appliquées immédiatement.
+            </p>
+</div>
+</main>
+<!-- Sticky Primary Action -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-outline-variant/30 px-margin-horizontal py-4 z-40 flex justify-center pb-8 lg:pb-4 max-w-md mx-auto right-0">
+<button class="w-full bg-primary-container text-on-primary font-title-md text-title-md rounded-xl h-[52px] flex items-center justify-center active:scale-95 transition-transform duration-100 shadow-sm">
+            Enregistrer les horaires
+        </button>
+</div>
+</body></html>

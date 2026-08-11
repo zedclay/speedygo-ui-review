@@ -1,0 +1,269 @@
+<!DOCTYPE html><html class="light" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Permis de conduire</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#faf8ff",
+                        "secondary-container": "#94a6ff",
+                        "on-background": "#1a1b21",
+                        "on-secondary-container": "#24388b",
+                        "surface-tint": "#315bb1",
+                        "surface-container-low": "#f3f3fb",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "inverse-surface": "#2f3036",
+                        "primary": "#0a4096",
+                        "secondary-fixed": "#dde1ff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c3c6d4",
+                        "surface": "#faf8ff",
+                        "on-primary": "#ffffff",
+                        "secondary": "#4658ac",
+                        "primary-fixed": "#d9e2ff",
+                        "outline": "#747783",
+                        "on-surface": "#1a1b21",
+                        "tertiary-container": "#516400",
+                        "on-primary-fixed": "#001946",
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-high": "#e8e7ef",
+                        "surface-dim": "#dad9e1",
+                        "tertiary-fixed": "#d3ee78",
+                        "tertiary": "#3c4b00",
+                        "surface-variant": "#e2e2ea",
+                        "surface-container": "#eeedf5",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary-fixed": "#001257",
+                        "surface-container-highest": "#e2e2ea",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "inverse-on-surface": "#f0f0f8",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "background": "#faf8ff",
+                        "primary-container": "#2f59af",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-surface-variant": "#434652",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-tertiary-container": "#c7e16d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "touch-target": "48px",
+                        "unit": "4px",
+                        "stack-sm": "8px",
+                        "gutter": "12px",
+                        "stack-lg": "24px",
+                        "edge-margin": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+        /* Focus styles for inputs */
+        input:focus-within ~ label,
+        select:focus-within ~ label {
+            color: theme('colors.primary');
+            transform: translateY(-24px) scale(0.85);
+        }
+        
+        input:not(:placeholder-shown) ~ label,
+        select:not(:placeholder-shown) ~ label {
+            transform: translateY(-24px) scale(0.85);
+        }
+
+        .input-focus-ring:focus-within {
+            border-color: theme('colors.primary');
+            box-shadow: inset 0 0 0 1px theme('colors.primary');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-screen w-full flex flex-col font-body-md text-body-md overflow-hidden antialiased">
+<!-- Top Navigation (Transactional/Linear Intent: Hidden Shell Navigation, Manual Top Bar) -->
+<header class="bg-surface flex items-center px-edge-margin h-[64px] border-b border-surface-container-high shrink-0">
+<button aria-label="Retour" class="h-touch-target w-touch-target flex items-center justify-start -ml-2 text-on-surface hover:bg-surface-container-highest rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-primary">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center font-headline-sm text-headline-sm text-on-surface pr-8">
+            Permis de conduire
+        </h1>
+</header>
+<!-- Main Scrollable Content Canvas -->
+<main class="flex-1 overflow-y-auto pb-32">
+<div class="max-w-[600px] mx-auto w-full flex flex-col">
+<!-- Stepper -->
+<div class="px-edge-margin pt-stack-md pb-stack-sm flex items-center gap-2">
+<div class="h-2 flex-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full w-full bg-primary rounded-full"></div>
+</div>
+<div class="h-2 flex-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full w-1/2 bg-primary rounded-full transition-all duration-500"></div>
+</div>
+<div class="h-2 flex-1 bg-surface-container-highest rounded-full overflow-hidden"></div>
+<span class="ml-2 font-label-md text-label-md text-on-surface-variant">Étape 2 sur 3 : Documents</span>
+</div>
+<div class="px-edge-margin mb-stack-md"><span class="block font-label-md text-primary mb-1">Document 2 sur 2</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Veuillez fournir les détails de votre permis de conduire. Ces informations sont requises pour valider votre profil conducteur. <span class="block mt-2 text-label-md">Profil : Yacine Mansouri (Véhicule motorisé)</span></p>
+</div>
+<!-- Form Section -->
+<section class="px-edge-margin flex flex-col gap-stack-md mb-stack-lg">
+<!-- Licence Number Input -->
+<div class="relative bg-surface-container-lowest border-1.5 border-outline-variant rounded-lg px-4 pt-6 pb-2 input-focus-ring transition-colors">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-on-surface font-body-md text-body-md placeholder-transparent" id="licence-number" placeholder=" " required="" type="text">
+<label class="absolute left-4 top-4 text-outline font-body-md text-body-md transition-all duration-200 pointer-events-none origin-left" for="licence-number">Numéro du permis</label>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline-variant">badge</span>
+</div>
+</div>
+<!-- Category Selector -->
+<div class="relative bg-surface-container-lowest border-1.5 border-outline-variant rounded-lg px-4 pt-6 pb-2 input-focus-ring transition-colors">
+<select class="w-full bg-transparent border-none p-0 focus:ring-0 text-on-surface font-body-md text-body-md appearance-none" id="licence-category" required="">
+<option disabled="" hidden="" selected="" value=""></option>
+<option value="A">Catégorie A</option>
+<option value="B">Catégorie B</option>
+<option value="C">Catégorie C</option>
+<option value="D">Catégorie D</option>
+</select>
+<label class="absolute left-4 top-4 text-outline font-body-md text-body-md transition-all duration-200 pointer-events-none origin-left" for="licence-category">Catégorie</label>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+<!-- Expiry Date Input -->
+<div class="relative bg-surface-container-lowest border-1.5 border-outline-variant rounded-lg px-4 pt-6 pb-2 input-focus-ring transition-colors">
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-on-surface font-body-md text-body-md placeholder-transparent" id="expiry-date" placeholder=" " required="" type="date">
+<label class="absolute left-4 top-4 text-outline font-body-md text-body-md transition-all duration-200 pointer-events-none origin-left" for="expiry-date">Date d'expiration</label>
+<!-- Date inputs usually have built-in icons in webkit, but adding one for custom styling fallback if needed, though standard date picker icon varies by OS -->
+</div>
+</section>
+<!-- Upload Section -->
+<section class="px-edge-margin mb-stack-lg">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-stack-sm">Photo du permis</h2>
+<button class="w-full aspect-[1.586/1] bg-surface-container-low border-2 border-dashed border-outline-variant rounded-xl flex flex-col items-center justify-center gap-stack-sm hover:bg-surface-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent group">
+<div class="w-16 h-16 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</div>
+<div class="text-center px-4">
+<span class="block font-label-lg text-label-lg text-primary mb-1">Prendre une photo</span>
+<span class="block font-label-md text-label-md text-on-surface-variant">Ajouter une photo nette</span>
+</div>
+</button>
+</section>
+<!-- Quality Tips Section (Bento-style Grid) -->
+<section class="px-edge-margin mb-stack-lg">
+<h3 class="font-label-lg text-label-lg text-on-surface mb-stack-sm">Critères d'acceptation</h3>
+<div class="grid grid-cols-2 gap-stack-sm">
+<div class="bg-surface-container-low p-stack-sm rounded-lg flex items-start gap-3 border border-surface-container-high">
+<span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">check_circle</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface">4 coins visibles</span>
+<span class="block text-[10px] text-on-surface-variant leading-tight mt-0.5">Le document entier doit être dans le cadre</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-stack-sm rounded-lg flex items-start gap-3 border border-surface-container-high">
+<span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">check_circle</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface">Texte lisible</span>
+<span class="block text-[10px] text-on-surface-variant leading-tight mt-0.5">Assurez-vous que l'image est nette</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-stack-sm rounded-lg flex items-start gap-3 border border-surface-container-high col-span-2">
+<span class="material-symbols-outlined text-error mt-0.5 text-[20px]">cancel</span>
+<div>
+<span class="block font-label-md text-label-md text-on-surface">Pas de reflets ni flash</span>
+<span class="block text-[10px] text-on-surface-variant leading-tight mt-0.5">Évitez les lumières directes qui masquent les informations. Désactivez le flash.</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Sticky CTA Bottom Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-md border-t border-surface-container-high p-edge-margin z-50">
+<div class="max-w-[600px] mx-auto w-full">
+<button class="w-full h-touch-target bg-primary text-on-primary rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+                Continuer
+                <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Script to handle label animation fallback for native select elements if needed, though pure CSS handles most cases -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const inputs = document.querySelectorAll('input, select');
+            inputs.forEach(input => {
+                // Ensure label stays up if select has value on load
+                if(input.tagName === 'SELECT' && input.value !== "") {
+                   input.classList.add('has-value');
+                }
+                
+                input.addEventListener('change', () => {
+                    if(input.value !== "") {
+                        input.classList.add('has-value');
+                    } else {
+                        input.classList.remove('has-value');
+                    }
+                });
+            });
+        });
+    </script>
+
+
+</body></html>

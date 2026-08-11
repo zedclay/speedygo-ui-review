@@ -1,0 +1,257 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Révision des informations</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS & Config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#d9e2ff",
+                        "background": "#faf8ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#0a4096",
+                        "secondary-fixed": "#dde1ff",
+                        "secondary-container": "#94a6ff",
+                        "inverse-on-surface": "#f0f0f8",
+                        "outline-variant": "#c3c6d4",
+                        "on-surface-variant": "#434652",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "primary-container": "#2f59af",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e2e2ea",
+                        "surface-container-low": "#f3f3fb",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-primary-container": "#c7d5ff",
+                        "surface-container": "#eeedf5",
+                        "on-secondary-fixed": "#001257",
+                        "tertiary": "#3c4b00",
+                        "surface": "#faf8ff",
+                        "surface-dim": "#dad9e1",
+                        "surface-tint": "#315bb1",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed": "#001946",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-secondary-container": "#24388b",
+                        "surface-container-highest": "#e2e2ea",
+                        "surface-bright": "#faf8ff",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#516400",
+                        "surface-container-high": "#e8e7ef",
+                        "on-surface": "#1a1b21",
+                        "error": "#ba1a1a",
+                        "on-background": "#1a1b21",
+                        "inverse-primary": "#b1c5ff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "secondary": "#4658ac",
+                        "inverse-surface": "#2f3036",
+                        "error-container": "#ffdad6",
+                        "outline": "#747783"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "stack-lg": "24px",
+                        "gutter": "12px",
+                        "edge-margin": "16px",
+                        "touch-target": "48px",
+                        "stack-sm": "8px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for cleaner mobile look */
+        ::-webkit-scrollbar { display: none; }
+        * { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Custom Checkbox Interaction */
+        .custom-checkbox:checked + div {
+            background-color: theme('colors.primary');
+            border-color: theme('colors.primary');
+        }
+        .custom-checkbox:checked + div > span {
+            opacity: 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-screen flex flex-col overflow-hidden font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Transactional Top App Bar -->
+<header class="flex justify-between items-center w-full px-edge-margin h-touch-target bg-primary text-on-primary shadow-md shrink-0 z-10">
+<button aria-label="Retour" class="h-10 w-10 flex items-center justify-center -ml-2 rounded-full hover:bg-primary-container/20 transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="text-headline-sm-mobile font-headline-sm-mobile font-bold truncate px-2">Révision des informations</h1>
+<div class="h-10 w-10"></div> <!-- Spacer for alignment -->
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 overflow-y-auto pb-[140px] pt-stack-sm">
+<!-- Info Alert -->
+<div class="mx-edge-margin mt-stack-sm mb-stack-md bg-secondary-fixed text-on-secondary-fixed-variant rounded-xl p-stack-md flex items-start gap-gutter shadow-[0_2px_8px_rgba(0,0,0,0.02)]">
+<span class="material-symbols-outlined shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="text-label-lg-mobile font-label-lg-mobile">
+                Veuillez vérifier attentivement vos informations. Aucune modification ne sera possible pendant l'examen sauf demande de correction par notre équipe.
+            </p>
+</div>
+<div class="space-y-stack-md">
+<!-- Identity Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant mx-edge-margin overflow-hidden">
+<div class="px-stack-md py-gutter bg-surface-container-low border-b border-surface-variant flex justify-between items-center">
+<h2 class="text-label-lg-mobile font-label-lg-mobile text-on-surface-variant uppercase tracking-wider">Identité</h2>
+</div>
+<div class="p-stack-md space-y-stack-sm">
+<div class="flex justify-between items-end border-b border-surface-variant pb-unit">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Nom complet</span>
+<span class="text-body-md font-body-md font-medium text-on-surface">Yacine Mansouri</span>
+</div>
+<div class="flex justify-between items-end border-b border-surface-variant pb-unit">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Numéro de téléphone</span>
+<span class="text-body-md font-body-md font-medium text-on-surface" dir="ltr">+213 555 31 84 26</span>
+</div>
+<div class="flex justify-between items-end pb-unit">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Date de naissance</span>
+<span class="text-body-md font-body-md font-medium text-on-surface">15 Mars 1988</span>
+</div>
+</div>
+</section>
+<!-- Identity Document Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant mx-edge-margin p-stack-md flex flex-col gap-gutter">
+<div class="flex justify-between items-center">
+<h2 class="text-headline-sm-mobile font-headline-sm-mobile text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">badge</span>
+                        Pièce d'identité
+                    </h2>
+<button class="text-primary font-label-lg-mobile text-label-lg-mobile flex items-center gap-1 hover:text-primary-container active:scale-95 transition-all p-1 -mr-1 rounded">
+<span class="material-symbols-outlined text-[18px]">edit</span> Modifier
+                    </button>
+</div>
+<div class="flex items-center gap-3 bg-surface-container p-3 rounded-lg border border-surface-variant">
+<div class="bg-tertiary-fixed h-10 w-10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="text-body-md font-body-md font-semibold text-on-surface">Document capturé</p>
+<p class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Recto et Verso validés par l'IA</p>
+</div>
+</div>
+</section>
+<!-- Driving Licence Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant mx-edge-margin p-stack-md flex flex-col gap-gutter">
+<div class="flex justify-between items-center">
+<h2 class="text-headline-sm-mobile font-headline-sm-mobile text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">id_card</span>
+                        Permis de conduire
+                    </h2>
+<button class="text-primary font-label-lg-mobile text-label-lg-mobile flex items-center gap-1 hover:text-primary-container active:scale-95 transition-all p-1 -mr-1 rounded">
+<span class="material-symbols-outlined text-[18px]">edit</span> Modifier
+                    </button>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 bg-surface-container p-3 rounded-lg border border-surface-variant">
+<div class="bg-tertiary-fixed h-10 w-10 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div>
+<p class="text-body-md font-body-md font-semibold text-on-surface">Document capturé</p>
+<p class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Permis catégorie B</p>
+</div>
+</div>
+<div class="flex justify-between items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-3 py-2">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Date d'expiration</span>
+<span class="text-label-lg-mobile font-label-lg-mobile text-on-surface">12 / 2028</span>
+</div>
+</div>
+</section>
+<!-- Vehicle Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-variant mx-edge-margin p-stack-md flex flex-col gap-gutter">
+<div class="flex justify-between items-center">
+<h2 class="text-headline-sm-mobile font-headline-sm-mobile text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">directions_car</span>
+                        Véhicule
+                    </h2>
+<button class="text-primary font-label-lg-mobile text-label-lg-mobile flex items-center gap-1 hover:text-primary-container active:scale-95 transition-all p-1 -mr-1 rounded">
+<span class="material-symbols-outlined text-[18px]">edit</span> Modifier
+                    </button>
+</div>
+<div class="flex flex-col gap-2 bg-surface-container p-3 rounded-lg border border-surface-variant">
+<div class="flex justify-between items-end">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Modèle</span>
+<span class="text-body-md font-body-md font-medium text-on-surface">Renault Symbol</span>
+</div>
+<div class="w-full h-px bg-outline-variant/30"></div>
+<div class="flex justify-between items-end">
+<span class="text-label-md-mobile font-label-md-mobile text-on-surface-variant">Immatriculation</span>
+<span class="text-body-md font-body-md font-medium text-on-surface tracking-wider bg-surface-container-lowest px-2 py-0.5 rounded border border-outline-variant shadow-sm">123456-116-22</span>
+</div>
+</div>
+</section>
+<!-- Legal Consent -->
+<div class="mx-edge-margin mt-stack-lg mb-stack-md">
+<label class="flex items-start gap-3 p-4 bg-surface-container-lowest border border-outline-variant rounded-xl cursor-pointer shadow-sm hover:bg-surface-container-low transition-colors touch-manipulation">
+<div class="relative flex items-center justify-center shrink-0 mt-0.5">
+<input class="custom-checkbox sr-only" required="" type="checkbox">
+<div class="w-6 h-6 rounded border-2 border-outline-variant bg-surface-container-lowest transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-primary opacity-0 transition-opacity" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<span class="text-body-md font-body-md text-on-surface leading-snug">
+                        Je confirme que toutes les informations fournies sont exactes, complètes et m'appartiennent. J'accepte les conditions générales.
+                    </span>
+</label>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Action Area -->
+<div class="fixed bottom-0 w-full bg-surface-container-lowest border-t border-surface-variant p-edge-margin pb-[calc(16px+env(safe-area-inset-bottom))] shadow-[0_-4px_16px_rgba(0,0,0,0.06)] z-50">
+<button class="w-full h-touch-target bg-primary text-on-primary rounded-full font-headline-sm-mobile text-headline-sm-mobile flex items-center justify-center gap-2 active:scale-[0.98] transition-transform shadow-md hover:bg-primary/90">
+            Envoyer pour examen
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">send</span>
+</button>
+</div>
+</body></html>

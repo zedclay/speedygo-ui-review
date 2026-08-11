@@ -1,0 +1,282 @@
+<!DOCTYPE html><html class="light" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Paramètres de Notification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#516400",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#315bb1",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "secondary-fixed": "#dde1ff",
+                    "outline-variant": "#c3c6d4",
+                    "primary-container": "#2f59af",
+                    "on-secondary-container": "#24388b",
+                    "background": "#f9f9ff",
+                    "on-secondary-fixed": "#001257",
+                    "secondary": "#4658ac",
+                    "inverse-primary": "#b1c5ff",
+                    "surface-variant": "#d9e2fc",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#747783",
+                    "on-tertiary-fixed": "#171e00",
+                    "surface-container": "#e9edff",
+                    "surface-container-low": "#f1f3ff",
+                    "on-surface": "#121b2e",
+                    "inverse-surface": "#273044",
+                    "secondary-container": "#94a6ff",
+                    "on-primary-fixed": "#001946",
+                    "on-background": "#121b2e",
+                    "surface": "#f9f9ff",
+                    "primary-fixed": "#d9e2ff",
+                    "on-surface-variant": "#434652",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#3c4b00",
+                    "surface-bright": "#f9f9ff",
+                    "tertiary-fixed": "#d3ee78",
+                    "surface-container-high": "#e1e8ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-primary-container": "#c7d5ff",
+                    "primary": "#0a4096",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d1daf4",
+                    "surface-container-highest": "#d9e2fc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "gutter-mobile": "12px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .m3-switch {
+            position: relative;
+            display: inline-block;
+            width: 52px;
+            height: 32px;
+        }
+
+        .m3-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .m3-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #E2E8F0;
+            transition: .4s;
+            border: 2px solid #747783;
+            border-radius: 9999px;
+        }
+
+        .m3-slider:before {
+            position: absolute;
+            content: "";
+            height: 16px;
+            width: 16px;
+            left: 6px;
+            bottom: 6px;
+            background-color: #747783;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        input:checked + .m3-slider {
+            background-color: #0a4096;
+            border-color: #0a4096;
+        }
+
+        input:checked + .m3-slider:before {
+            transform: translateX(22px);
+            background-color: #ffffff;
+            height: 24px;
+            width: 24px;
+            left: 4px;
+            bottom: 2px;
+        }
+
+        .ios-momentum {
+            -webkit-overflow-scrolling: touch;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md flex flex-col">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface-dim shadow-sm flex items-center px-margin-mobile py-md">
+<button class="mr-md text-on-surface active:scale-95 transition-transform material-symbols-outlined" onclick="window.history.back()">
+            arrow_back
+        </button>
+<h1 class="font-title-lg text-title-lg text-on-surface flex-grow">Notifications</h1>
+<div class="flex items-center gap-sm">
+<span class="text-label-md text-outline font-label-md">Amel Benali</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional studio headshot of a young Algerian woman named Amel Benali with a warm, friendly expression. She is wearing professional attire against a clean, softly lit office background. The photography is high-key with soft shadows, reflecting a modern and premium corporate aesthetic consistent with the SpeedyGo brand palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk2KJrrtdCXxZWUBQEzV2leSymNRMm4b-0L-VGEpPolvEZfgJ5jUqPtikBBY-iIUBFhuAO5j_QdTYqPbx6wK6A_cBA9OQU_ndSCJHEyiL6NqNNZRiTpyNnoV6NWZFBjY0_wJNwhEaM0pqhjs9oltNbXCiePtNzTxhK4WfWNU9kbKbWLU22UpNtSiund2_9Nv2UdP4xDIYqgULb0jekeEPkCXNpWFgPC8_4kCjNFYEnXEbRysv5PLz2">
+</div>
+</div>
+</header>
+<main class="flex-grow px-margin-mobile py-lg max-w-2xl mx-auto w-full ios-momentum pb-xl">
+<!-- OS Permission Alert -->
+<div class="bg-surface-container-low p-md rounded-xl mb-xl flex items-start gap-md border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">
+                verified_user
+            </span>
+<div class="flex-grow">
+<h3 class="font-title-md text-title-md text-on-surface mb-xs">Accès Système</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Notifications activées au niveau du système. SpeedyGo peut vous envoyer des alertes importantes en temps réel.
+                </p>
+</div>
+</div>
+<!-- Section 1: Suivi de commande -->
+<section class="mb-xl">
+<h2 class="font-label-lg text-label-lg text-primary mb-md uppercase tracking-wider">Suivi de commande</h2>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/20">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-md border-b border-outline-variant/10">
+<div class="flex-grow pr-md">
+<label class="font-title-md text-title-md text-on-surface block cursor-pointer" for="crit-notif">Mises à jour critiques</label>
+<p class="font-body-md text-body-md text-on-surface-variant">Statut des commandes en cours, notifications du livreur et alertes de sécurité.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer group">
+  <input type="checkbox" id="crit-notif" class="sr-only peer" checked="">
+  <div class="w-[52px] h-[32px] bg-[#E4E8F0] border-2 border-[#C7CEDA] rounded-full peer peer-checked:bg-[#2F59AF] peer-checked:border-[#2F59AF] transition-all duration-200"></div>
+  <div class="absolute left-[4px] top-[4px] w-6 h-6 bg-white rounded-full shadow-sm transition-all duration-200 peer-checked:translate-x-[20px]"></div>
+</label>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-md">
+<div class="flex-grow pr-md">
+<label class="font-title-md text-title-md text-on-surface block cursor-pointer" for="support-notif">Support et Assistance</label>
+<p class="font-body-md text-body-md text-on-surface-variant">Réponses du service client et suivi de vos tickets d'assistance.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer group">
+  <input type="checkbox" id="support-notif" class="sr-only peer" checked="">
+  <div class="w-[52px] h-[32px] bg-[#E4E8F0] border-2 border-[#C7CEDA] rounded-full peer peer-checked:bg-[#2F59AF] peer-checked:border-[#2F59AF] transition-all duration-200"></div>
+  <div class="absolute left-[4px] top-[4px] w-6 h-6 bg-white rounded-full shadow-sm transition-all duration-200 peer-checked:translate-x-[20px]"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Section 2: Offres et Actualités -->
+<section class="mb-xl">
+<h2 class="font-label-lg text-label-lg text-primary mb-md uppercase tracking-wider">Offres et Actualités</h2>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/20">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-md border-b border-outline-variant/10">
+<div class="flex-grow pr-md">
+<label class="font-title-md text-title-md text-on-surface block cursor-pointer" for="promo-notif">Promotions et réductions</label>
+<p class="font-body-md text-body-md text-on-surface-variant">Codes promo exclusifs, ventes flash et remises saisonnières SpeedyGo.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer group">
+  <input type="checkbox" id="promo-notif" class="sr-only peer" checked="">
+  <div class="w-[52px] h-[32px] bg-[#E4E8F0] border-2 border-[#C7CEDA] rounded-full peer peer-checked:bg-[#2F59AF] peer-checked:border-[#2F59AF] transition-all duration-200"></div>
+  <div class="absolute left-[4px] top-[4px] w-6 h-6 bg-white rounded-full shadow-sm transition-all duration-200 peer-checked:translate-x-[20px]"></div>
+</label>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-md">
+<div class="flex-grow pr-md">
+<label class="font-title-md text-title-md text-on-surface block cursor-pointer" for="recom-notif">Recommandations personnalisées</label>
+<p class="font-body-md text-body-md text-on-surface-variant">Suggestions basées sur vos habitudes de commande et commerçants favoris.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer group">
+  <input type="checkbox" id="recom-notif" class="sr-only peer" checked="">
+  <div class="w-[52px] h-[32px] bg-[#E4E8F0] border-2 border-[#C7CEDA] rounded-full peer peer-checked:bg-[#2F59AF] peer-checked:border-[#2F59AF] transition-all duration-200"></div>
+  <div class="absolute left-[4px] top-[4px] w-6 h-6 bg-white rounded-full shadow-sm transition-all duration-200 peer-checked:translate-x-[20px]"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Bottom Graphic -->
+<div class="mt-xl text-center px-lg opacity-40">
+<div class="mb-md mx-auto w-16 h-1 bg-outline-variant rounded-full"></div>
+<p class="text-label-sm font-label-sm text-outline">Gérez vos préférences pour ne recevoir que ce qui compte vraiment pour vous.</p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+
+ <!-- Spacer for fixed nav -->
+<script>
+        // Simple micro-interaction for switch toggles
+        document.querySelectorAll('.m3-switch input').forEach(toggle => {
+            toggle.addEventListener('change', (e) => {
+                const label = e.target.closest('.flex').querySelector('label').innerText;
+                // Vibration or feedback would go here
+                console.log(`Notification preference for "${label}" changed to ${e.target.checked}`);
+            });
+        });
+    </script>
+
+
+</body></html>

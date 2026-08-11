@@ -1,0 +1,246 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Légal et Confidentialité - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#d3ee78",
+                        "on-primary-fixed": "#001946",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#94a6ff",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-container": "#516400",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-secondary-container": "#24388b",
+                        "surface-dim": "#d1daf4",
+                        "background": "#f9f9ff",
+                        "tertiary": "#3c4b00",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c3c6d4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#c7d5ff",
+                        "inverse-primary": "#b1c5ff",
+                        "surface": "#f9f9ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-surface": "#121b2e",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "surface-container-high": "#e1e8ff",
+                        "surface-container": "#e9edff",
+                        "secondary": "#4658ac",
+                        "on-secondary-fixed": "#001257",
+                        "primary-container": "#2f59af",
+                        "inverse-surface": "#273044",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-background": "#121b2e",
+                        "primary": "#0a4096",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#315bb1",
+                        "secondary-fixed": "#dde1ff",
+                        "outline": "#747783",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#434652",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-highest": "#d9e2fc",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-variant": "#d9e2fc",
+                        "surface-container-low": "#f1f3ff",
+                        "surface-bright": "#f9f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "gutter-mobile": "12px",
+                        "base": "8px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .safe-area-bottom { padding-bottom: env(safe-area-inset-bottom); }
+        .row-hover:active { background-color: rgba(0, 0, 0, 0.05); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface flex flex-col min-h-screen">
+<!-- Top App Bar (Shared Component Logic) -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-surface-dim shadow-sm flex items-center justify-between px-margin-mobile h-16 w-full">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors duration-200">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-on-surface">Légal et Confidentialité</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="help_outline">help_outline</span>
+</button>
+</header>
+<main class="flex-1 px-margin-mobile pt-md max-w-2xl mx-auto w-full safe-area-bottom">
+<!-- User Context Hint (Amel Benali) -->
+<div class="mb-lg flex items-center gap-3 p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-primary-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a young North African woman named Amel Benali, wearing smart casual business attire. She has a confident smile and friendly eyes, set against a soft, out-of-focus urban background in Algiers. The lighting is warm and natural, reinforcing a premium, trust-based brand identity for a modern delivery service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoExDJbAVAykTtFqDczhfUm7xNTWKyklhVx2ZDL9zX-_2gH6WbzjuvX2WlW0kwdB1uA5Yd2vdN-QJEXz50kbL8DZH-9qXAY9xvVd1hI6Y-SLdpMpPeDHaF_6u1ZDwMI_Ev6QQfm_TI9LFx8WJRXVUdsVzkj-gfJSmCCCllqJHCPwFLQLVv30Uj1w1uFQoh6rFi1sPPV87gI9vKCjDkENIzA9O2mCQ1iGBzFDYArmxdQJxjiOLa1q50">
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Session de :</p>
+<p class="font-title-md text-title-md text-primary">Amel Benali</p>
+</div>
+</div>
+<!-- Privacy Summary Card -->
+<section class="mb-xl">
+<div class="bg-primary-container text-on-primary-container p-6 rounded-xl shadow-lg relative overflow-hidden">
+<!-- Abstract Pattern Background -->
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-white/10 rounded-full blur-2xl"></div>
+<div class="flex items-start gap-4">
+<div class="bg-on-primary-container/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-3xl" data-icon="shield" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile mb-xs">Engagement Privacy</h2>
+<p class="font-body-md text-body-md opacity-90 mb-md leading-relaxed">
+                            Chez SpeedyGo, votre confiance est notre priorité. Nous protégeons vos données avec la plus haute rigueur technique et juridique en Algérie.
+                        </p>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-on-primary-container/10 rounded-full">
+<span class="material-symbols-outlined text-[16px]" data-icon="history">history</span>
+<span class="font-label-sm text-label-sm">Dernière mise à jour : 12 Juillet 2026</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Legal List Group -->
+<section class="space-y-4">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider ml-1">Documents Juridiques</h3>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] overflow-hidden border border-outline-variant/30">
+<!-- Row: CGU -->
+<button class="w-full flex items-center justify-between p-4 row-hover border-b border-outline-variant/20 h-[64px] transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="gavel">gavel</span>
+<span class="font-title-md text-title-md">Conditions Générales d'Utilisation</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Row: Privacy Policy -->
+<button class="w-full flex items-center justify-between p-4 row-hover border-b border-outline-variant/20 h-[64px] transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="lock">lock</span>
+<span class="font-title-md text-title-md">Politique de Confidentialité</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Row: GPS Tracking Detail -->
+<button class="w-full flex items-center justify-between p-4 row-hover border-b border-outline-variant/20 transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div class="text-left">
+<span class="font-title-md text-title-md block">Données GPS &amp; Suivi</span>
+<span class="font-label-md text-label-md text-on-surface-variant block">Actif uniquement pendant vos livraisons</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Row: Legal Mentions -->
+<button class="w-full flex items-center justify-between p-4 row-hover border-b border-outline-variant/20 h-[64px] transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="info">info</span>
+<span class="font-title-md text-title-md">Mentions Légales</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Row: Cookies -->
+<button class="w-full flex items-center justify-between p-4 row-hover border-b border-outline-variant/20 h-[64px] transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="cookie">cookie</span>
+<span class="font-title-md text-title-md">Gestion des Cookies</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+<!-- Row: Open Source -->
+<button class="w-full flex items-center justify-between p-4 row-hover h-[64px] transition-colors">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<span class="font-title-md text-title-md">Notices Open Source</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Footnote -->
+<div class="mt-lg text-center px-lg">
+<p class="font-label-md text-label-md text-on-surface-variant opacity-70">
+                SpeedyGo S.A.R.L - Alger, Algérie.<br>En utilisant cette application, vous acceptez notre cadre légal.
+            </p>
+</div>
+</main>
+<!-- Bottom Navigation (Shared Component Logic) -->
+
+<script>
+        // Simple touch interaction feedback
+        document.querySelectorAll('.row-hover').forEach(button => {
+            button.addEventListener('touchstart', () => {
+                button.classList.add('bg-surface-container-high');
+            });
+            button.addEventListener('touchend', () => {
+                button.classList.remove('bg-surface-container-high');
+            });
+        });
+    </script>
+
+
+</body></html>

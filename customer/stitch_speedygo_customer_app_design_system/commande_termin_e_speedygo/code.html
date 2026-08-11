@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Commande Livrée</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-secondary-container": "#24388b",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#94a6ff",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "surface-container-low": "#f1f3ff",
+                    "surface-dim": "#d1daf4",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "inverse-primary": "#b1c5ff",
+                    "surface-tint": "#315bb1",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "surface-container-highest": "#d9e2fc",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-secondary-fixed": "#001257",
+                    "primary-fixed": "#d9e2ff",
+                    "secondary": "#4658ac",
+                    "surface-container": "#e9edff",
+                    "outline": "#747783",
+                    "surface-variant": "#d9e2fc",
+                    "primary-container": "#2f59af",
+                    "inverse-on-surface": "#edf0ff",
+                    "background": "#f9f9ff",
+                    "tertiary": "#3c4b00",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#c7e16d",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#516400",
+                    "secondary-fixed": "#dde1ff",
+                    "surface-bright": "#f9f9ff",
+                    "surface": "#f9f9ff",
+                    "surface-container-high": "#e1e8ff",
+                    "on-surface-variant": "#434652",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-error-container": "#93000a",
+                    "primary": "#0a4096",
+                    "outline-variant": "#c3c6d4",
+                    "on-primary-container": "#c7d5ff",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#001946",
+                    "inverse-surface": "#273044",
+                    "error": "#ba1a1a",
+                    "on-surface": "#121b2e",
+                    "on-background": "#121b2e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "xl": "32px",
+                    "gutter-mobile": "12px",
+                    "base": "8px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .success-accent { color: #516400; } /* Tertiary green from config for success */
+        .elevation-1 { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04); border: 1px solid #E2E8F0; }
+        .bg-pattern {
+            background-color: #f9f9ff;
+            background-image: radial-gradient(#0a409611 0.5px, transparent 0.5px);
+            background-size: 16px 16px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- Top App Bar -->
+<header class="bg-surface shadow-sm w-full sticky top-0 flex justify-between items-center px-4 h-16 z-50">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-highest rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-primary font-title-lg text-title-lg">Détails de la commande</h1>
+</div>
+<button class="p-2 hover:bg-surface-container-highest rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined text-on-surface-variant">share</span>
+</button>
+</header>
+<main class="max-w-lg mx-auto px-4 pt-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
+<!-- Completion Header -->
+<section class="text-center mb-8">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-tertiary-fixed mb-4">
+<span class="material-symbols-outlined text-tertiary text-3xl font-bold" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+<h2 class="text-on-surface font-headline-lg-mobile text-headline-lg-mobile mb-1">Commande livrée</h2>
+<div class="flex flex-col gap-1 items-center">
+<p class="text-on-surface-variant font-body-md text-body-md">Ref: <span class="font-bold">#SG-260803-1842</span></p>
+<p class="text-on-surface-variant font-label-md text-label-md">Livrée aujourd'hui à 20:52</p>
+</div>
+</section>
+<!-- Order Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl elevation-1 overflow-hidden mb-6">
+<div class="p-4 border-b border-outline-variant flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, professional logo for a high-end Algerian restaurant called Dar El Bahia, featuring elegant Arabic calligraphy and modern typography in a sophisticated navy and gold color scheme, presented as a high-resolution vector icon on a neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa4pWi8sSsPXkymWLrEf_mXuzLthrtFNClqRQb4uZVQQ6eNieAdiwdpVvPjdd7PN3M_IWyoHX67Tixyqg4fvk-5AbPl42b5QY5B1J1znY45f8tM75ynGFwkJ2GNuowfZmM9M5brW9PDU9TzsD3rLk73zV-6VVB2O_1sn3Mky1KRPky3H9WgntNaUXzGdDI3aMpyJA_DFhXZTgZo48_3vHpEf0TOvNM7yCyG5zpldwQZ2sydxplJE_w">
+</div>
+<div class="flex-1">
+<h3 class="text-on-surface font-title-md text-title-md">Dar El Bahia</h3>
+<p class="text-on-surface-variant font-label-md text-label-md">Sidi Bel Abbès, Algérie</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-title-md text-title-md">2,200 DZD</p>
+<p class="text-on-surface-variant font-label-sm text-label-sm">Payé en Espèces</p>
+</div>
+</div>
+<div class="p-4 space-y-4">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-outline">location_on</span>
+<div>
+<p class="text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">Adresse de livraison</p>
+<p class="text-on-surface font-body-md text-body-md">Cité 500 logements, Bloc B, Sidi Bel Abbès</p>
+</div>
+</div>
+<div class="flex gap-3 items-center p-3 bg-surface-container-low rounded-lg">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a friendly Algerian delivery courier named Riad Mansouri. He is wearing a clean navy blue uniform with a subtle SpeedyGo logo. The lighting is warm and approachable, against a soft grey background, emphasizing trust and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0APSeMw93Z9XY8Z7CE9B8ri1ZtKw-0RxRd3pgECtXBg2-2599oWpIWbXJBGgpBx1MT-Ny4pLt-rY-LLfN0kJnwIfD4kNT_r7FaV9EtEMP24EGhl5DspfhrLOaAuXDYuB8uafMU4zTBPYrzISwdJ79z8TzfM4s0rJ4p-Gz0JNbybXn437rhR-SGtJvB-I6p_7-tmIRyEfNIlyVYu63iOZoZVy-65cbgHccUnVT2NTm8_f67ZU_Us8u">
+</div>
+<div class="flex-1">
+<p class="text-on-surface-variant font-label-sm text-label-sm">Livreur</p>
+<p class="text-on-surface font-label-lg text-label-lg">Riad Mansouri</p>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-tertiary-container text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-label-md text-label-md">4.9</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<div class="space-y-3">
+<button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 rounded-xl shadow-sm active:scale-[0.98] transition-transform duration-150 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">star</span>
+                Noter la commande
+            </button>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-surface-container-lowest border border-primary text-primary font-label-lg text-label-lg py-3 rounded-xl hover:bg-primary/5 transition-colors">
+                    Recommander
+                </button>
+<button class="bg-surface-container-lowest border border-outline-variant text-on-surface font-label-lg text-label-lg py-3 rounded-xl hover:bg-surface-variant transition-colors">
+                    Voir le reçu
+                </button>
+</div>
+</div>
+<!-- Map Snippet (Visual Context) -->
+<div class="mt-8 rounded-xl overflow-hidden h-32 relative elevation-1">
+<div class="w-full h-full bg-cover bg-center grayscale opacity-60" data-location="Sidi Bel Abbes" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBI1gAXPzunMMXHYY8bH0pimKQ2xM7ndu6PVH22f8IsyrXesDBQskMmQsiZIT_1mZ0W8YfeabMZQghLh8MJEtaxU1hx4jDrTE-4n7DkAvsjI8l3uIvApbZ7f4m6uqrOhQTN0b-atHmgKpePeuwsByh914Z6gdXNxyAvHs5OcAd8Ssf4MVYzOiQQZT6i4sWWMVvcZvwPV8dLsAb3MKkuNODqF4X8voXQNJSt_XqHp9Cbt-xLOma7w7N6')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">map</span>
+<span class="text-on-surface-variant font-label-md text-label-md">Historique du trajet disponible</span>
+</div>
+</div>
+<!-- Support Link -->
+<div class="text-center mt-12 mb-8">
+<a class="text-error font-label-lg text-label-lg flex items-center justify-center gap-2 hover:underline" href="#">
+<span class="material-symbols-outlined text-[20px]">report</span>
+                Signaler un problème
+            </a>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface border-t border-outline-variant shadow-md">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md">Accueil</span>
+</button>
+<!-- Browse -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label-md text-label-md">Découvrir</span>
+</button>
+<!-- Orders (Active) -->
+<button class="flex flex-col items-center justify-center text-primary font-bold bg-primary-container rounded-2xl p-2 scale-95 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-label-md text-label-md">Commandes</span>
+</button>
+<!-- Offers -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">local_offer</span>
+<span class="font-label-md text-label-md">Offres</span>
+</button>
+<!-- Account -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant/60 p-2 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md">Compte</span>
+</button>
+</nav>
+<script>
+        // Micro-interaction for feedback stars (optional visual purely)
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                let ripple = document.createElement('div');
+                ripple.classList.add('ripple');
+                this.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Détails de la Commande - SpeedyGo Merchant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9ff;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+        }
+        @keyframes pulse-timer {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        .animate-pulse-timer {
+            animation: pulse-timer 2s ease-in-out infinite;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#e1e8ff",
+                      "surface-tint": "#315bb1",
+                      "on-primary-fixed": "#001946",
+                      "primary-fixed": "#d9e2ff",
+                      "outline-variant": "#c3c6d4",
+                      "on-tertiary-fixed-variant": "#3d4c00",
+                      "surface-container-highest": "#d9e2fc",
+                      "secondary-fixed-dim": "#b9c3ff",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#434652",
+                      "on-primary-fixed-variant": "#0e4298",
+                      "primary-container": "#2f59af",
+                      "on-tertiary-container": "#c7e16d",
+                      "on-error-container": "#93000a",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#f9f9ff",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "on-primary-container": "#c7d5ff",
+                      "secondary": "#4658ac",
+                      "on-secondary-fixed-variant": "#2d3f93",
+                      "background": "#f9f9ff",
+                      "surface-variant": "#d9e2fc",
+                      "primary": "#0a4096",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#b7d15f",
+                      "on-secondary-container": "#24388b",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#94a6ff",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-primary": "#b1c5ff",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#273044",
+                      "on-surface": "#121b2e",
+                      "tertiary": "#3c4b00",
+                      "surface-bright": "#f9f9ff",
+                      "secondary-fixed": "#dde1ff",
+                      "on-secondary-fixed": "#001257",
+                      "on-tertiary-fixed": "#171e00",
+                      "outline": "#747783",
+                      "inverse-on-surface": "#edf0ff",
+                      "surface-dim": "#d1daf4",
+                      "surface-container": "#e9edff",
+                      "tertiary-container": "#516400",
+                      "surface-container-low": "#f1f3ff",
+                      "tertiary-fixed": "#d3ee78",
+                      "on-background": "#121b2e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-sm": "4px",
+                      "stack-md": "12px",
+                      "stack-lg": "24px",
+                      "base": "8px",
+                      "margin-horizontal": "16px",
+                      "inset-square": "16px",
+                      "inset-squish": "12px 16px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "title-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "title-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "number-xl": ["Inter"]
+              },
+              "fontSize": {
+                      "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface shadow-sm transition-colors duration-200">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary p-2 transition-colors duration-200 hover:bg-surface-container active:scale-95" data-icon="menu">menu</button>
+<h1 class="font-title-lg text-title-lg text-primary">SpeedyGo Merchant</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="material-symbols-outlined text-primary p-2 transition-colors duration-200 hover:bg-surface-container active:scale-95" data-icon="notifications">notifications</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-14 pb-32 px-margin-horizontal max-w-2xl mx-auto space-y-stack-lg">
+<!-- Order Identity & Timer Sticky Block -->
+<section class="mt-4 bg-primary-container text-on-primary-container p-4 rounded-xl shadow-md border-b-2 border-primary">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-md text-label-md uppercase tracking-wider opacity-80">Nouvelle Commande</span>
+<h2 class="font-headline-md text-headline-md font-bold mt-1">#SG-260803-1842</h2>
+<p class="font-body-md text-body-md opacity-90 mt-1">Reçue à 13:05 • Sidi Djillali</p>
+</div>
+<div class="bg-surface-lowest text-primary rounded-lg px-4 py-2 text-center animate-pulse-timer border border-primary/20">
+<span class="font-label-md text-label-md block">EXPIRE DANS</span>
+<span class="font-number-xl text-number-xl font-bold leading-none tracking-tight text-error">01:42</span>
+</div>
+</div>
+</section>
+<!-- Customer & Critical Notes -->
+<section class="space-y-stack-md">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md">Sara Belkacem</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Client fidèle • 12 commandes</p>
+</div>
+</div>
+<!-- Critical Note Alert -->
+<div class="mt-4 p-3 bg-error-container text-on-error-container rounded-lg flex items-start gap-3 border-l-4 border-error">
+<span class="material-symbols-outlined mt-0.5" data-icon="warning">warning</span>
+<div>
+<span class="font-label-lg text-label-lg block font-bold uppercase tracking-tight">Note Spéciale :</span>
+<p class="font-title-md text-title-md">"Sans piment"</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Items Section (Kitchen Ready) -->
+<section class="space-y-stack-md">
+<div class="flex justify-between items-center">
+<h3 class="font-title-lg text-title-lg">Articles (5)</h3>
+<span class="font-label-md text-label-md bg-surface-container-high px-2 py-1 rounded">Dar El Benna</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant overflow-hidden">
+<!-- Item 1 -->
+<div class="p-4 flex justify-between items-start border-b border-outline-variant">
+<div class="flex gap-4">
+<span class="font-title-lg text-title-lg text-primary w-8">1×</span>
+<div>
+<h4 class="font-title-md text-title-md">Couscous Royal</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Agneau, Légumes frais, Pois chiches</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg">950 DZD</span>
+</div>
+<!-- Item 2 -->
+<div class="p-4 flex justify-between items-start border-b border-outline-variant">
+<div class="flex gap-4">
+<span class="font-title-lg text-title-lg text-primary w-8">1×</span>
+<div>
+<h4 class="font-title-md text-title-md">Chorba Frik</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Soupe traditionnelle</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg">450 DZD</span>
+</div>
+<!-- Item 3 -->
+<div class="p-4 flex justify-between items-start border-b border-outline-variant">
+<div class="flex gap-4">
+<span class="font-title-lg text-title-lg text-primary w-8">2×</span>
+<div>
+<h4 class="font-title-md text-title-md">Pain (Bread)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Maison traditionnel</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg">100 DZD</span>
+</div>
+<!-- Item 4 -->
+<div class="p-4 flex justify-between items-start">
+<div class="flex gap-4">
+<span class="font-title-lg text-title-lg text-primary w-8">1×</span>
+<div>
+<h4 class="font-title-md text-title-md">Boisson (Drink)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Sélecto 1L</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg">250 DZD</span>
+</div>
+</div>
+</section>
+<!-- Summary Section -->
+<section class="bg-surface-container-low p-4 rounded-xl space-y-2 border border-outline-variant">
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-body-md text-body-md">Sous-total</span>
+<span class="font-body-md text-body-md">1,750 DZD</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-body-md text-body-md">Frais de livraison</span>
+<span class="font-body-md text-body-md">500 DZD</span>
+</div>
+<div class="pt-2 mt-2 border-t border-outline-variant flex justify-between items-center">
+<span class="font-title-lg text-title-lg">Total</span>
+<span class="font-headline-md text-headline-md text-primary font-bold">2,250 DZD</span>
+</div>
+<div class="mt-4 p-3 bg-secondary-container/20 rounded-lg flex items-center justify-between border border-secondary-container/40">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="payments">payments</span>
+<span class="font-label-lg text-label-lg text-on-secondary-container">Paiement à la livraison</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold uppercase">Cash</span>
+</div>
+</section>
+</main>
+<!-- Sticky Actions -->
+<footer class="fixed bottom-0 left-0 w-full glass-effect p-4 border-t border-outline-variant flex gap-4 z-50">
+<button class="flex-1 h-14 rounded-xl border-2 border-error text-error font-title-md text-title-md transition-all duration-200 active:scale-95 hover:bg-error/5">
+            Refuser
+        </button>
+<button class="flex-[2] h-14 rounded-xl bg-primary text-on-primary font-title-md text-title-md shadow-lg shadow-primary/30 transition-all duration-200 active:scale-95 hover:bg-primary-container">Choisir le temps de préparation</button>
+</footer>
+<!-- BottomNavBar (Hidden on this transactional detail screen as per Shell Suppression rule) -->
+<!-- The prompt requires the detail screen (M-022) which is a focused task/sub-page. Navigation suppressed. -->
+<script>
+        // Simple countdown logic simulation
+        let timeLeft = 102; // 1:42 in seconds
+        const timerElement = document.querySelector('.text-number-xl');
+        
+        const updateTimer = () => {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            timerElement.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            if (timeLeft > 0) {
+                timeLeft--;
+            } else {
+                timerElement.classList.add('text-error');
+            }
+        };
+
+        setInterval(updateTimer, 1000);
+
+        // Interaction for buttons
+        document.querySelector('.bg-primary').addEventListener('click', function() {
+            this.innerHTML = '<span class="material-symbols-outlined animate-spin" data-icon="progress_activity">progress_activity</span>';
+            setTimeout(() => {
+                window.alert('Commande Acceptée !');
+                this.innerHTML = 'Acceptée';
+            }, 1000);
+        });
+    </script>
+
+
+</body></html>

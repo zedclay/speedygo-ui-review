@@ -1,0 +1,277 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=390, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#516400",
+                    "outline-variant": "#c3c6d4",
+                    "inverse-primary": "#b1c5ff",
+                    "background": "#f9f9ff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#434652",
+                    "surface-container-highest": "#d9e2fc",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#d3ee78",
+                    "secondary-container": "#94a6ff",
+                    "surface-bright": "#f9f9ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface": "#121b2e",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "on-secondary-container": "#24388b",
+                    "on-primary-container": "#c7d5ff",
+                    "on-background": "#121b2e",
+                    "surface-variant": "#d9e2fc",
+                    "secondary-fixed": "#dde1ff",
+                    "surface": "#f9f9ff",
+                    "primary-fixed": "#d9e2ff",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#273044",
+                    "outline": "#747783",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#171e00",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f1f3ff",
+                    "tertiary": "#3c4b00",
+                    "surface-dim": "#d1daf4",
+                    "on-error-container": "#93000a",
+                    "secondary": "#4658ac",
+                    "primary": "#0a4096",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-tint": "#315bb1",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "surface-container": "#e9edff",
+                    "on-secondary-fixed": "#001257",
+                    "surface-container-high": "#e1e8ff",
+                    "primary-container": "#2f59af",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-tertiary-container": "#c7e16d",
+                    "on-primary-fixed": "#001946"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "md": "16px",
+                    "xl": "32px",
+                    "base": "8px",
+                    "gutter-mobile": "12px",
+                    "lg": "24px",
+                    "sm": "8px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .haptic-feedback:active {
+            transform: scale(0.96);
+        }
+        .bottom-sheet-drag-handle {
+            width: 32px;
+            height: 4px;
+            background-color: #E2E8F0;
+            border-radius: 2px;
+            margin: 8px auto 16px;
+        }
+        .driver-marker-pulse {
+            position: absolute;
+            width: 48px;
+            height: 48px;
+            background: rgba(10, 64, 150, 0.2);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            70% { transform: scale(1.5); opacity: 0; }
+            100% { transform: scale(0.95); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-hidden h-screen flex flex-col">
+<!-- Top Navigation Overlay (Small TopAppBar Logic) -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-surface/80 backdrop-blur-md px-margin-mobile h-16 flex items-center justify-between shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors haptic-feedback">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="font-title-md text-title-md text-on-surface">SpeedyGo</span>
+<span class="font-label-sm text-label-sm text-outline">Ref: #SG-260803-1842</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors haptic-feedback">
+<span class="material-symbols-outlined text-primary">help</span>
+</button>
+</header>
+<!-- Map Section -->
+<main class="relative flex-grow w-full overflow-hidden">
+<!-- Map Background -->
+<div class="absolute inset-0 w-full h-full">
+<img alt="Map focusing on Sidi Djillali" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLscoUwcT3Rj-S21t6B6wxDhB-d_u5yswvNPg6xBEm_8s-0wrEzyZyHyIOFYAG_GazrDEhINRicb8qZavHFfHrCJpgnRHm1re4-CSggcgjSnau4dhqD7_1UP15l4mKPsoiNTzD0bNZnA0GZ7FDhzoRWC66fq7nxB9lzV6G4liRK4JoL427OkuPQ4fiNzXKjeWEojt4gKQsiI22Kn64aRDJq0zv8Nsz298RAJRnoyjzdIuAf3R5h36FQtbn8">
+</div>
+<!-- Simulated Map Markers -->
+<!-- Destination Pin -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-primary text-white p-2 rounded-xl shadow-lg mb-1 flex items-center gap-1 border-2 border-white">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-label-md text-label-md">Sidi Djillali</span>
+</div>
+<div class="w-4 h-4 bg-primary border-2 border-white rounded-full shadow-md"></div>
+</div>
+<!-- Driver Marker (Scooter) -->
+<div class="absolute top-[40%] left-[45%] flex items-center justify-center">
+<div class="driver-marker-pulse"></div>
+<div class="relative bg-white p-2 rounded-full shadow-xl border border-primary/20">
+<span class="material-symbols-outlined text-primary text-[28px] fill-icon" style="font-variation-settings: 'FILL' 1;">moped</span>
+</div>
+</div>
+</main>
+<!-- Bottom Sheet / Status Card -->
+<section class="relative z-50 bg-white rounded-t-[24px] shadow-[0_-8px_24px_rgba(0,0,0,0.08)] px-margin-mobile pb-10">
+<div class="bottom-sheet-drag-handle"></div>
+<!-- High-Priority Status Header -->
+<div class="flex items-start justify-between mb-6">
+<div>
+<h1 class="font-title-lg text-title-lg text-on-surface mb-1">Votre livreur est presque arrivé</h1>
+<p class="font-body-md text-body-md text-primary font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] animate-pulse">timer</span>
+                    Arrivée dans 3 minutes
+                </p>
+</div>
+<div class="bg-primary-fixed text-on-primary-fixed px-3 py-1.5 rounded-lg">
+<span class="font-label-lg text-label-lg">Sidi Djillali</span>
+</div>
+</div>
+<!-- Driver Info Card -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-4 flex items-center gap-4 mb-6 shadow-sm">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-primary-container" data-alt="Close-up professional studio portrait of a friendly Algerian male delivery driver named Riad Mansouri in a blue uniform, smiling at the camera against a neutral grey background. The lighting is soft and professional, emphasizing trust and reliability. Minimalist corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDICDYq9MAM1zmVeo-MjiSiVPg39igv8YX-X-bEOBt3xKlR41Qsw1PsIUziJa5-8cbzIqxex4a0QeOxXPPWmyhbxE62kdOjmjKqOP4uah-H8RpvJsl4Luo-vxsyAU62Onr8gMKKFH8kHg5VA9L8UYqe4pgYYwa693yja8MMWw2IrflTZBtwFhsiiSZEdcCXNq__SoLiih8RtAcW9OLfnVtKxiOZsCONGi_sFQrYyK8MzZI6lt6F5LPk">
+<div class="absolute -bottom-1 -right-1 bg-white rounded-full p-0.5 shadow-md">
+<span class="material-symbols-outlined text-primary text-[16px] fill-icon" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2">
+<h2 class="font-title-md text-title-md text-on-surface">Riad Mansouri</h2>
+<div class="flex items-center gap-0.5 bg-tertiary-container/10 text-tertiary-container px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[12px] fill-icon" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm">4.9</span>
+</div>
+</div>
+<p class="font-label-md text-label-md text-outline">Scooter blanc • 16-123-22</p>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary haptic-feedback transition-colors hover:bg-primary-container/20">
+<span class="material-symbols-outlined">chat</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center haptic-feedback transition-colors hover:bg-primary/90">
+<span class="material-symbols-outlined">call</span>
+</button>
+</div>
+</div>
+<!-- Transaction Details -->
+<div class="grid grid-cols-2 gap-4 mb-6">
+<div class="bg-surface-container-low rounded-xl p-3">
+<p class="font-label-sm text-label-sm text-outline mb-1">Montant à payer</p>
+<p class="font-title-md text-title-md text-on-surface">2 200 DZD</p>
+<div class="flex items-center gap-1 mt-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">payments</span>
+<span class="font-label-sm text-label-sm">Espèces</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-3 border border-primary/10">
+<p class="font-label-sm text-label-sm text-outline mb-1">Code de livraison</p>
+<p class="font-title-md text-title-md text-primary tracking-[0.2em] font-bold">****</p>
+<p class="font-label-sm text-label-sm text-primary mt-1">Prêt à l'arrivée</p>
+</div>
+</div>
+<!-- Security Warning -->
+<div class="flex gap-3 bg-secondary-container/10 p-3 rounded-xl border border-secondary-container/20 mb-6">
+<span class="material-symbols-outlined text-secondary font-variation-settings-'FILL' 1">shield_lock</span>
+<p class="font-label-md text-label-md text-on-secondary-container leading-tight">
+                Préparez votre code de livraison (il vous sera demandé à l'arrivée) pour confirmer la réception.
+            </p>
+</div>
+<!-- Secondary Action -->
+<button class="w-full py-4 text-center text-outline font-label-lg text-label-lg hover:text-on-surface-variant transition-colors">
+            Modifier les instructions de livraison
+        </button>
+</section>
+<!-- Floating Order Summary (Quick Glance) -->
+<div class="absolute top-20 right-4 z-40 bg-white/90 backdrop-blur shadow-lg rounded-xl p-3 border border-white/40 flex items-center gap-3 animate-in fade-in slide-in-from-right-4 duration-500">
+<div class="w-10 h-10 bg-primary-container/20 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">shopping_bag</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Panier</p>
+<p class="font-label-lg text-label-lg font-bold">Pizza Margher...</p>
+</div>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+        // Simple haptic feedback simulation
+        document.querySelectorAll('.haptic-feedback').forEach(button => {
+            button.addEventListener('click', () => {
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(10);
+                }
+            });
+        });
+
+        // Atmospheric fade-in for the sheet
+        document.addEventListener('DOMContentLoaded', () => {
+            const sheet = document.querySelector('section');
+            sheet.classList.add('translate-y-full');
+            setTimeout(() => {
+                sheet.style.transition = 'transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1)';
+                sheet.classList.remove('translate-y-full');
+            }, 100);
+        });
+    </script>
+</body></html>

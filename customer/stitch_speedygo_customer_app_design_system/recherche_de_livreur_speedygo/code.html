@@ -1,0 +1,275 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Suivi de commande - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-variant": "#d9e2fc",
+                "surface-dim": "#d1daf4",
+                "surface-container": "#e9edff",
+                "on-surface": "#121b2e",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#3d4c00",
+                "on-secondary-fixed-variant": "#2d3f93",
+                "on-primary-container": "#c7d5ff",
+                "surface-container-lowest": "#ffffff",
+                "inverse-primary": "#b1c5ff",
+                "error": "#ba1a1a",
+                "surface-tint": "#315bb1",
+                "outline": "#747783",
+                "surface-container-low": "#f1f3ff",
+                "secondary": "#4658ac",
+                "primary-fixed": "#d9e2ff",
+                "primary-fixed-dim": "#b1c5ff",
+                "secondary-fixed-dim": "#b9c3ff",
+                "on-primary-fixed": "#001946",
+                "tertiary-fixed-dim": "#b7d15f",
+                "on-secondary-fixed": "#001257",
+                "surface-container-high": "#e1e8ff",
+                "tertiary-fixed": "#d3ee78",
+                "on-primary-fixed-variant": "#0e4298",
+                "surface-container-highest": "#d9e2fc",
+                "background": "#f9f9ff",
+                "on-tertiary": "#ffffff",
+                "on-tertiary-fixed": "#171e00",
+                "surface": "#f9f9ff",
+                "surface-bright": "#f9f9ff",
+                "inverse-surface": "#273044",
+                "outline-variant": "#c3c6d4",
+                "on-tertiary-container": "#c7e16d",
+                "tertiary-container": "#516400",
+                "on-secondary-container": "#24388b",
+                "primary": "#0a4096",
+                "inverse-on-surface": "#edf0ff",
+                "secondary-fixed": "#dde1ff",
+                "tertiary": "#3c4b00",
+                "on-error-container": "#93000a",
+                "error-container": "#ffdad6",
+                "secondary-container": "#94a6ff",
+                "primary-container": "#2f59af",
+                "on-surface-variant": "#434652",
+                "on-error": "#ffffff",
+                "on-secondary": "#ffffff",
+                "on-background": "#121b2e"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "8px",
+                "xl": "12px",
+                "2xl": "16px",
+                "full": "9999px"
+            },
+            "spacing": {
+                "md": "16px",
+                "base": "8px",
+                "xs": "4px",
+                "xl": "32px",
+                "gutter-mobile": "12px",
+                "margin-mobile": "16px",
+                "sm": "8px",
+                "lg": "24px"
+            },
+            "fontFamily": {
+                "label-sm": ["Inter"],
+                "label-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "body-lg": ["Inter"],
+                "title-lg": ["Inter"],
+                "display-lg": ["Inter"],
+                "title-md": ["Inter"],
+                "headline-lg-mobile": ["Inter"],
+                "body-md": ["Inter"],
+                "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pulse-ring {
+            animation: pulse-ring 2s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 0.3; }
+            100% { transform: scale(1.3); opacity: 0; }
+        }
+        .haptic-feedback:active {
+            transform: scale(0.98);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface select-none overflow-x-hidden">
+<!-- TopAppBar from JSON Logic -->
+<nav class="bg-surface sticky top-0 w-full z-40 shadow-sm flex items-center justify-between px-margin-mobile h-14">
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-high rounded-full p-2 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="font-title-lg text-title-lg-mobile text-primary tracking-tight leading-none">Suivi de commande</h1>
+<span class="text-label-md text-on-surface-variant">#SG-260803-1842</span>
+</div>
+</div>
+<button class="hover:bg-surface-container-high rounded-full p-2 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+</button>
+</nav>
+<main class="px-margin-mobile pt-lg pb-xl space-y-lg">
+<!-- Main Status Card (Operational Focus) -->
+<section class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col items-center text-center">
+<div class="relative w-20 h-20 mb-md flex items-center justify-center">
+<div class="absolute inset-0 bg-primary/10 rounded-full pulse-ring"></div>
+<div class="absolute inset-2 bg-primary/20 rounded-full pulse-ring" style="animation-delay: 0.5s"></div>
+<div class="relative z-10 w-14 h-14 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-[32px]">local_shipping</span>
+</div>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-xs">Recherche d’un livreur disponible</h2>
+<p class="font-body-md text-on-surface-variant px-sm mb-md">
+                Votre commande est prête chez <span class="font-semibold text-on-surface">Dar El Bahia</span>. Nous cherchons le livreur le plus proche pour vous servir.
+            </p>
+<div class="inline-flex items-center gap-xs bg-surface-container rounded-full px-base py-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="text-label-md text-on-surface-variant uppercase tracking-wider">Mis à jour à 20:25</span>
+</div>
+</section>
+<!-- Order Map Context (Static Placeholder for tracking vibe) -->
+<div class="relative w-full h-48 rounded-2xl overflow-hidden shadow-sm">
+<div class="absolute inset-0 grayscale-[0.5]" data-alt="A high-contrast street map of Algiers, Algeria, featuring clean white and soft grey road networks. Minimalist UI icons represent a restaurant location and a delivery destination, with a premium corporate aesthetic, soft blue accents, and elegant typography labels. The lighting is bright and modern, suggesting a reliable high-end logistics tool." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDeZzuqiA6Xzczt2U8ApKMzkJHD0ku1oWypYbWcHRhFjT1EpXFUBsDqTsWsAbCgIkQGBcHirbv7fcfiwgSlUILB-9QEBdv8JNIGCF75q8VxbM6HV3sv5tVg2pFiIiyiOvm7Wa9yfZkBeY3t0wB8eP9FQwShTZzclPwjZ-WXe-BBn4C3MtZZNPQZzpbVpLG3XXhzJ7iEQZJp2ushTF91ZGC-cn28cBu0Ue_YH2oAuNtI_6xCnyNAT0sE')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/40 to-transparent"></div>
+<!-- Pulse on Map -->
+<div class="absolute top-1/2 left-1/3 w-6 h-6">
+<div class="absolute inset-0 bg-primary/30 rounded-full animate-ping"></div>
+<div class="absolute inset-1.5 bg-primary rounded-full border-2 border-white"></div>
+</div>
+</div>
+<!-- Info Section (Bento Grid Style) -->
+<section class="grid grid-cols-2 gap-md">
+<div class="bg-surface-container-low p-md rounded-xl flex flex-col justify-between">
+<span class="text-label-md text-on-surface-variant mb-xs">Commerce</span>
+<p class="font-title-md text-primary truncate">Dar El Bahia</p>
+</div>
+<div class="bg-surface-container-low p-md rounded-xl flex flex-col justify-between">
+<span class="text-label-md text-on-surface-variant mb-xs">Total</span>
+<p class="font-title-md text-primary">2 200 DZD</p>
+</div>
+<div class="col-span-2 bg-primary/5 border border-primary/10 p-md rounded-xl flex items-center gap-md">
+<div class="w-10 h-10 bg-on-primary-container rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<span class="text-label-md text-on-surface-variant">Arrivée prévue</span>
+<p class="font-title-md text-primary">20:45 – 21:00</p>
+</div>
+</div>
+</section>
+<!-- Mini Timeline -->
+<section class="bg-surface-container-lowest rounded-2xl p-lg border border-outline-variant/30">
+<h3 class="text-label-lg font-bold text-on-surface-variant uppercase tracking-widest mb-lg">Étapes de commande</h3>
+<div class="space-y-6">
+<!-- Step 1: Completed -->
+<div class="flex gap-md relative">
+<div class="absolute left-[11px] top-6 bottom-[-24px] w-0.5 bg-tertiary-fixed"></div>
+<div class="relative z-10 w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'wght' 700">check</span>
+</div>
+<div>
+<p class="font-title-md text-on-surface">Commande acceptée</p>
+<p class="text-label-md text-on-surface-variant">Confirmé par Dar El Bahia à 20:18</p>
+</div>
+</div>
+<!-- Step 2: Active -->
+<div class="flex gap-md relative">
+<div class="absolute left-[11px] top-6 bottom-[-24px] w-0.5 bg-outline-variant"></div>
+<div class="relative z-10 w-6 h-6 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px] animate-spin">progress_activity</span>
+</div>
+<div>
+<p class="font-title-md text-primary">Recherche de livreur</p>
+<p class="text-label-md text-primary font-medium">En cours...</p>
+</div>
+</div>
+<!-- Step 3: Pending -->
+<div class="flex gap-md">
+<div class="relative z-10 w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+</div>
+<div>
+<p class="font-title-md text-outline">Livraison en cours</p>
+<p class="text-label-md text-on-surface-variant">Attente d'assignation</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Support Floating Action Hint -->
+<div class="flex items-center justify-between bg-surface-container-high/50 backdrop-blur-sm p-md rounded-2xl border border-white/50">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary">help_outline</span>
+</div>
+<div>
+<p class="text-label-lg font-semibold">Un problème ?</p>
+<p class="text-label-md text-on-surface-variant">Contactez notre support client</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+<!-- Actions -->
+<footer class="pt-lg">
+<button class="w-full text-center py-base px-md text-error font-label-lg hover:bg-error-container/20 rounded-xl transition-colors haptic-feedback">
+                Annuler la commande
+            </button>
+<p class="text-center text-[10px] text-on-surface-variant mt-sm px-xl">
+                Des frais d'annulation peuvent s'appliquer si la commande a déjà commencé à être préparée.
+            </p>
+</footer>
+</main>
+<!-- Visual Polish Overlay -->
+<div class="fixed inset-0 pointer-events-none border-[12px] border-primary/5 opacity-20"></div>
+<script>
+        // Micro-interaction for the pulsing text
+        const updateText = document.querySelector('.uppercase.tracking-wider');
+        setInterval(() => {
+            const now = new Date();
+            const timeStr = now.getHours().toString().padStart(2, '0') + ':' + now.getMinutes().toString().padStart(2, '0');
+            updateText.textContent = `Mis à jour à ${timeStr}`;
+        }, 30000);
+
+        // Map location marker simulation
+        window.addEventListener('load', () => {
+            const mapContainer = document.querySelector('[data-location]');
+            if(mapContainer) {
+                // In a real app we'd trigger a map load here
+            }
+        });
+    </script>
+</body></html>

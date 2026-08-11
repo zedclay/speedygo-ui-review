@@ -1,0 +1,243 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Détails de la Livraison - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#001946",
+                        "tertiary-container": "#516400",
+                        "on-secondary-fixed": "#001257",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "secondary-container": "#94a6ff",
+                        "surface-dim": "#dad9e1",
+                        "inverse-primary": "#b1c5ff",
+                        "background": "#faf8ff",
+                        "surface-container-low": "#f3f3fb",
+                        "surface-container-highest": "#e2e2ea",
+                        "outline": "#747783",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#eeedf5",
+                        "on-background": "#1a1b21",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#315bb1",
+                        "on-surface-variant": "#434652",
+                        "on-surface": "#1a1b21",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-container-high": "#e8e7ef",
+                        "secondary": "#4658ac",
+                        "inverse-on-surface": "#f0f0f8",
+                        "on-secondary-container": "#24388b",
+                        "outline-variant": "#c3c6d4",
+                        "primary-fixed": "#d9e2ff",
+                        "on-primary-container": "#c7d5ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "tertiary": "#3c4b00",
+                        "secondary-fixed": "#dde1ff",
+                        "surface-bright": "#faf8ff",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#c7e16d",
+                        "primary": "#0a4096",
+                        "surface-variant": "#e2e2ea",
+                        "inverse-surface": "#2f3036",
+                        "on-primary": "#ffffff",
+                        "surface": "#faf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary-container": "#2f59af"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "gutter": "12px",
+                        "stack-lg": "24px",
+                        "touch-target": "48px",
+                        "stack-md": "16px",
+                        "edge-margin": "16px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-sm-mobile": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "label-lg-mobile": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "700"}],
+                        "label-md-mobile": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "price-display": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Hanken Grotesk', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased pb-24 h-screen overflow-y-auto">
+<header class="sticky top-0 z-50 bg-surface flex items-center px-edge-margin h-touch-target shadow-sm">
+<button aria-label="Retour" class="h-touch-target w-touch-target flex items-center justify-center text-on-surface-variant rounded-full hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center font-headline-sm-mobile text-headline-sm-mobile text-on-surface pr-touch-target">Détails de livraison</h1>
+</header>
+<main class="px-edge-margin py-stack-md flex flex-col gap-stack-lg">
+<!-- Status Card -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col items-center">
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-tertiary-fixed text-tertiary rounded-full font-label-md text-label-md mb-stack-sm">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+Livrée
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-unit">Commande #SG-260803</h2>
+<div class="flex items-center gap-2 text-on-surface-variant font-body-md text-body-md mb-stack-md">
+<span class="">Dar El Benna</span>
+<span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+<span class="">Sara Belkacem</span>
+</div>
+<p class="font-body-md text-body-md text-tertiary text-center bg-tertiary-fixed/30 py-2 px-4 rounded-lg w-full">Livraison terminée - Commande remise avec succès</p>
+</section>
+<!-- Financial Card -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest flex flex-col items-center">
+<span class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider mb-unit">Montant collecté</span>
+<div class="font-price-display text-price-display text-primary">2 450 DZD</div>
+<div class="mt-stack-sm flex items-center gap-unit text-tertiary px-3 py-1 bg-tertiary-fixed rounded-full font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">payments</span> Espèces
+</div>
+</section>
+<!-- Metrics Card -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest flex justify-between items-center text-center divide-x divide-outline-variant">
+<div class="flex-1 flex flex-col items-center">
+<span class="material-symbols-outlined text-on-surface-variant mb-1">route</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Distance totale</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">7.2 km</span>
+</div>
+<div class="flex-1 flex flex-col items-center">
+<span class="material-symbols-outlined text-on-surface-variant mb-1">schedule</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Durée totale</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">34 min</span>
+</div>
+<div class="flex-1 flex flex-col items-center">
+<span class="material-symbols-outlined text-on-surface-variant mb-1">inventory_2</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Articles</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">3</span>
+</div>
+</section>
+<!-- Timeline -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest relative">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-stack-md">Historique</h3>
+<div class="relative pl-6 space-y-stack-md before:absolute before:inset-y-2 before:left-[11px] before:w-0.5 before:bg-outline-variant">
+<div class="relative">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface">Commande acceptée</span>
+<span class="font-body-md text-body-md text-on-surface-variant">14:10</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface">Arrivée chez le marchand</span>
+<span class="font-body-md text-body-md text-on-surface-variant">14:18</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface">Commande récupérée</span>
+<span class="font-body-md text-body-md text-on-surface-variant">14:25</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-outline-variant ring-4 ring-surface-container-lowest"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-on-surface">Arrivée chez le client</span>
+<span class="font-body-md text-body-md text-on-surface-variant">14:39</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-primary ring-4 ring-surface-container-lowest"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-lg text-label-lg text-primary font-bold">Livraison confirmée</span>
+<span class="font-body-md text-body-md text-primary font-bold">14:44</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Locations Details -->
+<section class="grid grid-cols-1 gap-stack-md">
+<div class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest flex items-start gap-stack-sm">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant">storefront</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface-variant uppercase text-xs mb-unit">Point de collecte</h4>
+<p class="font-headline-sm text-headline-sm text-on-surface">Dar El Benna</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Boulevard Larbi Tebessi</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest flex items-start gap-stack-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface-variant uppercase text-xs mb-unit">Point de livraison</h4>
+<p class="font-headline-sm text-headline-sm text-on-surface">Sara Belkacem</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Cité El Salem</p>
+</div>
+</div>
+</section>
+<!-- Remarks Section -->
+<section class="bg-surface-container-lowest rounded-xl p-stack-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-highest">
+<h4 class="font-label-lg text-label-lg text-on-surface-variant uppercase text-xs mb-stack-sm">Remarque</h4>
+<p class="font-body-md text-body-md text-on-surface">Aucun incident signalé</p>
+</section>
+<!-- Actions -->
+<section class="flex flex-col gap-stack-sm pb-stack-lg pt-stack-sm">
+<button class="w-full h-touch-target rounded-full bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary/90 transition-colors shadow-md">
+    Retour à l'historique
+</button>
+<button class="w-full h-touch-target rounded-full flex items-center justify-center gap-unit text-primary font-label-lg text-label-lg hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined">support_agent</span>
+    Contacter le support
+</button>
+</section>
+</main>
+
+
+</body></html>

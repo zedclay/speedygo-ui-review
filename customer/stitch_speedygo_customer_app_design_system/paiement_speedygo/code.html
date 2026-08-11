@@ -1,0 +1,284 @@
+<!DOCTYPE html><html dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        /* Custom Scrollbar for better UX */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f3ff;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c3c6d4;
+            border-radius: 10px;
+        }
+        .step-gradient {
+            background: linear-gradient(180deg, #0a4096 0%, #2f59af 100%);
+        }
+    </style>
+<!-- Tailwind Config Injection -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "outline-variant": "#c3c6d4",
+                "surface-container": "#e9edff",
+                "secondary": "#4658ac",
+                "on-error-container": "#93000a",
+                "on-primary-container": "#c7d5ff",
+                "surface-bright": "#f9f9ff",
+                "surface": "#f9f9ff",
+                "on-tertiary-container": "#c7e16d",
+                "on-surface": "#121b2e",
+                "primary-fixed-dim": "#b1c5ff",
+                "on-tertiary": "#ffffff",
+                "tertiary-fixed": "#d3ee78",
+                "error": "#ba1a1a",
+                "secondary-fixed-dim": "#b9c3ff",
+                "tertiary": "#3c4b00",
+                "inverse-on-surface": "#edf0ff",
+                "primary-container": "#2f59af",
+                "primary": "#0a4096",
+                "on-tertiary-fixed": "#171e00",
+                "on-secondary-fixed-variant": "#2d3f93",
+                "on-secondary": "#ffffff",
+                "on-background": "#121b2e",
+                "on-error": "#ffffff",
+                "inverse-primary": "#b1c5ff",
+                "on-primary": "#ffffff",
+                "secondary-container": "#94a6ff",
+                "inverse-surface": "#273044",
+                "surface-variant": "#d9e2fc",
+                "surface-container-lowest": "#ffffff",
+                "surface-container-low": "#f1f3ff",
+                "secondary-fixed": "#dde1ff",
+                "tertiary-fixed-dim": "#b7d15f",
+                "on-primary-fixed-variant": "#0e4298",
+                "on-secondary-fixed": "#001257",
+                "error-container": "#ffdad6",
+                "on-surface-variant": "#434652",
+                "on-tertiary-fixed-variant": "#3d4c00",
+                "on-primary-fixed": "#001946",
+                "surface-container-high": "#e1e8ff",
+                "surface-dim": "#d1daf4",
+                "outline": "#747783",
+                "background": "#f9f9ff",
+                "primary-fixed": "#d9e2ff",
+                "surface-container-highest": "#d9e2fc",
+                "on-secondary-container": "#24388b",
+                "tertiary-container": "#516400",
+                "surface-tint": "#315bb1"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "xs": "4px",
+                "margin-mobile": "16px",
+                "gutter-mobile": "12px",
+                "base": "8px",
+                "xl": "32px",
+                "sm": "8px",
+                "md": "16px",
+                "lg": "24px"
+            },
+            "fontFamily": {
+                "label-sm": ["Inter"],
+                "label-lg": ["Inter"],
+                "display-lg": ["Inter"],
+                "body-md": ["Inter"],
+                "body-lg": ["Inter"],
+                "headline-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "title-lg": ["Inter"],
+                "headline-lg-mobile": ["Inter"],
+                "title-md": ["Inter"]
+            },
+            "fontSize": {
+                "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-surface h-16 w-full flex items-center px-margin-mobile transition-colors duration-200">
+<button aria-label="Retour" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary mr-10">Paiement</h1>
+</header>
+<main class="max-w-md mx-auto px-margin-mobile space-y-md mt-sm">
+<!-- Delivery Address Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex items-center gap-xs text-primary">
+<span class="material-symbols-outlined text-[20px]">home</span>
+<h2 class="font-title-md text-title-md">Domicile</h2>
+</div>
+<button class="text-primary font-label-lg text-label-lg hover:underline transition-all">Modifier</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Cité 1500 Logements AADL, Bloc 12,<br>
+                Sidi Djillali, Sidi Bel Abbès
+            </p>
+<!-- Contact Summary within address card for context -->
+<div class="mt-md pt-md border-t border-surface-container flex flex-col gap-sm">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px]">phone</span>
+<span class="font-body-md text-body-md text-on-surface">+213 555 12 34 56</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[18px]">chat_bubble</span>
+<span class="font-body-md text-body-md text-on-surface">Appeler à l'arrivée</span>
+</div>
+</div>
+</section>
+<!-- Delivery ETA -->
+<div class="flex items-center gap-sm px-xs py-xs">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="font-label-lg text-label-lg text-primary">Livraison estimée : <span class="font-bold">25–35 min</span></span>
+</div>
+<!-- Payment Method Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-md">
+<div class="w-10 h-10 bg-primary-fixed rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">payments</span>
+</div>
+<div>
+<h2 class="font-title-md text-title-md text-on-surface">Paiement à la livraison</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Espèces ou QR Code</p>
+</div>
+</div>
+<button class="text-primary font-label-lg text-label-lg hover:underline">Modifier</button>
+</div>
+</section>
+<!-- Order Summary (Collapsible Style) -->
+<section class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high">
+<button class="w-full flex justify-between items-center p-md hover:bg-surface-container-low transition-colors text-left" onclick="toggleSummary()">
+<h2 class="font-title-md text-title-md text-on-surface">Récapitulatif de la commande</h2>
+<span class="material-symbols-outlined text-outline transition-transform" id="summary-icon">expand_more</span>
+</button>
+<div class="px-md pb-md" id="summary-content">
+<div class="flex gap-md py-sm">
+<div class="relative w-16 h-16 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A macro photography shot of a gourmet grilled chicken burger with melting cheese, crisp lettuce, and artisan brioche bun. The lighting is warm and cinematic, highlighting the textures of the charred meat and fresh vegetables. Professional food photography style for a premium delivery app." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBHVC04tX_9NZYa-ijr9PHHzbuprlqI6axioJpCidV0wIlTpwifxzPaY5Uy7ksKr16StD66BJw1QYv90SPKtBJl9PuOadJknTc-QCjkinhDZtYZrbqFgF5LsDOKSc6KK0I66h_4-h8ydQxNgEV6u7hQjoYz3CzQmqB4W75jI8RUbSknosG7os3e0YgriqXypYW73-TFj8bQXY2xWRz8z0dRC1NNfV9f3B6pb34WynvP8Qa9rEmE5V2C')"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between">
+<h3 class="font-title-md text-title-md text-on-surface">Burger au poulet grillé</h3>
+<span class="font-title-md text-title-md text-on-surface">2,150 DZD</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Supplément fromage, Sans oignons</p>
+<div class="flex items-center gap-xs mt-xs text-primary font-label-lg">
+<span>x1</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Price Breakdown -->
+<section class="bg-surface-container-low/50 rounded-xl p-md space-y-sm">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body-md text-body-md">Sous-total</span>
+<span class="font-body-md text-body-md">2,150 DZD</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-body-md text-body-md">Frais de livraison</span>
+<span class="font-body-md text-body-md">200 DZD</span>
+</div>
+<div class="flex justify-between items-center text-on-tertiary-fixed-variant">
+<span class="font-body-md text-body-md">Remise</span>
+<span class="font-body-md text-body-md">-150 DZD</span>
+</div>
+<div class="pt-sm mt-sm border-t border-outline-variant/30 flex justify-between items-center text-on-surface">
+<span class="font-title-lg text-title-lg">Total</span>
+<span class="font-title-lg text-title-lg text-primary">2,200 DZD</span>
+</div>
+</section>
+<!-- Trust Badge -->
+<div class="flex items-center justify-center gap-xs py-md opacity-60">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span class="font-label-sm text-label-sm">Paiement sécurisé par SpeedyGo</span>
+</div>
+</main>
+<!-- Sticky Primary CTA -->
+<footer class="fixed bottom-0 left-0 right-0 bg-surface-container-lowest p-margin-mobile shadow-[0_-4px_16px_rgba(0,0,0,0.08)] z-50">
+<div class="max-w-md mx-auto">
+<button class="w-full bg-primary text-on-primary h-14 rounded-xl font-title-md text-title-md flex items-center justify-between px-md active:scale-95 transition-all shadow-lg hover:bg-primary-container">
+<span class="flex items-center gap-sm">
+                    Confirmer la commande
+                </span>
+<div class="flex items-center gap-xs">
+<div class="h-6 w-[1px] bg-white/20 mr-xs"></div>
+<span>2,200 DZD</span>
+</div>
+</button>
+<!-- Safe Area Inset for iOS -->
+<div class="h-2"></div>
+</div>
+</footer>
+<script>
+        let summaryExpanded = true;
+        const summaryContent = document.getElementById('summary-content');
+        const summaryIcon = document.getElementById('summary-icon');
+
+        function toggleSummary() {
+            summaryExpanded = !summaryExpanded;
+            if (summaryExpanded) {
+                summaryContent.style.display = 'block';
+                summaryIcon.style.transform = 'rotate(0deg)';
+            } else {
+                summaryContent.style.display = 'none';
+                summaryIcon.style.transform = 'rotate(-90deg)';
+            }
+        }
+
+        // Ripple Effect Implementation for Buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const x = e.clientX - e.target.offsetLeft;
+                const y = e.clientY - e.target.offsetTop;
+                
+                const ripples = document.createElement('span');
+                ripples.style.left = x + 'px';
+                ripples.style.top = y + 'px';
+                this.appendChild(ripples);
+                
+                setTimeout(() => {
+                    ripples.remove();
+                }, 1000);
+            });
+        });
+    </script>
+</body></html>

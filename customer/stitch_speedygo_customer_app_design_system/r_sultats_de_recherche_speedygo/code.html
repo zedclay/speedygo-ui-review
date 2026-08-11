@@ -1,0 +1,293 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>SpeedyGo - Résultats de recherche</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f9f9ff",
+                    "surface-bright": "#f9f9ff",
+                    "secondary": "#4658ac",
+                    "surface-variant": "#d9e2fc",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-container": "#24388b",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "surface-container-low": "#f1f3ff",
+                    "on-primary-fixed": "#001946",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-primary-container": "#c7d5ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "tertiary-container": "#516400",
+                    "primary": "#0a4096",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#d9e2fc",
+                    "primary-fixed": "#d9e2ff",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "surface-container-high": "#e1e8ff",
+                    "surface": "#f9f9ff",
+                    "surface-container": "#e9edff",
+                    "on-secondary-fixed": "#001257",
+                    "outline-variant": "#c3c6d4",
+                    "secondary-container": "#94a6ff",
+                    "on-tertiary-container": "#c7e16d",
+                    "surface-tint": "#315bb1",
+                    "on-surface-variant": "#434652",
+                    "secondary-fixed": "#dde1ff",
+                    "on-background": "#121b2e",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "inverse-primary": "#b1c5ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "inverse-surface": "#273044",
+                    "primary-container": "#2f59af",
+                    "on-surface": "#121b2e",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "tertiary": "#3c4b00",
+                    "surface-dim": "#d1daf4",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "outline": "#747783",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter-mobile": "12px",
+                    "base": "8px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "title-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9ff;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .active-tab::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 25%;
+            right: 25%;
+            height: 3px;
+            background-color: #0a4096;
+            border-radius: 3px 3px 0 0;
+        }
+        .order-card-gradient {
+            background: linear-gradient(135deg, #0a4096 0%, #2f59af 100%);
+        }
+        .custom-shadow {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- Screen Container (390x844 simulated) -->
+<div class="relative max-w-[390px] mx-auto min-h-screen bg-background pb-32">
+<!-- Search App Bar -->
+<header class="sticky top-0 z-50 bg-surface px-margin-mobile pt-4 pb-2 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex-1 flex items-center bg-surface-container-low rounded-xl px-4 h-12 border border-outline-variant/30 focus-within:border-primary transition-all">
+<span class="material-symbols-outlined text-outline mr-3" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full font-body-lg text-on-surface" placeholder="Rechercher..." type="text" value="poulet">
+<button class="text-outline hover:text-primary">
+<span class="material-symbols-outlined" data-icon="cancel">cancel</span>
+</button>
+</div>
+<button class="relative w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-xl hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="tune">tune</span>
+<span class="absolute -top-1 -right-1 w-5 h-5 bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] flex items-center justify-center rounded-full border-2 border-surface font-bold">2</span>
+</button>
+</div>
+<!-- Custom Tabs -->
+<div class="flex border-b border-outline-variant/20">
+<button class="flex-1 py-3 text-center relative active-tab font-title-md text-primary">
+                    Commerçants
+                </button>
+<button class="flex-1 py-3 text-center font-title-md text-on-surface-variant/60">
+                    Produits
+                </button>
+</div>
+</header>
+<!-- Results Summary & Sorting -->
+<section class="px-margin-mobile py-4 flex justify-between items-center">
+<h2 class="font-title-md text-on-surface">12 commerçants trouvés</h2>
+<button class="flex items-center gap-1 font-label-lg text-primary bg-primary-fixed/30 px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[18px]" data-icon="sort">sort</span>
+<span>Pertinence</span>
+</button>
+</section>
+<!-- Merchant List -->
+<main class="px-margin-mobile flex flex-col gap-4">
+<!-- Card 1: Dar El Bahia -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow border border-outline-variant/20 active:scale-[0.98] transition-transform duration-150">
+<div class="relative h-44 w-full">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A high-end restaurant facade and interior view of Dar El Bahia in Algeria, featuring traditional North African architectural elements blended with modern chic decor. The lighting is warm and inviting, showcasing a platter of golden-brown roasted chicken seasoned with local spices. The overall aesthetic is premium, clean, and professional, utilizing a palette of deep blues and vibrant greens to evoke a sense of quality and reliability." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCC-ww84_CE648bzjH-gG4irOQ3QKT-OD-T0SGbMtU4Jxsd5m2_Ho-EjjS9CO1COLSDUP-gEX7xl3JZ9tkKOBXaKaRAgdngajZUmIUt4ZSiSL0CnRdCwFM9dnBTXGFVOj-1sbreT8IqFefY9egdgd_7efExZRHj8EK04zDtVm9-dL1MpPoVxdcZ_GByQafyu-UDDYC2t26R4VCdPC_xK90nEUZF077ZJZv-Urr0V2xa9jNzh7QvVyvk')"></div>
+<div class="absolute top-3 left-3 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-lg font-label-lg shadow-sm">
+                        Livraison offerte
+                    </div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-primary shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-title-lg text-on-surface">Dar El Bahia</h3>
+<div class="flex items-center gap-1 bg-surface-container-high px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-on-surface">4.8</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-3">Poulet Rôti • Algérien • Gourmet</p>
+<div class="flex items-center gap-4 border-t border-outline-variant/20 pt-3">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-primary" data-icon="schedule">schedule</span>
+<span class="font-label-lg text-on-surface">25-35 min</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-primary" data-icon="delivery_dining">delivery_dining</span>
+<span class="font-label-lg text-on-surface">200 DZD</span>
+</div>
+<div class="ml-auto">
+<span class="font-label-sm text-tertiary-container bg-tertiary-fixed/30 px-2 py-0.5 rounded uppercase font-bold">Ouvert</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Le Poulet d'Or -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow border border-outline-variant/20 active:scale-[0.98] transition-transform duration-150">
+<div class="relative h-44 w-full">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Close-up professional food photography of a crispy golden fried chicken bucket from Le Poulet d'Or. The scene is bright and commercial-style, set against a clean wooden table in a modern fast-food setting in Algeria. Soft sunlight spills over the texture of the chicken, highlighting its crunch. The brand's energy is captured through sharp focus and a vibrant, warm color temperature." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-rhLE2O41n1eZk8fgimoOg8QY7u6IqgidsjQjYqbo8BOTTtjGvhYXsx5RYgbd8F6vpFXz8SwEewWqj6atQY4i6mxxDP4pYxHQj5lY71jGAcooHb_CqJ_q9rpOLUAqHPO6o9sOxlP1ZxynUE6qi2PLi24gXOsskEArclvmKMud7Vc0Px6VBKrL87N6FvUEkeGiHL-yGHbxUDk-vdU-nKwiBSHT6NlZeyLlR2dMtYFoj89wxrmTyH6E')"></div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-on-surface-variant shadow-md">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-title-lg text-on-surface">Le Poulet d'Or</h3>
+<div class="flex items-center gap-1 bg-surface-container-high px-2 py-0.5 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg text-on-surface">4.5</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-3">Fast Food • Poulet Frit • Snacks</p>
+<div class="flex items-center gap-4 border-t border-outline-variant/20 pt-3">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-primary" data-icon="schedule">schedule</span>
+<span class="font-label-lg text-on-surface">15-25 min</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[20px] text-primary" data-icon="delivery_dining">delivery_dining</span>
+<span class="font-label-lg text-on-surface">150 DZD</span>
+</div>
+<div class="ml-auto">
+<span class="font-label-sm text-tertiary-container bg-tertiary-fixed/30 px-2 py-0.5 rounded uppercase font-bold">Ouvert</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Rotisserie Bel Abbès (Implicit addition for scroll feel) -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow border border-outline-variant/20 opacity-80">
+<div class="relative h-44 w-full">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A traditional rotisserie grill with multiple chickens turning on a spit, glowing embers in the background. The atmosphere is rustic and authentic to a local Algerian street food scene in Sidi Bel Abbès. The image is rich with warm orange and yellow tones, creating a mouth-watering visual appeal while maintaining the high-speed utility feel of the SpeedyGo app." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeVlVSFZNl3korhqrCOSM6UIn-ptXD1z7GYRVhqPrk1LH5vUqVfrwARY09JsDWFZLxdDZmZ-VsS4-RjRjL8okyRgsZazJHVShvX9iZtaa-Hen04bUfsBCzhzT1l7L8w2ZOPz7SrAWBtcWIIaCxtwz11LcRol3ZZB3lDn3RvKT7iQ4QE0Crd_FpaAg7Ibc0rIkJaSSszBfF21JMY1yDWYlQnorrw0a3DZAIEBraXLPTHpE7TGs-t9dQ')"></div>
+</div>
+<div class="p-4">
+<h3 class="font-title-lg text-on-surface">Rotisserie Bel Abbès</h3>
+<p class="font-body-md text-on-surface-variant">Traditionnel • Grillades</p>
+</div>
+</div>
+</main>
+<!-- Persistent Active Order Card -->
+<div class="fixed bottom-6 left-margin-mobile right-margin-mobile z-[60]">
+<div class="order-card-gradient text-white p-4 rounded-2xl shadow-xl flex items-center justify-between group active:scale-95 transition-all cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center relative overflow-hidden">
+<span class="material-symbols-outlined text-[28px]" data-icon="moped">moped</span>
+<!-- Pulsing animation effect -->
+<div class="absolute inset-0 bg-white/10 animate-ping rounded-xl"></div>
+</div>
+<div>
+<p class="font-label-sm text-white/80 tracking-wide">#SG-260803-1842</p>
+<p class="font-title-md">Arrivée dans 12 min</p>
+</div>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+<script>
+        // Micro-interactions for tab switching (visual only)
+        const tabs = document.querySelectorAll('header div.flex button');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('active-tab', 'text-primary');
+                    t.classList.add('text-on-surface-variant/60');
+                });
+                tab.classList.add('active-tab', 'text-primary');
+                tab.classList.remove('text-on-surface-variant/60');
+            });
+        });
+
+        // Hover effects and haptics simulation
+        document.querySelectorAll('button, .order-card-gradient').forEach(el => {
+            el.addEventListener('touchstart', () => {
+                if (window.navigator.vibrate) window.navigator.vibrate(10);
+            });
+        });
+    </script>
+</body></html>

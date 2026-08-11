@@ -1,0 +1,297 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo - Confirmation de Commande</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Shared Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#c7e16d",
+                    "surface-dim": "#d1daf4",
+                    "surface-tint": "#315bb1",
+                    "surface-container-highest": "#d9e2fc",
+                    "on-primary-container": "#c7d5ff",
+                    "surface": "#f9f9ff",
+                    "outline-variant": "#c3c6d4",
+                    "inverse-primary": "#b1c5ff",
+                    "on-tertiary-fixed": "#171e00",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#d9e2ff",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-variant": "#d9e2fc",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#dde1ff",
+                    "on-background": "#121b2e",
+                    "surface-container-low": "#f1f3ff",
+                    "on-secondary-fixed": "#001257",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "secondary-container": "#94a6ff",
+                    "surface-container-high": "#e1e8ff",
+                    "primary-container": "#2f59af",
+                    "surface-container": "#e9edff",
+                    "tertiary-container": "#516400",
+                    "tertiary": "#3c4b00",
+                    "on-surface": "#121b2e",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#434652",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "inverse-surface": "#273044",
+                    "on-primary-fixed": "#001946",
+                    "secondary": "#4658ac",
+                    "outline": "#747783",
+                    "on-secondary-container": "#24388b",
+                    "tertiary-fixed": "#d3ee78",
+                    "background": "#f9f9ff",
+                    "surface-bright": "#f9f9ff",
+                    "primary": "#0a4096",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter-mobile": "12px",
+                    "xl": "32px",
+                    "md": "16px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "margin-mobile": "16px",
+                    "base": "8px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "500"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f9f9ff;
+            color: #121b2e;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .success-checkmark-pulse {
+            animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.2; }
+            100% { transform: scale(1); opacity: 0.5; }
+        }
+        .step-active-pulse {
+            animation: dot-pulse 1.5s ease-in-out infinite;
+        }
+        @keyframes dot-pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.3); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen max-w-[390px] mx-auto bg-background">
+<!-- Top App Bar (From Shared Components) -->
+<header class="fixed top-0 w-full z-50 bg-surface shadow-sm h-16 flex items-center justify-between px-margin-mobile">
+<button aria-label="Retour" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-bold text-primary text-headline-lg-mobile font-headline-lg-mobile">SpeedyGo</h1>
+<button aria-label="Aide" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors active:scale-95">
+<span class="material-symbols-outlined text-primary" data-icon="help">help</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-20 pb-8 px-margin-mobile flex flex-col items-center">
+<!-- 1. Success Header -->
+<section class="flex flex-col items-center text-center mt-4 mb-8">
+<div class="relative mb-6">
+<div class="absolute inset-0 bg-tertiary-fixed rounded-full success-checkmark-pulse"></div>
+<div class="relative w-20 h-20 bg-tertiary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary text-4xl" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2">Commande confirmée !</h2>
+<p class="font-body-md text-body-md text-outline mb-1">Référence: <span class="font-bold text-on-surface">#SG-260803-1842</span></p>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-full">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim step-active-pulse"></span>
+<p class="font-label-md text-label-md text-on-surface-variant">En attente de confirmation du marchand</p>
+</div>
+</section>
+<!-- 2. Order Summary Card -->
+<section class="w-full bg-surface-container-lowest rounded-xl border border-outline-variant p-md shadow-[0_2px_8px_rgba(0,0,0,0.04)] mb-lg">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Dar El Bahia</h3>
+<p class="font-body-md text-body-md text-outline">Restaurant traditionnel</p>
+</div>
+<div class="text-right">
+<p class="font-title-md text-title-md text-primary">2 200 DZD</p>
+<p class="font-label-sm text-label-sm text-outline">Total payé</p>
+</div>
+</div>
+<hr class="border-outline-variant opacity-30 mb-4">
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-xl" data-icon="payments">payments</span>
+<div class="flex-grow">
+<p class="font-label-sm text-label-sm text-outline">Mode de paiement</p>
+<p class="font-body-md text-body-md text-on-surface">Paiement à la livraison</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-xl" data-icon="home">home</span>
+<div class="flex-grow">
+<p class="font-label-sm text-label-sm text-outline">Adresse de livraison</p>
+<p class="font-body-md text-body-md text-on-surface">Domicile (Sidi Djillali)</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-xl" data-icon="schedule">schedule</span>
+<div class="flex-grow">
+<p class="font-label-sm text-label-sm text-outline">Heure d'arrivée estimée</p>
+<p class="font-body-md text-body-md text-on-surface">25 – 35 min</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. 'What Happens Next' Timeline -->
+<section class="w-full mb-auto">
+<h3 class="font-title-md text-title-md text-on-surface mb-md">Prochaines étapes</h3>
+<div class="space-y-0">
+<!-- Step 1: Completed -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-tertiary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-on-tertiary text-xs" data-icon="check">check</span>
+</div>
+<div class="w-0.5 h-10 bg-tertiary"></div>
+</div>
+<div class="pb-6">
+<p class="font-title-md text-title-md text-tertiary">Commande envoyée</p>
+<p class="font-label-md text-label-md text-outline">Votre commande est arrivée au restaurant</p>
+</div>
+</div>
+<!-- Step 2: Active -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary-container border-4 border-surface flex items-center justify-center z-10">
+<div class="w-2 h-2 rounded-full bg-on-primary-container step-active-pulse"></div>
+</div>
+<div class="w-0.5 h-10 bg-outline-variant"></div>
+</div>
+<div class="pb-6">
+<p class="font-title-md text-title-md text-on-surface">Confirmation du marchand</p>
+<p class="font-label-md text-label-md text-outline">Le restaurant valide votre panier</p>
+</div>
+</div>
+<!-- Step 3: Upcoming -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-outline-variant border-4 border-surface z-10"></div>
+<div class="w-0.5 h-10 bg-outline-variant"></div>
+</div>
+<div class="pb-6">
+<p class="font-title-md text-title-md text-outline">Préparation</p>
+<p class="font-label-md text-label-md text-outline">Votre repas est en cours de cuisson</p>
+</div>
+</div>
+<!-- Step 4: Final -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-outline-variant border-4 border-surface z-10"></div>
+</div>
+<div class="pb-2">
+<p class="font-title-md text-title-md text-outline">Livraison en cours</p>
+<p class="font-label-md text-label-md text-outline">Un coursier récupère votre commande</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4 & 5. Actions -->
+<footer class="w-full mt-lg space-y-3">
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl font-title-md text-title-md flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+                Suivre la commande
+            </button>
+<button class="w-full h-12 bg-transparent text-primary rounded-xl font-title-md text-title-md flex items-center justify-center border border-primary active:scale-95 transition-all">
+                Retour à l'accueil
+            </button>
+</footer>
+</main>
+<!-- Contextual Information (Bottom Sheet Peak Effect) -->
+<div class="bg-surface-container-high px-margin-mobile py-4 mt-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A close-up high-quality portrait of a professional female customer service representative with a friendly smile, wearing a modern blue headset, against a blurred high-end corporate office background. The lighting is soft and professional, emphasizing trust and reliability. The visual style is clean and corporate, matching the SpeedyGo brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs07g9VA-nrBNuH_ChdBGK_CWLzcu6b54DzoQdCpaLnZywDuNW_r5MAS0MBAmM4F_jHh224faNuETtWFJP5CQqNBglaovUqFBmhBjekkZ395Jwc8TB9YrdJ4_5DKXAFsWDvLse82etHRtaq5qDpWD8Q04lyTtWYyABqy_heehbh_lDVtRBdYxTEN85yye2UBRwZWkZvvvMEpwybOC8W6WjGOb9N6FoXhd74n7ftCIGgjXz-bts9blk">
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Besoin d'aide, Amel ?</p>
+<p class="font-label-sm text-label-sm text-primary underline">Contacter le support client</p>
+</div>
+<button class="ml-auto bg-surface-container-lowest p-2 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="chat">chat</span>
+</button>
+</div>
+</div>
+<!-- Script for simple interaction states -->
+<script>
+        // Simple haptic feedback simulation
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (window.navigator.vibrate) {
+                    window.navigator.vibrate(10);
+                }
+            });
+        });
+
+        // Toggle help functionality (example)
+        const helpBtn = document.querySelector('header button[aria-label="Aide"]');
+        helpBtn.addEventListener('click', () => {
+            alert("Besoin d'aide ? Notre support client est disponible 24/7 au +213 (0) 555 000 000");
+        });
+    </script>
+</body></html>

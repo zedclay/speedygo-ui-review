@@ -1,0 +1,319 @@
+<!DOCTYPE html><html dir="ltr" lang="fr" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant - Dar El Benna</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#e9edff",
+                    "surface-dim": "#d1daf4",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-tint": "#315bb1",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#c3c6d4",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#171e00",
+                    "primary-container": "#2f59af",
+                    "primary": "#0a4096",
+                    "on-background": "#121b2e",
+                    "tertiary-container": "#516400",
+                    "surface-variant": "#d9e2fc",
+                    "secondary-container": "#94a6ff",
+                    "on-secondary-fixed": "#001257",
+                    "secondary-fixed-dim": "#b9c3ff",
+                    "on-secondary-container": "#24388b",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#c7e16d",
+                    "tertiary": "#3c4b00",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#d9e2ff",
+                    "tertiary-fixed-dim": "#b7d15f",
+                    "on-secondary-fixed-variant": "#2d3f93",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#d9e2fc",
+                    "surface-container-high": "#e1e8ff",
+                    "inverse-surface": "#273044",
+                    "secondary": "#4658ac",
+                    "surface": "#f9f9ff",
+                    "outline": "#747783",
+                    "surface-bright": "#f9f9ff",
+                    "background": "#f9f9ff",
+                    "on-primary-fixed-variant": "#0e4298",
+                    "surface-container-low": "#f1f3ff",
+                    "on-surface": "#121b2e",
+                    "on-primary-container": "#c7d5ff",
+                    "on-tertiary-fixed-variant": "#3d4c00",
+                    "secondary-fixed": "#dde1ff",
+                    "tertiary-fixed": "#d3ee78",
+                    "on-surface-variant": "#434652",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#b1c5ff",
+                    "on-primary-fixed": "#001946",
+                    "inverse-primary": "#b1c5ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "4px",
+                    "gutter": "16px",
+                    "base": "8px",
+                    "inset-square": "16px",
+                    "stack-md": "12px",
+                    "stack-lg": "24px",
+                    "margin-horizontal": "16px",
+                    "inset-squish": "12px 16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "title-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "number-xl": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "number-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body {
+            background-color: #f9f9ff;
+            color: #121b2e;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky bg-surface dark:bg-surface-dim shadow-sm z-50 flex justify-between items-center px-margin-horizontal h-14">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="speed">speed</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">Dar El Benna</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5 px-2.5 py-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-full">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-md text-label-md">Ouvert</span>
+</div>
+<button class="relative active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full"></span>
+</button>
+</div>
+</header>
+<main class="flex flex-col gap-stack-lg p-margin-horizontal mt-2">
+<!-- Priority Alert Area -->
+<div class="bg-primary-container text-on-primary-container p-4 rounded-xl flex items-center gap-3 shadow-sm">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+<div class="flex-1"><p class="font-title-md text-title-md leading-tight">Vérification à finaliser</p>
+<p class="font-body-md text-body-md opacity-90">Complétez votre dossier pour conserver l’accès complet à votre espace marchand.</p></div>
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- KPI Strip -->
+<section>
+<div class="grid grid-cols-3 gap-3">
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col">
+<span class="text-on-surface-variant font-label-md text-label-md mb-1">Ventes</span>
+<span class="text-primary font-title-lg text-title-lg">42.3k <small class="text-[10px]">DZD</small></span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col">
+<span class="text-on-surface-variant font-label-md text-label-md mb-1">Commandes</span>
+<span class="text-primary font-title-lg text-title-lg">18</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col">
+<span class="text-on-surface-variant font-label-md text-label-md mb-1">Temps moyen</span>
+<span class="text-primary font-title-lg text-title-lg">23<small class="text-[10px]">min</small></span>
+</div>
+</div>
+</section>
+<!-- Order Queue Summary -->
+<section>
+<div class="flex gap-2 hide-scrollbar pb-2 justify-between">
+<button class="flex-shrink-0 flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-4 py-3 min-w-[84px] shadow-md transition-all active:scale-95">
+<span class="font-headline-md text-headline-md font-bold">2</span>
+<span class="font-label-md text-label-md">Nouveaux</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center bg-surface-container-high text-on-surface-variant rounded-xl px-4 py-3 min-w-[84px] border border-outline-variant/30 transition-all active:scale-95">
+<span class="font-headline-md text-headline-md font-bold">3</span>
+<span class="font-label-md text-label-md">En prép.</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center bg-surface-container-high text-on-surface-variant rounded-xl px-4 py-3 min-w-[84px] border border-outline-variant/30 transition-all active:scale-95">
+<span class="font-headline-md text-headline-md font-bold">1</span>
+<span class="font-label-md text-label-md">Prêts</span>
+</button>
+<button class="flex-shrink-0 flex flex-col items-center justify-center bg-surface-container-high text-on-surface-variant rounded-xl px-4 py-3 min-w-[84px] border border-outline-variant/30 transition-all active:scale-95">
+<span class="font-headline-md text-headline-md font-bold">0</span>
+<span class="font-label-md text-label-md">Livreur</span>
+</button>
+</div>
+</section>
+<!-- Active Orders Section -->
+<section class="flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<h2 class="font-title-lg text-title-lg text-on-surface">Commandes Actives</h2>
+<span class="text-on-surface-variant font-label-md text-label-md">Dernière synchro : Il y a 1 min</span>
+</div>
+<!-- Order Card 1 (Priority) -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant shadow-[0_4px_12px_rgba(0,0,0,0.05)] relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1.5 h-full bg-primary"></div>
+<div class="flex justify-between items-start mb-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-title-md text-title-md text-primary">#SG-260803-1842</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md rounded border border-tertiary/20">Nouveau</span>
+</div>
+<p class="font-body-lg text-body-lg font-bold">Sara Belkacem</p>
+</div>
+<div class="text-right"><p class="font-title-lg text-title-lg font-bold">2.250 DZD</p>
+<p class="font-label-md text-label-md text-error flex flex-col items-end">
+    <span class="font-bold">À accepter</span>
+    <span class="flex items-center gap-1">
+        <span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span>
+        2:34 restantes
+    </span>
+</p></div>
+</div>
+<div class="flex flex-col gap-2 mb-4">
+<div class="flex justify-between text-on-surface-variant font-body-md text-body-md">
+<span class="">3 Articles</span>
+<span class="">Couscous Royal (x2), Lben</span>
+</div>
+</div>
+<button class="w-full h-12 flex items-center justify-center bg-primary text-on-primary font-label-lg text-label-lg rounded-lg shadow-sm active:scale-95 transition-transform">Traiter la commande</button>
+</div>
+<!-- Order Card 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant shadow-[0_4px_12px_rgba(0,0,0,0.05)] opacity-80">
+<div class="flex justify-between items-start mb-3">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-title-md text-title-md text-on-surface-variant">#SG-260803-1841</span>
+<span class="px-2 py-0.5 bg-surface-container-high text-on-surface-variant font-label-md text-label-md rounded">Prête</span>
+</div>
+<p class="font-body-lg text-body-lg font-bold">Mohamed Rezki</p>
+</div>
+<div class="text-right">
+<p class="font-title-lg text-title-lg font-bold text-on-surface-variant">1.400 DZD</p>
+<p class="font-label-md text-label-md text-on-surface-variant flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="timer">timer</span>
+                            Depuis 8 min
+                        </p>
+</div>
+</div>
+<button class="w-full h-10 flex items-center justify-center bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg rounded-lg">
+                    Prête pour retrait
+                </button>
+</div>
+</section>
+<!-- Insights / Mini Charts placeholder area -->
+<section class="mb-4">
+<div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/30 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<p class="font-title-md text-title-md">Bonne journée !</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Vos ventes ont augmenté de 12%.</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="arrow_forward_ios">arrow_forward_ios</span>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface dark:bg-surface-container-lowest shadow-[0_-2px_8px_rgba(0,0,0,0.04)] border-t border-outline-variant/30"><!-- Accueil (Active) -->
+<a class="flex flex-1 flex-col items-center justify-center text-primary py-1 active:scale-90 transition-all duration-200" href="#">
+  <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+  <span class="font-label-md text-label-md font-bold">Accueil</span>
+</a>
+<!-- Commandes -->
+<a class="flex flex-1 flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 active:scale-90 transition-all duration-200" href="#">
+  <span class="material-symbols-outlined">receipt_long</span>
+  <span class="font-label-md text-label-md">Commandes</span>
+</a>
+<!-- Catalogue -->
+<a class="flex flex-1 flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 active:scale-90 transition-all duration-200" href="#">
+  <span class="material-symbols-outlined">inventory_2</span>
+  <span class="font-label-md text-label-md">Catalogue</span>
+</a>
+<!-- Rapports -->
+<a class="flex flex-1 flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 active:scale-90 transition-all duration-200" href="#">
+  <span class="material-symbols-outlined">bar_chart</span>
+  <span class="font-label-md text-label-md">Rapports</span>
+</a>
+<!-- Profil -->
+<a class="flex flex-1 flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant py-1 active:scale-90 transition-all duration-200" href="#">
+  <span class="material-symbols-outlined">person</span>
+  <span class="font-label-md text-label-md">Profil</span>
+</a></nav>
+<script>
+        // Simple micro-interaction for the alert area closure or sync simulation
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log("Merchant Dashboard Initialized for Dar El Benna");
+            
+            // Pulse effect for priority orders could be added here
+            const syncLabel = document.querySelector('.text-on-surface-variant.font-label-md');
+            setInterval(() => {
+                const now = new Date();
+                const time = now.getHours() + ":" + now.getMinutes().toString().padStart(2, '0');
+                // Just a visual cue it's "live"
+            }, 60000);
+        });
+    </script>
+
+
+
+
+
+
+</body></html>

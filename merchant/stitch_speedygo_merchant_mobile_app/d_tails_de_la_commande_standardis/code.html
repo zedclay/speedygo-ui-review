@@ -1,0 +1,298 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<title>SpeedyGo Merchant - Détails de la Commande</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "tertiary": "#3c4b00",
+                        "surface": "#f9f9ff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "secondary": "#4658ac",
+                        "primary": "#0a4096",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f1f3ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-variant": "#d9e2fc",
+                        "background": "#f9f9ff",
+                        "secondary-fixed": "#dde1ff",
+                        "surface-bright": "#f9f9ff",
+                        "primary-container": "#2f59af",
+                        "on-secondary-fixed": "#001257",
+                        "inverse-primary": "#b1c5ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-dim": "#d1daf4",
+                        "surface-container-high": "#e1e8ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "secondary-container": "#94a6ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#d3ee78",
+                        "on-primary-container": "#c7d5ff",
+                        "on-surface-variant": "#434652",
+                        "outline-variant": "#c3c6d4",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#121b2e",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-secondary-container": "#24388b",
+                        "inverse-surface": "#273044",
+                        "surface-container": "#e9edff",
+                        "on-background": "#121b2e",
+                        "outline": "#747783",
+                        "tertiary-container": "#516400",
+                        "surface-container-highest": "#d9e2fc",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-tint": "#315bb1",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-primary-fixed": "#001946"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "24px",
+                        "stack-sm": "4px",
+                        "gutter": "16px",
+                        "stack-md": "12px",
+                        "inset-squish": "12px 16px",
+                        "inset-square": "16px",
+                        "margin-horizontal": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "title-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "number-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.5px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-safe">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-margin-horizontal h-14 bg-surface shadow-sm">
+<button aria-label="Retour" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors duration-200 active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-title-md text-title-md font-semibold text-primary truncate px-4">Détails de la commande</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Canvas -->
+<main class="pt-20 px-margin-horizontal pb-24 max-w-lg mx-auto flex flex-col gap-stack-lg"><div class="mb-1"><p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Référence: #SG-260803-1842</p></div>
+<!-- Status Header -->
+<section class="flex items-center justify-between bg-surface-container-lowest p-inset-square rounded-xl border border-outline-variant shadow-sm">
+<div>
+<h2 class="font-title-md text-title-md text-on-surface mb-1">Statut actuel</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Livrée le 26 Août, 18:42</p>
+</div>
+<div class="inline-flex items-center gap-2 bg-tertiary-fixed-dim/20 border border-tertiary-fixed-dim px-3 py-1.5 rounded-lg text-tertiary font-label-lg text-label-lg">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+                Livré
+            </div>
+</section>
+<!-- Timeline Section -->
+<section class="bg-surface-container-lowest p-inset-square rounded-xl border border-outline-variant shadow-sm">
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+                Historique de la commande
+            </h3>
+<div class="relative pl-6 space-y-6 before:absolute before:inset-y-2 before:left-[11px] before:w-px before:bg-outline-variant">
+<div class="relative">
+<div class="absolute -left-6 w-3 h-3 rounded-full bg-tertiary border-2 border-surface-container-lowest mt-1.5"></div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Livrée</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Client a reçu la commande</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">18:42</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 w-3 h-3 rounded-full bg-outline border-2 border-surface-container-lowest mt-1.5"></div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Récupérée</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Livreur en route vers le client</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">18:25</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 w-3 h-3 rounded-full bg-outline border-2 border-surface-container-lowest mt-1.5"></div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Préparée</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Prête pour la collecte</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">18:15</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-6 w-3 h-3 rounded-full bg-outline border-2 border-surface-container-lowest mt-1.5"></div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Acceptée</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Commande confirmée</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">17:50</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer & Items -->
+<section class="bg-surface-container-lowest p-inset-square rounded-xl border border-outline-variant shadow-sm">
+<div class="flex items-center gap-3 mb-stack-md pb-stack-md border-b border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold font-title-md text-title-md">
+                    SB
+                </div>
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Sara Belkacem</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Client</p>
+</div>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-surface mb-3 uppercase tracking-wider text-on-surface-variant">4 Articles</h4>
+<ul class="space-y-4">
+<li class="flex justify-between items-start">
+<div class="flex gap-3">
+<span class="font-title-md text-title-md text-primary mt-0.5">1x</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Couscous Royal</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Viande d'agneau, Merguez</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">1,200 DZD</span>
+</li>
+<li class="flex justify-between items-start">
+<div class="flex gap-3">
+<span class="font-title-md text-title-md text-primary mt-0.5">1x</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Chorba Frik</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">600 DZD</span>
+</li>
+<li class="flex justify-between items-start">
+<div class="flex gap-3">
+<span class="font-title-md text-title-md text-primary mt-0.5">1x</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Pain Traditionnel</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">150 DZD</span>
+</li>
+<li class="flex justify-between items-start">
+<div class="flex gap-3">
+<span class="font-title-md text-title-md text-primary mt-0.5">2x</span>
+<div>
+<p class="font-title-md text-title-md text-on-surface">Selecto (33cl)</p>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface">300 DZD</span>
+</li>
+</ul>
+<!-- Client Note -->
+<div class="mt-4 p-3 bg-error-container/20 border border-error-container rounded-lg flex gap-2">
+<span class="material-symbols-outlined text-error text-[20px]">info</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface mb-0.5">Note du client</p>
+<p class="font-body-md text-body-md text-on-surface-variant">"Sans piment s'il vous plait."</p>
+</div>
+</div>
+</section>
+<!-- Driver Card -->
+<section class="bg-surface-container-lowest p-inset-square rounded-xl border border-outline-variant shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="A professional headshot of a delivery driver wearing a branded cap, set against a clean modern light-mode background. The lighting is soft and flattering, typical of a professional corporate profile photo. The color palette features neutral grays and a touch of primary blue on the uniform. The mood is reliable and friendly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtWplIggNGHUUKHMTgQnHN8tfMVdebwdNmleUvCc_CYZ9BHbCny45RayEzerN_sn5qxvnIpgIitrFG8HcVSXZBknoaXf0OL1GhMWHXJyOmGQ8HXYysRIWa6yG62wdrXer6jsITN08CWrA4Rt58jBW0AAQw3O2kXVqaHRXEkcWx5Ffg27VH8KIrUcIepk5sTyI1uUshATlxA86slHZi_3O2iLV6gQ7MAMhktjB88hBjk1_C3giFf3vN">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Yacine Mansouri</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">two_wheeler</span>
+                        Scooter • 16-12345
+                    </p>
+</div>
+</div>
+<div class="bg-surface-container-low px-3 py-1 rounded-full border border-outline-variant">
+<span class="font-label-md text-label-md text-on-surface-variant">Livreur</span>
+</div>
+</section>
+<!-- Payment Summary -->
+<section class="bg-surface-container-lowest p-inset-square rounded-xl border border-outline-variant shadow-sm">
+<h3 class="font-title-md text-title-md text-on-surface mb-stack-md">Résumé financier</h3>
+<div class="space-y-2 mb-4">
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">Sous-total articles</span>
+<span class="font-body-md text-body-md text-on-surface">2,250 DZD</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">Frais de livraison (Pris en charge)</span>
+<span class="font-body-md text-body-md text-on-surface">0 DZD</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant mb-4">
+<span class="font-title-lg text-title-lg text-on-surface">Total encaissé</span>
+<span class="font-title-lg text-title-lg text-primary">2,250 DZD</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-high p-3 rounded-lg">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">payments</span>
+<span class="font-label-lg text-label-lg text-on-surface">Méthode: Espèces (COD)</span>
+</div>
+</section>
+</main>
+<!-- Bottom Action Bar (Contextual FAB equivalent for details) -->
+<div class="fixed bottom-0 left-0 w-full p-inset-square bg-surface border-t border-outline-variant shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] z-50 flex flex-col gap-2 md:flex-row md:justify-end">
+<button class="w-full md:w-auto px-6 py-3 border border-outline-variant text-primary font-label-lg text-label-lg rounded-lg hover:bg-surface-container-low transition-colors text-center bg-surface-container-lowest">
+            Voir le reçu
+        </button>
+<button class="w-full md:w-auto px-6 py-3 bg-primary text-on-primary font-label-lg text-label-lg rounded-lg hover:bg-primary-container transition-colors flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+            Contacter le support
+        </button>
+</div>
+
+
+</body></html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html><html class="light" dir="ltr" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Historique des commandes - SpeedyGo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d9e2fc",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface": "#f9f9ff",
+                        "background": "#f9f9ff",
+                        "surface-container-high": "#e1e8ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "outline-variant": "#c3c6d4",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#001257",
+                        "surface-container-highest": "#d9e2fc",
+                        "secondary-fixed": "#dde1ff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#516400",
+                        "inverse-surface": "#273044",
+                        "on-surface-variant": "#434652",
+                        "on-tertiary-fixed": "#171e00",
+                        "primary-fixed": "#d9e2ff",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "on-primary-fixed": "#001946",
+                        "secondary-container": "#94a6ff",
+                        "on-surface": "#121b2e",
+                        "inverse-primary": "#b1c5ff",
+                        "primary-container": "#2f59af",
+                        "secondary": "#4658ac",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#315bb1",
+                        "surface-bright": "#f9f9ff",
+                        "error-container": "#ffdad6",
+                        "outline": "#747783",
+                        "on-secondary-container": "#24388b",
+                        "tertiary-fixed": "#d3ee78",
+                        "primary": "#0a4096",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-primary-container": "#c7d5ff",
+                        "on-background": "#121b2e",
+                        "tertiary": "#3c4b00",
+                        "surface-dim": "#d1daf4",
+                        "surface-container-low": "#f1f3ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "on-error": "#ffffff",
+                        "surface-container": "#e9edff",
+                        "error": "#ba1a1a",
+                        "success": "#16a34a",
+                        "warning": "#eab308"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "8px",
+                        "lg": "12px",
+                        "xl": "16px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "stack-sm": "4px",
+                        "stack-md": "12px",
+                        "gutter": "16px",
+                        "inset-square": "16px",
+                        "inset-squish": "12px 16px",
+                        "stack-lg": "24px",
+                        "margin-horizontal": "16px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<div class="relative flex min-h-screen w-full flex-col bg-surface overflow-x-hidden">
+<!-- TopAppBar (Shared Component Integration) -->
+<div class="sticky top-0 z-50 bg-surface shadow-sm">
+<div class="flex items-center justify-between h-[64px] px-4 border-b border-outline-variant/20 bg-white"><div class="flex flex-col"><span class="text-[22px] font-bold text-[#172033] leading-tight">Commandes</span><div class="flex items-center gap-1.5"><span class="text-[12px] text-on-surface-variant font-medium">Dar El Bahia • </span><div class="flex items-center gap-1"><div class="size-2 bg-tertiary-fixed-dim rounded-full"></div><span class="text-[12px] text-on-surface-variant font-medium">Ouvert</span></div></div></div><div class="flex items-center"><button class="relative flex items-center justify-center w-11 h-11 rounded-full hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-on-surface">notifications</span><div class="absolute top-2.5 right-2.5 size-2 bg-error rounded-full border border-white"></div></button></div></div>
+<!-- Tabs Navigation -->
+<div class="px-4 pb-1 mt-2">
+<div class="flex h-9 w-full items-center justify-center rounded-lg bg-surface-container p-1">
+<button class="flex h-full flex-1 items-center justify-center rounded-md text-on-surface-variant text-xs font-medium hover:text-primary transition-colors" onclick="window.location.href='{{DATA:SCREEN:SCREEN_72}}'">
+      En cours
+    </button>
+<button class="flex h-full flex-1 items-center justify-center rounded-md bg-primary text-white text-xs font-semibold shadow-sm transition-all">
+      Historique
+    </button>
+</div>
+</div>
+<!-- Search & Filters -->
+<div class="px-4 py-2 space-y-3">
+<div class="flex overflow-x-auto gap-2 pb-2 scrollbar-hide"><button class="px-4 py-1.5 rounded-full bg-primary text-on-primary font-label-md whitespace-nowrap text-xs font-semibold">Tout</button><button class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-outline-variant text-on-surface-variant font-label-md whitespace-nowrap hover:bg-surface-variant text-xs font-medium">Livré</button><button class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-outline-variant text-on-surface-variant font-label-md whitespace-nowrap hover:bg-surface-variant text-xs font-medium">Annulé</button><button class="px-4 py-1.5 rounded-full bg-surface-container-highest border border-outline-variant text-on-surface-variant font-label-md whitespace-nowrap hover:bg-surface-variant text-xs font-medium">Échoué</button></div><div class="flex w-full items-stretch rounded-xl h-12 bg-surface-container-highest">
+<div class="text-on-surface-variant flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full border-none bg-transparent focus:ring-0 text-on-surface placeholder:text-on-surface-variant px-4 text-sm outline-none" placeholder="Rechercher une commande...">
+</div>
+
+</div>
+</div>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-4 py-2 space-y-4">
+<!-- Section: Aujourd'hui -->
+<section>
+<h2 class="text-xs text-on-surface-variant mb-2 uppercase tracking-wide font-semibold">Aujourd'hui</h2>
+<div class="space-y-3">
+<!-- Order Card: Livré -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 border border-outline-variant/30 relative overflow-hidden shadow-sm active:scale-[0.98] transition-transform cursor-pointer">
+<div class="absolute top-0 left-0 w-1 h-full bg-success"></div>
+<div class="flex justify-between items-start">
+<div>
+<div class="text-xs font-bold text-primary mb-1">#SG-260803-1842</div>
+<div class="text-sm text-on-surface-variant flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 13:30
+                            </div>
+</div>
+<div class="flex flex-col items-end">
+<div class="text-sm font-bold text-on-surface">2 250 DZD</div>
+<div class="text-[10px] text-outline">4 articles</div>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-success/10 border border-success/20 text-success text-[10px] font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Livré
+                        </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Hier -->
+<section>
+<h2 class="text-xs text-on-surface-variant mb-2 uppercase tracking-wide font-semibold mt-4">Hier</h2>
+<div class="space-y-3">
+<!-- Order Card: Annulé -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 border border-outline-variant/30 relative overflow-hidden opacity-75 shadow-sm active:scale-[0.98] transition-transform cursor-pointer">
+<div class="absolute top-0 left-0 w-1 h-full bg-error"></div>
+<div class="flex justify-between items-start">
+<div>
+<div class="text-xs font-bold text-on-surface mb-1">#SG-260802-1715</div>
+<div class="text-sm text-on-surface-variant flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span> Hier
+                            </div>
+</div>
+<div class="flex flex-col items-end">
+<div class="text-sm font-bold text-on-surface line-through text-outline">1 850 DZD</div>
+<div class="text-[10px] text-outline">2 articles</div>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-error/10 border border-error/20 text-error text-[10px] font-bold">
+<span class="material-symbols-outlined text-[14px]">cancel</span> Annulé
+                        </span>
+</div>
+</div>
+<!-- Order Card: Livré -->
+<div class="bg-white rounded-2xl p-4 flex flex-col gap-3 border border-outline-variant/30 relative overflow-hidden shadow-sm active:scale-[0.98] transition-transform cursor-pointer">
+<div class="absolute top-0 left-0 w-1 h-full bg-success"></div>
+<div class="flex justify-between items-start">
+<div>
+<div class="text-xs font-bold text-primary mb-1">#SG-260802-1540</div>
+<div class="text-sm text-on-surface-variant flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span> Hier
+                            </div>
+</div>
+<div class="flex flex-col items-end">
+<div class="text-sm font-bold text-on-surface">3 100 DZD</div>
+<div class="text-[10px] text-outline">5 articles</div>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-success/10 border border-success/20 text-success text-[10px] font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Livré
+                        </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Empty space for bottom nav -->
+<div class="h-20"></div>
+</main>
+<!-- BottomNavBar (Shared Component Logic Applied) -->
+<div class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-outline-variant/30 px-2 pb-safe pt-2"><div class="flex justify-around items-end max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 p-2 text-outline" href="#">
+<div class="flex h-6 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-[10px] font-medium leading-none">Accueil</p>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary relative" href="#">
+<div class="flex h-6 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+</div>
+<p class="text-[10px] font-semibold leading-none">Commandes</p>
+<div class="absolute top-1 right-2 size-2 bg-error rounded-full border-2 border-white"></div>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-outline" href="#">
+<div class="flex h-6 items-center justify-center">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<p class="text-[10px] font-medium leading-none">Catalogue</p>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-outline" href="#">
+<div class="flex h-6 items-center justify-center">
+<span class="material-symbols-outlined">bar_chart</span>
+</div>
+<p class="text-[10px] font-medium leading-none">Rapports</p>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-outline" href="#">
+<div class="flex h-6 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-[10px] font-medium leading-none">Profil</p>
+</a>
+</div></div>
+</div>
+
+
+</body></html>

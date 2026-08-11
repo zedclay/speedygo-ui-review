@@ -1,0 +1,245 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>SpeedyGo Merchant App - Variantes obligatoires</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#171e00",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#516400",
+                        "on-surface": "#121b2e",
+                        "surface-container-highest": "#d9e2fc",
+                        "primary": "#0a4096",
+                        "on-background": "#121b2e",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "tertiary-fixed": "#d3ee78",
+                        "secondary-fixed": "#dde1ff",
+                        "on-tertiary-container": "#c7e16d",
+                        "on-error": "#ffffff",
+                        "outline": "#747783",
+                        "surface-container-high": "#e1e8ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "surface-dim": "#d1daf4",
+                        "on-secondary-fixed": "#001257",
+                        "primary-fixed": "#d9e2ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "surface-tint": "#315bb1",
+                        "secondary-container": "#94a6ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "surface-variant": "#d9e2fc",
+                        "inverse-primary": "#b1c5ff",
+                        "primary-container": "#2f59af",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#273044",
+                        "secondary": "#4658ac",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "background": "#f9f9ff",
+                        "surface-container-low": "#f1f3ff",
+                        "inverse-on-surface": "#edf0ff",
+                        "on-primary-fixed": "#001946",
+                        "surface": "#f9f9ff",
+                        "on-surface-variant": "#434652",
+                        "on-secondary-container": "#24388b",
+                        "tertiary": "#3c4b00",
+                        "surface-container": "#e9edff",
+                        "outline-variant": "#c3c6d4",
+                        "on-primary-container": "#c7d5ff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "inset-square": "16px",
+                        "stack-sm": "4px",
+                        "base": "8px",
+                        "stack-md": "12px",
+                        "stack-lg": "24px",
+                        "margin-horizontal": "16px",
+                        "gutter": "16px",
+                        "inset-squish": "12px 16px"
+                    },
+                    fontFamily: {
+                        "label-md": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "number-xl": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.5px", fontWeight: "600" }],
+                        "title-lg": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }],
+                        "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.1px", fontWeight: "600" }],
+                        "number-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "title-md": ["16px", { lineHeight: "24px", fontWeight: "600" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface flex items-center justify-between px-margin-horizontal h-14 w-full sticky top-0 z-40 border-b border-surface-variant">
+<button aria-label="Retour" class="w-12 h-12 flex items-center justify-center text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high transition-colors rounded-full active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-title-lg text-title-lg font-bold text-primary dark:text-primary-fixed truncate px-4 flex-1 text-center">Variantes obligatoires</h1>
+<button aria-label="Aide" class="w-12 h-12 flex items-center justify-center text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high transition-colors rounded-full active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto pb-32">
+<div class="px-margin-horizontal py-stack-lg max-w-2xl mx-auto flex flex-col gap-stack-lg">
+<!-- Context Header -->
+<div class="flex flex-col gap-stack-sm">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Couscous Royal</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Configurez les options requises avant l'ajout au panier.</p>
+</div>
+<!-- Info Banner -->
+<div class="bg-surface-container-low border border-surface-variant rounded-lg p-inset-squish flex items-start gap-stack-md">
+<span class="material-symbols-outlined text-primary mt-0.5" data-icon="info">info</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Les variantes obligatoires demandent au client de choisir une option avant d’ajouter le produit au panier.</p>
+</div>
+<!-- Variants List -->
+<div class="flex flex-col gap-stack-lg">
+<!-- Group Card 1: Taille -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden">
+<div class="p-inset-square border-b border-surface-variant flex items-center justify-between bg-surface-bright">
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-outline cursor-grab hover:text-on-surface" data-icon="drag_indicator">drag_indicator</span>
+<div class="flex flex-col">
+<h2 class="font-title-md text-title-md text-on-surface">Portion / الحصة</h2>
+<span class="font-label-md text-label-md text-on-surface-variant">Sélection unique</span>
+</div>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 rounded font-label-md text-[10px] uppercase tracking-wide border border-tertiary-fixed-dim">OBLIGATOIRE</div>
+</div>
+<div class="p-inset-square flex flex-col gap-stack-md bg-surface-container-lowest">
+<!-- Choice 1 -->
+<div class="flex items-center justify-between p-stack-md border border-surface-variant rounded-lg hover:border-primary-fixed-dim transition-colors cursor-pointer group">
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="drag_handle">drag_handle</span>
+<span class="font-body-md text-body-md font-medium">Individuel / فردي</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-2 py-1 rounded">+0 DZD</span>
+<button class="text-outline hover:text-error transition-colors p-1 rounded-full hover:bg-error-container/50">
+<span class="material-symbols-outlined text-xl" data-icon="close">close</span>
+</button>
+</div>
+</div>
+<!-- Choice 2 -->
+<div class="flex items-center justify-between p-stack-md border border-surface-variant rounded-lg hover:border-primary-fixed-dim transition-colors cursor-pointer group">
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="drag_handle">drag_handle</span>
+<span class="font-body-md text-body-md font-medium">Familial / عائلي</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-2 py-1 rounded">+700 DZD</span>
+<button class="text-outline hover:text-error transition-colors p-1 rounded-full hover:bg-error-container/50">
+<span class="material-symbols-outlined text-xl" data-icon="close">close</span>
+</button>
+</div>
+</div>
+<button class="flex items-center gap-base text-primary font-label-lg text-label-lg mt-stack-sm hover:text-primary-container transition-colors self-start p-2 -ml-2 rounded-lg hover:bg-primary/5">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                            Ajouter un choix
+                        </button>
+</div>
+</div>
+<!-- Group Card 2: Nouveau Groupe -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden">
+<div class="p-inset-square border-b border-surface-variant flex items-center justify-between bg-surface-bright">
+<div class="flex items-center gap-stack-md">
+<span class="material-symbols-outlined text-outline-variant" data-icon="drag_indicator">drag_indicator</span>
+<h2 class="font-title-md text-title-md text-on-surface-variant italic">Nouveau groupe</h2>
+</div>
+<button class="text-outline hover:text-error transition-colors p-1 rounded-full hover:bg-error-container/50">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="p-inset-square flex flex-col gap-stack-lg bg-surface-container-lowest">
+<div class="flex flex-col gap-stack-md">
+<div class="relative">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-stack-sm" for="group-name-fr">Nom du groupe (Français)</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="group-name-fr" placeholder="ex: Sauce" type="text">
+</div>
+<div class="relative" dir="rtl">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-stack-sm text-right" for="group-name-ar">اسم المجموعة (العربية)</label>
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow text-right" id="group-name-ar" placeholder="مثال: صلصة" type="text">
+</div>
+</div>
+<div class="flex items-center justify-between py-stack-sm border-t border-surface-variant pt-stack-lg">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Choix obligatoire</span>
+<span class="font-body-md text-[13px] text-on-surface-variant">Le client doit choisir une option.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value="">
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Add Group Button -->
+<button class="w-full py-4 border-2 border-dashed border-outline-variant text-on-surface-variant rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-base hover:bg-surface-container hover:border-outline hover:text-on-surface transition-all">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                    Ajouter un groupe de variantes
+                </button>
+</div>
+</div>
+</main>
+<!-- Sticky Footer Actions -->
+<div class="fixed bottom-0 left-0 right-0 bg-surface-container-lowest border-t border-surface-variant p-inset-square z-50 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<div class="max-w-2xl mx-auto flex flex-col sm:flex-row-reverse gap-stack-md">
+<button class="w-full sm:w-auto flex-1 bg-primary text-on-primary py-3 px-6 rounded-lg font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary-container transition-colors flex items-center justify-center gap-base h-12 shadow-sm">
+                Enregistrer les variantes
+            </button>
+<button class="w-full sm:w-auto flex-1 bg-transparent border border-primary text-primary py-3 px-6 rounded-lg font-label-lg text-label-lg hover:bg-primary/5 transition-colors flex items-center justify-center gap-base h-12">
+<span class="material-symbols-outlined text-xl" data-icon="preview">preview</span>
+                Aperçu client
+            </button>
+</div>
+</div>
+
+
+
+
+</body></html>

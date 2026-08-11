@@ -1,0 +1,234 @@
+<!DOCTYPE html><html class="light" lang="fr"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+<title>Détails du Ticket - SpeedyGo</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#b1c5ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#3c4b00",
+                        "surface-bright": "#faf8ff",
+                        "tertiary-fixed": "#d3ee78",
+                        "inverse-surface": "#2f3036",
+                        "on-primary-fixed": "#001946",
+                        "tertiary-fixed-dim": "#b7d15f",
+                        "surface-dim": "#dad9e1",
+                        "inverse-on-surface": "#f0f0f8",
+                        "surface-container-low": "#f3f3fb",
+                        "surface-container": "#eeedf5",
+                        "primary-container": "#2f59af",
+                        "background": "#faf8ff",
+                        "on-secondary-fixed": "#001257",
+                        "surface": "#faf8ff",
+                        "on-tertiary-fixed-variant": "#3d4c00",
+                        "on-secondary-container": "#24388b",
+                        "secondary": "#4658ac",
+                        "on-primary-fixed-variant": "#0e4298",
+                        "on-surface": "#1a1b21",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c3c6d4",
+                        "secondary-container": "#94a6ff",
+                        "on-background": "#1a1b21",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-secondary-fixed-variant": "#2d3f93",
+                        "surface-tint": "#315bb1",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "secondary-fixed-dim": "#b9c3ff",
+                        "surface-variant": "#e2e2ea",
+                        "secondary-fixed": "#dde1ff",
+                        "tertiary-container": "#516400",
+                        "surface-container-highest": "#e2e2ea",
+                        "on-tertiary-container": "#c7e16d",
+                        "surface-container-high": "#e8e7ef",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#c7d5ff",
+                        "outline": "#747783",
+                        "on-surface-variant": "#434652",
+                        "primary": "#0a4096",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#d9e2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "unit": "4px",
+                        "stack-sm": "8px",
+                        "gutter": "12px",
+                        "edge-margin": "16px",
+                        "touch-target": "48px",
+                        "stack-lg": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-md": ["Hanken Grotesk"],
+                        "price-display": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "price-display": ["32px", { "lineHeight": "40px", "fontWeight": "800" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Base styles to prevent text selection and highlight taps */
+        body {
+            -webkit-tap-highlight-color: transparent;
+            overscroll-behavior-y: none;
+        }
+        
+        /* Hide scrollbar for thread container */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Material Icons config */
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md h-screen w-full flex flex-col overflow-hidden mx-auto max-w-[428px] relative shadow-[0_0_40px_rgba(0,0,0,0.1)]">
+<!-- TopAppBar (Transactional Screen - Suppressed Main Nav) -->
+<header class="bg-surface border-b border-outline-variant flex justify-between items-center px-edge-margin h-[72px] shrink-0 z-50">
+<button class="w-touch-target h-touch-target flex items-center justify-center -ml-3 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-colors active:scale-95 duration-150" type="button">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm text-primary text-center flex-1 pr-touch-target">Détails du ticket</h1>
+</header>
+<!-- Scrollable Content Area -->
+<main class="flex-1 overflow-y-auto no-scrollbar flex flex-col bg-surface-container-lowest pb-[120px]">
+<!-- Status Header & Context -->
+<div class="px-edge-margin py-stack-md bg-surface border-b border-outline-variant">
+<div class="flex items-center justify-between mb-stack-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface">#TK-88402</span>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary mr-1.5"></span>
+                    En cours
+                </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-stack-sm">Problème de géolocalisation client</h2>
+<!-- Context Card -->
+<div class="bg-surface-container-low rounded-xl p-stack-md border border-outline-variant flex items-start gap-gutter mt-stack-md">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-container">local_shipping</span>
+</div>
+<div class="flex-1">
+<p class="font-label-md text-label-md text-on-surface-variant mb-1">Concerne la commande</p>
+<p class="font-headline-sm text-headline-sm text-primary font-bold">#SG-260803</p>
+<p class="font-body-md text-body-md text-on-surface mt-1">Livraison Dar El Benna • Sara Belkacem</p>
+</div>
+<button class="w-8 h-8 flex items-center justify-center text-on-surface-variant bg-surface rounded-full shadow-sm">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Chat Thread -->
+<div class="flex-1 px-edge-margin py-stack-lg flex flex-col gap-stack-md">
+<!-- System/Date Divider -->
+<div class="flex items-center justify-center mb-stack-sm">
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">Aujourd'hui, 14:20</span>
+</div>
+<!-- Driver Message (Outgoing) -->
+<div class="flex flex-col items-end w-full max-w-[85%] self-end">
+<div class="bg-primary text-on-primary rounded-2xl rounded-tr-none px-4 py-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] mb-1">
+<p class="font-body-md text-body-md">Bonjour, je suis à l'adresse indiquée pour la commande #SG-260803, mais le client ne répond pas et l'adresse GPS semble pointer au milieu de l'autoroute.</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">14:22</span>
+</div>
+<!-- Driver Attachment (Outgoing) -->
+<div class="flex flex-col items-end w-full max-w-[85%] self-end mt-stack-sm">
+<div class="bg-primary text-on-primary rounded-2xl rounded-tr-none p-2 shadow-[0_2px_8px_rgba(0,0,0,0.04)] mb-1 relative overflow-hidden">
+<img alt="Capture d'écran" class="w-48 h-64 object-cover rounded-xl" data-alt="A smartphone screenshot showing a delivery app interface with a map pin erroneously placed on a major highway, surrounded by arid landscape. Professional, high contrast UI elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuSCb0ldowKfaQ2mFPrl7pFhAiEvdQtoVbRw1EV2m5JbhrUvTKNHwg-8rNgRz3Nn2_eP8_9qgIF3YwX2GQ17SggswJKNGfeJmiG28MsFuS9SliKmJXh8UlIJTwAKQcBO0GwAo_qP5l6_ohyFDRnGa6ZHB81tSs3RlzWCyDiSPQFCuFpTDySHcsjukEDTDNkcRo8K3JOTUGH9RCQzSqYIqrZIezHWUFF1G-2aOvv_eQr1r9YObuHY9-">
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">14:23</span>
+</div>
+<!-- Support Agent Message (Incoming) -->
+<div class="flex flex-col items-start w-full max-w-[85%] mt-stack-md">
+<div class="flex items-end gap-2 mb-1">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-sm">support_agent</span>
+</div>
+<div class="bg-surface-container rounded-2xl rounded-tl-none px-4 py-3 border border-outline-variant">
+<p class="font-body-md text-body-md text-on-surface">Bonjour Yacine. Je vérifie cela immédiatement avec le client. Veuillez patienter en sécurité sur le bas-côté.</p>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant ml-10">14:25 • Agent Karim</span>
+</div>
+<!-- Support Agent Message (Incoming) -->
+<div class="flex flex-col items-start w-full max-w-[85%] mt-stack-sm">
+<div class="flex items-end gap-2 mb-1">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shrink-0 opacity-0">
+<!-- Spacer for alignment -->
+</div>
+<div class="bg-surface-container rounded-2xl rounded-tl-none px-4 py-3 border border-outline-variant">
+<p class="font-body-md text-body-md text-on-surface">J'ai eu le client au téléphone. L'adresse exacte est la résidence Les Pins, Bâtiment C. J'ai mis à jour les coordonnées GPS sur votre application. Pouvez-vous confirmer la réception ?</p>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant ml-10">14:28 • Agent Karim</span>
+</div>
+</div>
+</main>
+<!-- Reply Composer (Fixed Bottom) -->
+<div class="fixed bottom-0 w-full max-w-[428px] bg-surface-container-lowest border-t border-outline-variant p-stack-md shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-50">
+<div class="flex items-end gap-gutter">
+<button class="w-touch-target h-touch-target flex items-center justify-center shrink-0 text-on-surface-variant bg-surface-container rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">attach_file</span>
+</button>
+<div class="flex-1 bg-surface-container rounded-2xl border border-outline-variant focus-within:border-primary transition-colors overflow-hidden">
+<textarea class="w-full bg-transparent border-none focus:ring-0 resize-none py-3 px-4 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant min-h-[48px] max-h-[120px]" placeholder="Écrivez un message..." rows="1"></textarea>
+</div>
+<button class="w-touch-target h-touch-target flex items-center justify-center shrink-0 bg-primary text-on-primary rounded-full shadow-[0_4px_12px_rgba(10,64,150,0.2)] active:scale-95 transition-transform">
+<span class="material-symbols-outlined icon-filled">send</span>
+</button>
+</div>
+</div>
+
+
+</body></html>
