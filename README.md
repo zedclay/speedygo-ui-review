@@ -1,5 +1,15 @@
 # SpeedyGo — UI/UX Review
 
+<!-- portfolio-preview:start -->
+![SpeedyGo — multi-app food delivery platform portfolio illustration](docs/portfolio/cover.jpg)
+
+**UI/UX review portal** · HTML · CSS · JavaScript · Vite
+
+Review portal for Customer, Merchant and Driver interface prototypes. SpeedyGo is a multi-application delivery platform in development. The cover is an illustrative project overview, not a production-status claim.
+
+**Explore the platform:** [Operations dashboard](https://github.com/zedclay/speedygo_admin_web) · [Merchant application](https://github.com/zedclay/speedygo_merchant_app) · [Driver application](https://github.com/zedclay/speedygo_driver_app) · [Customer application](https://github.com/zedclay/speedygo_customer_app) · [Backend services](https://github.com/zedclay/speedygo_backend)
+<!-- portfolio-preview:end -->
+
 Client-facing portal for reviewing the exported **Customer**, **Merchant**, and **Driver** mobile UI screens before development.
 
 Original HTML screens are loaded as-is inside a mobile viewport. They are not redesigned or converted.
